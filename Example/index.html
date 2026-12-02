@@ -1,0 +1,1613 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aspirora AI - Rise Beyond Your Rank</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="script.js">
+</head>
+
+<body>
+    <!-- Top Ribbon -->
+    <div class="top-ribbon">
+        <span class="pill-badge">UPSC CSE 2026/2027</span>
+        <strong>Aspirora AI — Rise Beyond Your Rank</strong> • Complete Syllabus Tracker, Daily Planner, 50+ Books &amp;
+        Mains Evaluator
+    </div>
+
+    <!-- Sticky Navbar -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a class="brand-logo" href="#">
+                <svg height="36" viewBox="0 0 40 40" width="36" role="img" aria-label="Aspirora AI logo">
+                    <rect x="1" y="1" width="38" height="38" rx="10" fill="#ff6a00" />
+                    <path
+                        d="M20 6.4 23.55 14.05 31.9 14.95 25.7 20.6 27.45 28.8 20 24.45 12.55 28.8 14.3 20.6 8.1 14.95 16.45 14.05Z"
+                        fill="#ffffff" />
+                </svg>
+                <span class="brand-text">ASPIRORA<span class="brand-highlight">.AI</span></span>
+            </a>
+
+            <nav class="nav-menu" id="primaryNav" aria-label="Main navigation">
+                <a class="nav-link" href="#study-planner">Syllabus &amp; Planner</a>
+                <a class="nav-link" href="#mains-sandbox">Mains Practice</a>
+                <a class="nav-link" href="#current-affairs">Current Affairs</a>
+                <a class="nav-link" href="#mindmap">Mind Maps</a>
+                <a class="nav-link" href="#books">Library (₹99)</a>
+                <a class="nav-link" href="#tests">Mock Tests</a>
+                <a class="nav-link" href="#analytics">Analytics</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primaryNav"
+                    class="nav-hamburger" id="navHamburger" onclick="toggleMobileNav()" type="button">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <button aria-label="Toggle dark or light theme" class="theme-toggle" id="themeBtn"
+                    type="button">🌙</button>
+                <button class="btn btn-primary btn-sm btn-pulse-glow" id="navUnlockBtn" onclick="triggerUnlockAll()"
+                    type="button">
+                    <span>⚡ Unlock Library ₹99</span>
+                </button>
+            </div>
+            <div class="nav-mobile-backdrop" id="navBackdrop" onclick="closeMobileNav()"></div>
+        </div>
+    </header>
+
+    <!-- 1. HOME / HERO SECTION WITH HOLOGRAPHIC RADAR & FLOATING PILLS -->
+    <section class="hero-section">
+        <div class="hero-mesh-grid"></div>
+        <div class="ambient-orb orb-saffron"></div>
+        <div class="ambient-orb orb-gold"></div>
+        <div class="container hero-grid">
+            <div>
+                <div class="sub-badge">✦ ASPIRORA AI — RISE BEYOND YOUR RANK</div>
+                <h1 class="hero-title">You Bring the Ambition.<br />AI Brings the <span>Strategy</span>.</h1>
+                <p class="hero-desc">
+                    Replace scattered PDFs with a structured UPSC CSE preparation workspace. Track Prelims &amp; Mains
+                    syllabus modules, write timed Mains answers with rubric feedback, revise via visual mind maps, and
+                    test yourself with UPSC-style MCQs.
+                </p>
+                <div class="hero-cta">
+                    <a class="btn btn-primary btn-pulse-glow" href="#study-planner">Open Daily Study Planner →</a>
+                    <button class="btn btn-secondary" onclick="openPracticeQuizModal('gs1')" type="button">Take Sample
+                        Prelims Mock</button>
+                </div>
+                <div class="hero-metrics">
+                    <div>
+                        <div class="metric-num">7+</div>
+                        <div class="metric-sub">Core GS &amp; CSAT Trackers</div>
+                    </div>
+                    <div>
+                        <div class="metric-num">50+</div>
+                        <div class="metric-sub">Reference Summaries (₹99)</div>
+                    </div>
+                    <div>
+                        <div class="metric-num">30</div>
+                        <div class="metric-sub">Video Masterclasses</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Live Evaluator Card with Radar Pulse Rings & Scanner Beam -->
+            <div style="position:relative;">
+                <div class="floating-micro-pill pill-float-1"><span>⚡ 0.94 UPSC Rubric Match</span></div>
+                <div class="floating-micro-pill pill-float-2"><span>🛡️ Zero Hallucination Grounding</span></div>
+                <div class="floating-micro-pill pill-float-3"><span>🏛️ Art 163 &amp; 200 Cited</span></div>
+
+                <div class="hero-visual-card">
+                    <div class="hud-grid-overlay"></div>
+                    <div class="radar-pulse-ring"></div>
+                    <div class="radar-pulse-ring delay"></div>
+                    <div class="card-bar">
+                        <span><span class="live-dot-green"></span> ASPIRORA MAINS RUBRIC ENGINE</span>
+                        <span>INSTANT FEEDBACK</span>
+                    </div>
+                    <div class="scanner-beam"></div>
+                    <div class="hero-rotation-stage" aria-label="Six rotating Aspirora AI feature cards">
+                        <div class="hero-orbit">
+                            <article class="orbit-feature orbit-feature-1"><span
+                                    class="orbit-icon">📚</span><strong>Syllabus Tracker</strong><small>Track every GS
+                                    topic</small></article>
+                            <article class="orbit-feature orbit-feature-2"><span class="orbit-icon">🧠</span><strong>AI
+                                    Mind Maps</strong><small>Revise visually</small></article>
+                            <article class="orbit-feature orbit-feature-3"><span
+                                    class="orbit-icon">✍️</span><strong>Mains Evaluator</strong><small>Improve answer
+                                    writing</small></article>
+                            <article class="orbit-feature orbit-feature-4"><span
+                                    class="orbit-icon">🎯</span><strong>Mock Tests</strong><small>Practice under
+                                    time</small></article>
+                            <article class="orbit-feature orbit-feature-5"><span
+                                    class="orbit-icon">🗓️</span><strong>Study Planner</strong><small>Plan daily
+                                    targets</small></article>
+                            <article class="orbit-feature orbit-feature-6"><span
+                                    class="orbit-icon">⚡</span><strong>Current Affairs</strong><small>Stay
+                                    exam-ready</small></article>
+                        </div>
+                        <div class="orbit-center"><span>✦</span><strong>ASPIRORA</strong><small>AI STUDY ENGINE</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. STUDENT DASHBOARD OVERVIEW -->
+    <section class="dashboard-strip" id="dashboard" aria-label="Student Preparation Dashboard">
+        <div class="container">
+            <div
+                style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:1rem;">
+                <div>
+                    <span style="font-size:0.75rem; font-weight:800; text-transform:uppercase; color:var(--primary);">📊
+                        Live Student Overview</span>
+                    <h2 style="font-size:1.25rem; font-weight:800;">Your Daily UPSC Preparation Snapshot</h2>
+                </div>
+                <span style="font-size:0.78rem; color:var(--on-surface-variant);" id="dashboardDateDisplay"></span>
+            </div>
+            <div class="dashboard-kpi-grid">
+                <div class="kpi-card">
+                    <div>
+                        <div class="kpi-val" id="dashSyllabusPct">0%</div>
+                        <div class="kpi-label">GS Syllabus Covered</div>
+                        <div class="kpi-sub" id="dashSyllabusSub">0 of 7 modules checked</div>
+                    </div>
+                    <div class="kpi-icon">📚</div>
+                </div>
+                <div class="kpi-card">
+                    <div>
+                        <div class="kpi-val" id="dashTasksDone">0 / 4</div>
+                        <div class="kpi-label">Daily Study Targets</div>
+                        <div class="kpi-sub">Saved in browser storage</div>
+                    </div>
+                    <div class="kpi-icon">✅</div>
+                </div>
+                <div class="kpi-card">
+                    <div>
+                        <div class="kpi-val" id="dashMockScore">Not Taken</div>
+                        <div class="kpi-label">Latest Mock Score</div>
+                        <div class="kpi-sub">Prelims &amp; CSAT Simulator</div>
+                    </div>
+                    <div class="kpi-icon">🎯</div>
+                </div>
+                <div class="kpi-card">
+                    <div>
+                        <div class="kpi-val" id="dashMainsSaved">1 Draft</div>
+                        <div class="kpi-label">Mains Answer Drafts</div>
+                        <div class="kpi-sub" id="dashMainsScoreSub">Last Rubric Score: 6.5/10</div>
+                    </div>
+                    <div class="kpi-icon">✍️</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- NEW: SMART WEEKLY FOCUS SPRINT -->
+    <section class="section focus-sprint-section" id="focus-sprint">
+        <div class="container">
+            <div class="section-header">
+                <div class="sub-badge">🧭 YOUR NEXT BEST MOVE</div>
+                <h2 class="section-title">Turn Preparation Into a 7-Day Focus Sprint</h2>
+                <p class="section-subtitle">A simple 7-day plan to learn, practise, and revise.</p>
+            </div>
+            <div class="focus-sprint-layout">
+                <div class="sprint-panel">
+                    <div class="sprint-panel-head">
+                        <div>
+                            <div class="sprint-eyebrow">Weekly action plan</div>
+                            <h3 class="sprint-heading" id="sprintDayTitle">Day 1 · Build your foundation</h3>
+                            <p class="sprint-muted" id="sprintDaySubtitle">Start with concepts before testing recall.
+                            </p>
+                        </div>
+                        <span class="pill-badge" id="sprintDayCount">DAY 1 / 7</span>
+                    </div>
+                    <div class="sprint-day-grid" role="group" aria-label="Choose a study day">
+                        <button class="sprint-day active" type="button" data-sprint-day="0"
+                            aria-pressed="true"><span>MON</span><strong>01</strong></button>
+                        <button class="sprint-day" type="button" data-sprint-day="1"
+                            aria-pressed="false"><span>TUE</span><strong>02</strong></button>
+                        <button class="sprint-day" type="button" data-sprint-day="2"
+                            aria-pressed="false"><span>WED</span><strong>03</strong></button>
+                        <button class="sprint-day" type="button" data-sprint-day="3"
+                            aria-pressed="false"><span>THU</span><strong>04</strong></button>
+                        <button class="sprint-day" type="button" data-sprint-day="4"
+                            aria-pressed="false"><span>FRI</span><strong>05</strong></button>
+                        <button class="sprint-day" type="button" data-sprint-day="5"
+                            aria-pressed="false"><span>SAT</span><strong>06</strong></button>
+                        <button class="sprint-day" type="button" data-sprint-day="6"
+                            aria-pressed="false"><span>SUN</span><strong>07</strong></button>
+                    </div>
+                    <div class="sprint-task-list" id="sprintTaskList" aria-live="polite"></div>
+                    <div class="sprint-progress-head"><span>Today's completion</span><span id="sprintProgressText">0 of
+                            3 tasks</span></div>
+                    <div class="sprint-progress-track" role="progressbar" aria-label="Today's task completion"
+                        aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="sprintProgressBar">
+                        <div class="sprint-progress-fill" id="sprintProgressFill"></div>
+                    </div>
+                </div>
+                <aside class="sprint-panel sprint-insight">
+                    <div class="sprint-insight-content">
+                        <div class="sprint-eyebrow">The Aspirora study loop</div>
+                        <h3 class="sprint-heading" style="font-size:1.45rem;max-width:420px;">Learn it. Test it. Fix it.
+                            Remember it.</h3>
+                        <p class="sprint-muted">A good plan is not about studying everything in one day. It is about
+                            knowing what to do next—and reviewing what did not stick.</p>
+                        <div class="sprint-focus-card">
+                            <div class="sprint-focus-top"><span class="sprint-focus-icon">🎯</span>
+                                <div><strong id="sprintFocusTitle">Today's focus: Understand one topic</strong>
+                                    <div class="sprint-muted" style="font-size:.78rem;">Suggested starting point</div>
+                                </div>
+                            </div>
+                            <p class="sprint-muted" id="sprintFocusDescription">Choose one syllabus topic, learn its
+                                core concepts, and write a five-line summary in your own words.</p>
+                        </div>
+                        <div class="sprint-mini-grid">
+                            <div class="sprint-mini-stat"><strong>25–50 min</strong><span>Focused study blocks</span>
+                            </div>
+                            <div class="sprint-mini-stat"><strong>Daily</strong><span>Active recall practice</span>
+                            </div>
+                            <div class="sprint-mini-stat"><strong>Weekly</strong><span>Review weak areas</span></div>
+                            <div class="sprint-mini-stat"><strong>Repeat</strong><span>Adjust the next plan</span></div>
+                        </div>
+                        <div class="sprint-links"><a class="btn btn-primary" href="#study-planner">Set Study Targets
+                                →</a><a class="btn btn-secondary" href="#tests">Practise a Mock Test</a></div>
+                        <p class="sprint-muted" style="font-size:.73rem;margin-top:.85rem;">Planning template only.
+                            Adapt the workload to your schedule and current preparation level.</p>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. UPSC SYLLABUS TRACKER, 4. STUDY PLANNER & 8. MAINS PRACTICE -->
+    <section class="section" id="study-planner"
+        style="background:var(--surface-low); border-bottom:1px solid var(--outline);">
+        <div class="container">
+            <div class="section-header">
+                <div class="sub-badge">🎯 DAILY ASPIRANT WORKBENCH</div>
+                <h2 class="section-title">UPSC Syllabus Tracker &amp; Study Planner</h2>
+                <p class="section-subtitle">Check off completed Prelims &amp; Mains modules, manage your daily study
+                    timetable, and run focused study sessions.</p>
+            </div>
+
+            <div class="command-grid">
+                <!-- Syllabus Tracker -->
+                <div class="cmd-card">
+                    <div>
+                        <div class="cmd-card-header">
+                            <span class="cmd-card-title">📚 UPSC CSE Syllabus Tracker</span>
+                            <span class="pill-badge" id="syllabusPctBadge">0% Done</span>
+                        </div>
+                        <div id="syllabusChecklist">
+                            <div class="syllabus-item">
+                                <label><input type="checkbox" class="syl-check" value="polity" /> GS-II: Indian Polity
+                                    &amp; Constitution</label>
+                                <span style="font-size:0.72rem; color:var(--on-surface-variant);">Laxmikanth</span>
+                            </div>
+                            <div class="syllabus-item">
+                                <label><input type="checkbox" class="syl-check" value="history" /> GS-I: Modern History
+                                    &amp; Heritage</label>
+                                <span style="font-size:0.72rem; color:var(--on-surface-variant);">Spectrum</span>
+                            </div>
+                            <div class="syllabus-item">
+                                <label><input type="checkbox" class="syl-check" value="geography" /> GS-I: Physical
+                                    &amp; Indian Geography</label>
+                                <span style="font-size:0.72rem; color:var(--on-surface-variant);">NCERT XI–XII</span>
+                            </div>
+                            <div class="syllabus-item">
+                                <label><input type="checkbox" class="syl-check" value="economy" /> GS-III: Economy,
+                                    Budget &amp; Survey</label>
+                                <span style="font-size:0.72rem; color:var(--on-surface-variant);">Ramesh Singh</span>
+                            </div>
+                            <div class="syllabus-item">
+                                <label><input type="checkbox" class="syl-check" value="environment" /> GS-III:
+                                    Environment &amp; Sci-Tech</label>
+                                <span style="font-size:0.72rem; color:var(--on-surface-variant);">High-Yield PYQ</span>
+                            </div>
+                            <div class="syllabus-item">
+                                <label><input type="checkbox" class="syl-check" value="ethics" /> GS-IV: Ethics,
+                                    Integrity &amp; Case Studies</label>
+                                <span style="font-size:0.72rem; color:var(--on-surface-variant);">Lexicon</span>
+                            </div>
+                            <div class="syllabus-item">
+                                <label><input type="checkbox" class="syl-check" value="csat" /> Prelims Paper-II: CSAT
+                                    (Qualifying 33%)</label>
+                                <span style="font-size:0.72rem; color:var(--on-surface-variant);">Logic &amp; RC</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="progress-bar-track">
+                            <div class="progress-bar-fill" id="syllabusProgressFill"></div>
+                        </div>
+                        <div
+                            style="display:flex; justify-content:space-between; font-size:0.75rem; color:var(--on-surface-variant);">
+                            <span>Saved automatically</span>
+                            <span id="syllabusCountLabel">0 / 7 Modules Completed</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Study Planner & Task Manager -->
+                <div class="cmd-card">
+                    <div>
+                        <div class="cmd-card-header">
+                            <span class="cmd-card-title">🗓️ Daily Study Timetable &amp; Tasks</span>
+                            <button onclick="resetDefaultTasks()" type="button"
+                                style="font-size:0.72rem; color:var(--primary); font-weight:700; background:none; border:none; cursor:pointer;">Reset
+                                Routine</button>
+                        </div>
+                        <div class="task-input-row">
+                            <input type="text" id="dailyTaskInput" class="task-input"
+                                placeholder="Add study task (e.g., Revise Art 12-35)..." aria-label="New study task"
+                                onkeydown="if(event.key==='Enter') addDailyTask()" />
+                            <button class="btn btn-primary btn-sm" onclick="addDailyTask()" type="button">+ Add</button>
+                        </div>
+                        <div id="taskErrorMsg"
+                            style="display:none; font-size:0.75rem; color:#dc2626; margin-bottom:0.5rem;">Please enter a
+                            valid study task description.</div>
+                        <ul class="task-list-items" id="dailyTaskList"></ul>
+                    </div>
+                    <div
+                        style="margin-top:0.8rem; padding-top:0.65rem; border-top:1px dashed var(--outline); display:flex; justify-content:space-between; font-size:0.75rem; color:var(--on-surface-variant);">
+                        <span id="taskCounterSummary">0 tasks remaining</span>
+                        <span>Recommended: 6–8 hrs/day</span>
+                    </div>
+                </div>
+
+                <!-- Pomodoro Focus & Answer Writing Timer -->
+                <div class="cmd-card">
+                    <div>
+                        <div class="cmd-card-header">
+                            <span class="cmd-card-title">⏱️ Focus &amp; Answer Timer</span>
+                            <span class="pill-badge" id="pomoSessionBadge">50m Deep Study</span>
+                        </div>
+                        <p style="font-size:0.82rem; color:var(--on-surface-variant); text-align:center;">
+                            Try a 7-minute answer sprint or a 50-minute study block.
+                        </p>
+                        <div class="pomodoro-clock" id="pomoClockDisplay">50:00</div>
+                        <div class="pomodoro-modes">
+                            <button class="btn btn-secondary btn-sm" onclick="setPomoMode(50, '50m Deep Study')"
+                                type="button">50m Study</button>
+                            <button class="btn btn-secondary btn-sm" onclick="setPomoMode(7, '7m Mains Answer')"
+                                type="button">7m Mains Sprint</button>
+                            <button class="btn btn-secondary btn-sm" onclick="setPomoMode(10, '10m Recall Break')"
+                                type="button">10m Break</button>
+                        </div>
+                    </div>
+                    <div style="display:flex; gap:0.6rem; justify-content:center;">
+                        <button class="btn btn-primary btn-sm" id="pomoStartBtn" onclick="togglePomoTimer()"
+                            type="button" style="flex:1;">▶ Start Timer</button>
+                        <button class="btn btn-secondary btn-sm" onclick="resetPomoTimer()" type="button">↺
+                            Reset</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 8. Mains Answer-Writing Practice & Evaluation Interface -->
+            <div class="evaluator-sandbox" id="mains-sandbox">
+                <div
+                    style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.75rem; margin-bottom:0.85rem;">
+                    <div>
+                        <span class="pill-badge">✍️ MAINS ANSWER-WRITING PRACTICE</span>
+                        <h3 style="font-size:1.15rem; font-weight:800; display:inline; margin-left:0.4rem;">GS Mains
+                            Answer Editor &amp; Rubric Evaluator</h3>
+                    </div>
+                    <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
+                        <button class="btn btn-secondary btn-sm" type="button"
+                            onclick="loadSampleMainsAnswer('polity')">Load GS-II Question</button>
+                        <button class="btn btn-secondary btn-sm" type="button"
+                            onclick="loadSampleMainsAnswer('economy')">Load GS-III Question</button>
+                        <button class="btn btn-secondary btn-sm" type="button" onclick="saveMainsDraft()">💾 Save
+                            Draft</button>
+                    </div>
+                </div>
+                <div class="sandbox-grid">
+                    <div>
+                        <div style="font-size:0.84rem; font-weight:700; color:var(--on-surface);">
+                            Prompt: <span id="sandboxPromptText" style="color:var(--primary);">"Critically examine the
+                                discretionary powers of the Governor under Article 163 and its impact on Indian
+                                cooperative federalism." (150 Words, 10 Marks)</span>
+                        </div>
+                        <textarea id="mainsAnswerInput" class="sandbox-textarea"
+                            aria-label="Mains practice answer editor"
+                            placeholder="Write your UPSC Mains answer here. Include Constitutional Articles, Supreme Court Judgments, and Committee Recommendations...">Under Article 163 of the Indian Constitution, the Governor acts on the aid and advice of the Council of Ministers except in spheres where discretionary power is constitutionally mandated. However, partisan use of Article 200 (withholding assent to bills) and Article 356 has strained Centre-State relations. In the Nabam Rebia (2016) and S.R. Bommai judgments, the Supreme Court held that the Governor's discretion is not absolute and is subject to judicial review. Implementing the Sarkaria and Punchhi Commission guidelines—such as fixed tenure and clear timelines for assenting to State bills—is essential to uphold cooperative federalism.</textarea>
+                        <div
+                            style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem;">
+                            <span style="font-size:0.78rem; color:var(--on-surface-variant);" id="mainsWordCount">Word
+                                Count: 88 / 150 words</span>
+                            <div style="display:flex; gap:0.5rem; align-items:center;">
+                                <span id="draftSavedStatus"
+                                    style="font-size:0.75rem; color:#16a34a; font-weight:700; display:none;">✓ Draft
+                                    Saved!</span>
+                                <button class="btn btn-primary btn-sm btn-pulse-glow" type="button"
+                                    onclick="evaluateMainsAnswerNow()">⚡ Evaluate Answer →</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="sandbox-result-box">
+                        <div>
+                            <div
+                                style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.75rem;">
+                                <span
+                                    style="font-size:0.78rem; font-weight:800; text-transform:uppercase; color:var(--on-surface-variant);">Diagnostic
+                                    Rubric Breakdown</span>
+                                <span
+                                    style="font-size:1.4rem; font-weight:800; font-family:'JetBrains Mono', monospace; color:#16a34a;"
+                                    id="evalFinalScore">6.5 / 10</span>
+                            </div>
+                            <div style="display:flex; flex-direction:column; gap:0.5rem; font-size:0.82rem;"
+                                id="evalFeedbackList">
+                                <div>✅ <strong>Constitutional Grounding:</strong> Articles 163, 200, 356 accurately
+                                    cited.</div>
+                                <div>✅ <strong>Supreme Court Precedents:</strong> Nabam Rebia &amp; S.R. Bommai
+                                    strengthen legal validity.</div>
+                                <div>✅ <strong>Committee Citations:</strong> Sarkaria &amp; Punchhi Commission
+                                    recommendations included.</div>
+                                <div>💡 <strong>Value Addition Tip:</strong> Add a concluding 'Way Forward' bullet point
+                                    for +1.0 extra mark.</div>
+                            </div>
+                        </div>
+                        <div
+                            style="margin-top:0.85rem; padding-top:0.65rem; border-top:1px solid var(--outline); display:flex; justify-content:space-between; font-size:0.72rem; font-family:'JetBrains Mono', monospace; color:var(--on-surface-variant);">
+                            <span id="evalDirectiveTag">DIRECTIVE COMPLIANCE: 94%</span>
+                            <span style="color:var(--primary); font-weight:700;">CLIENT-SIDE RUBRIC DEMO</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. CURRENT AFFAIRS & DAILY NEWS NOTES -->
+    <section class="section" id="current-affairs"
+        style="background:var(--surface); border-bottom:1px solid var(--outline);">
+        <div class="container">
+            <div class="section-header">
+                <div class="sub-badge">📰 GS PAPER LINKED CURRENT AFFAIRS</div>
+                <h2 class="section-title">Daily Current Affairs &amp; Editorial Notes</h2>
+                <p class="section-subtitle">Browse key news by GS Paper and save quick revision notes.</p>
+            </div>
+
+            <div class="faq-tabs-row" style="margin-top:0;">
+                <button class="faq-tab active" onclick="filterCurrentAffairs('all', event)" type="button">All GS
+                    Papers</button>
+                <button class="faq-tab" onclick="filterCurrentAffairs('gs2', event)" type="button">GS-II: Polity &amp;
+                    IR</button>
+                <button class="faq-tab" onclick="filterCurrentAffairs('gs3', event)" type="button">GS-III: Economy &amp;
+                    Environment</button>
+            </div>
+
+            <div class="ca-grid">
+                <div class="ca-feed-list" id="caFeedList">
+                    <article class="ca-card" data-ca="gs2">
+                        <div>
+                            <div style="display:flex; justify-content:space-between; margin-bottom:0.45rem;">
+                                <span class="pill-badge">GS-II • Federalism</span>
+                                <span style="font-size:0.72rem; color:var(--on-surface-variant);">16th Finance
+                                    Commission</span>
+                            </div>
+                            <h3 style="font-size:0.98rem; font-weight:800; margin-bottom:0.4rem;">Horizontal &amp;
+                                Vertical Devolution under Article 280</h3>
+                            <p style="font-size:0.82rem; color:var(--on-surface-variant);"> Key criteria: Income
+                                distance (45%), Population (2011 census), Demographic performance, and Forest &amp;
+                                Ecology weightage in tax devolution.</p>
+                        </div>
+                        <button class="btn btn-secondary btn-sm" style="margin-top:0.8rem;"
+                            onclick="appendNoteToCA('16th Finance Commission (Art 280): Income distance 45%, Forest & Ecology weightage for horizontal devolution.')"
+                            type="button">+ Add to My Notes</button>
+                    </article>
+
+                    <article class="ca-card" data-ca="gs3">
+                        <div>
+                            <div style="display:flex; justify-content:space-between; margin-bottom:0.45rem;">
+                                <span class="pill-badge">GS-III • Environment</span>
+                                <span style="font-size:0.72rem; color:var(--on-surface-variant);">UNFCCC COP</span>
+                            </div>
+                            <h3 style="font-size:0.98rem; font-weight:800; margin-bottom:0.4rem;">Loss and Damage Fund
+                                &amp; Carbon Markets (Art 6)</h3>
+                            <p style="font-size:0.82rem; color:var(--on-surface-variant);">Operationalization of climate
+                                finance for vulnerable developing nations and India's domestic Carbon Credit Trading
+                                Scheme (CCTS).</p>
+                        </div>
+                        <button class="btn btn-secondary btn-sm" style="margin-top:0.8rem;"
+                            onclick="appendNoteToCA('Climate Finance: Loss & Damage Fund + India Carbon Credit Trading Scheme (CCTS) under Energy Conservation Act.')"
+                            type="button">+ Add to My Notes</button>
+                    </article>
+
+                    <article class="ca-card" data-ca="gs2">
+                        <div>
+                            <div style="display:flex; justify-content:space-between; margin-bottom:0.45rem;">
+                                <span class="pill-badge">GS-II • International Relations</span>
+                                <span style="font-size:0.72rem; color:var(--on-surface-variant);">Geopolitics</span>
+                            </div>
+                            <h3 style="font-size:0.98rem; font-weight:800; margin-bottom:0.4rem;">India-Middle
+                                East-Europe Economic Corridor (IMEC)</h3>
+                            <p style="font-size:0.82rem; color:var(--on-surface-variant);">Multi-modal connectivity
+                                linking Indian ports to UAE, Saudi Arabia, Jordan, Israel, and European trade hubs
+                                alongside clean hydrogen pipelines.</p>
+                        </div>
+                        <button class="btn btn-secondary btn-sm" style="margin-top:0.8rem;"
+                            onclick="appendNoteToCA('IMEC Corridor: Multi-modal trade + green hydrogen pipeline connecting India, Middle East, and Europe.')"
+                            type="button">+ Add to My Notes</button>
+                    </article>
+
+                    <article class="ca-card" data-ca="gs3">
+                        <div>
+                            <div style="display:flex; justify-content:space-between; margin-bottom:0.45rem;">
+                                <span class="pill-badge">GS-III • Science &amp; Tech</span>
+                                <span style="font-size:0.72rem; color:var(--on-surface-variant);">National
+                                    Mission</span>
+                            </div>
+                            <h3 style="font-size:0.98rem; font-weight:800; margin-bottom:0.4rem;">National Quantum
+                                Mission &amp; Indigenous Semiconductors</h3>
+                            <p style="font-size:0.82rem; color:var(--on-surface-variant);">Developing intermediate-scale
+                                quantum computers (50–1000 physical qubits) and secure satellite-based quantum key
+                                distribution (QKD).</p>
+                        </div>
+                        <button class="btn btn-secondary btn-sm" style="margin-top:0.8rem;"
+                            onclick="appendNoteToCA('National Quantum Mission: 50-1000 physical qubits + Quantum Key Distribution (QKD) for strategic communication.')"
+                            type="button">+ Add to My Notes</button>
+                    </article>
+                </div>
+
+                <!-- Personal Current Affairs Notebook -->
+                <div class="cmd-card">
+                    <div>
+                        <div class="cmd-card-header">
+                            <span class="cmd-card-title">📝 My Current Affairs Notebook</span>
+                            <span class="pill-badge" id="caNoteSavedBadge">Auto-Saved</span>
+                        </div>
+                        <p style="font-size:0.8rem; color:var(--on-surface-variant); margin-bottom:0.5rem;">
+                            Click "+ Add to My Notes" on any digest card or type your own daily newspaper pointers
+                            below:
+                        </p>
+                        <textarea id="caPersonalNotes" class="sandbox-textarea" style="min-height:195px;"
+                            aria-label="Current Affairs Personal Notebook"
+                            placeholder="Your daily PIB & Editorial notes will appear here..."></textarea>
+                    </div>
+                    <div style="display:flex; justify-content:space-between; align-items:center;">
+                        <span style="font-size:0.74rem; color:var(--on-surface-variant);">Stored locally in
+                            browser</span>
+                        <button class="btn btn-primary btn-sm" onclick="saveCaNotesManual()" type="button">💾 Save
+                            Notes</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. MIND MAPS & REVISION -->
+    <section class="section" id="mindmap"
+        style="background:var(--surface-low); border-bottom:1px solid var(--outline);">
+        <div class="container">
+            <div class="section-header" style="margin-bottom:1.8rem;">
+                <div class="sub-badge">🧠 INSTANT COGNITIVE RECALL</div>
+                <h2 class="section-title">Interactive GS Mind Maps &amp; Revision</h2>
+                <p class="section-subtitle">Explore key topics, articles, cases, and answer points.</p>
+            </div>
+            <div class="mindmap-workbench">
+                <div class="topic-list">
+                    <div class="topic-item active" onmouseenter="loadMindMap('fr', event)"
+                        onclick="loadMindMap('fr', event)">
+                        <div>
+                            <strong>1. Fundamental Rights vs. DPSPs</strong>
+                            <div style="font-size:0.72rem; color:var(--on-surface-variant);">Art 12-35 • Minerva Mills
+                            </div>
+                        </div>
+                        <span style="color:var(--primary); font-weight:700;">→</span>
+                    </div>
+                    <div class="topic-item" onmouseenter="loadMindMap('monetary', event)"
+                        onclick="loadMindMap('monetary', event)">
+                        <div>
+                            <strong>2. Inflation &amp; RBI Monetary Policy</strong>
+                            <div style="font-size:0.72rem; color:var(--on-surface-variant);">Repo Rate • LAF Corridor
+                            </div>
+                        </div>
+                        <span style="color:var(--primary); font-weight:700;">→</span>
+                    </div>
+                    <div class="topic-item" onmouseenter="loadMindMap('climate', event)"
+                        onclick="loadMindMap('climate', event)">
+                        <div>
+                            <strong>3. El Niño, Monsoons &amp; Indian Agro</strong>
+                            <div style="font-size:0.72rem; color:var(--on-surface-variant);">Walker Circulation • Kharif
+                            </div>
+                        </div>
+                        <span style="color:var(--primary); font-weight:700;">→</span>
+                    </div>
+                    <div class="topic-item" onmouseenter="loadMindMap('ethics', event)"
+                        onclick="loadMindMap('ethics', event)">
+                        <div>
+                            <strong>4. Deontology vs. Utilitarianism</strong>
+                            <div style="font-size:0.72rem; color:var(--on-surface-variant);">Kantian Duty vs Public Good
+                            </div>
+                        </div>
+                        <span style="color:var(--primary); font-weight:700;">→</span>
+                    </div>
+                </div>
+                <div class="map-canvas" id="mindmapCanvas">
+                    <div class="mindmap-tree" id="mindmapTree"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 10. REFERENCE LIBRARY (₹99 Unlock Demo + Book Reader Modal) -->
+    <section class="section" id="books" style="background:var(--surface); border-bottom:1px solid var(--outline);">
+        <div class="container">
+            <div class="section-header">
+                <div class="sub-badge">📖 THE SOVEREIGN CADRE LIBRARY</div>
+                <h2 class="section-title">50+ Essential UPSC Reference Summaries. Just ₹99.</h2>
+                <p class="section-subtitle">Open a book card for a quick revision sheet.</p>
+            </div>
+            <div class="unlock-banner" id="unlockBanner">
+                <div class="banner-left">
+                    <div class="lock-icon-circle" id="bannerLockIcon">🔒</div>
+                    <div>
+                        <h3 style="font-size:1.15rem; margin-bottom:0.2rem; font-weight:800;">All Books Pass: ₹99
+                            One-Time Access (Interactive Demo)</h3>
+                        <p style="font-size:0.84rem; color:var(--on-surface-variant);">Explore 50+ summaries, notes, and
+                            mind maps.</p>
+                    </div>
+                </div>
+                <button class="btn btn-primary btn-pulse-glow" id="unlockAllBtn" onclick="triggerUnlockAll()"
+                    type="button" style="z-index:2;">
+                    <span>Unlock Entire Library (₹99 Demo) →</span>
+                </button>
+            </div>
+            <div class="books-shelf" id="booksShelf">
+                <div class="book-card" onclick="openBookPreview('polity')">
+                    <div class="book-cover polity">
+                        <span style="font-size:0.72rem; opacity:0.85;">GS-II POLITY</span>
+                        <span style="font-size:1.1rem; margin-top:0.35rem;">M. LAXMIKANTH</span>
+                        <span style="font-size:0.7rem; margin-top:0.2rem; opacity:0.9;">7th Edition Summary</span>
+                    </div>
+                    <h4 style="font-size:0.94rem; margin-bottom:0.3rem; font-weight:700;">Indian Polity Master Notes
+                    </h4>
+                    <span class="pill-badge book-status-tag">📖 Click to Preview Notes</span>
+                    <div class="book-overlay-lock">
+                        <div style="font-size:1.6rem; margin-bottom:0.3rem;">📖</div>
+                        <span style="font-size:0.78rem; font-weight:700;">Click to Read Summary</span>
+                    </div>
+                </div>
+                <div class="book-card" onclick="openBookPreview('eco')">
+                    <div class="book-cover eco">
+                        <span style="font-size:0.72rem; opacity:0.85;">GS-III ECONOMY</span>
+                        <span style="font-size:1.1rem; margin-top:0.35rem;">RAMESH SINGH</span>
+                        <span style="font-size:0.7rem; margin-top:0.2rem; opacity:0.9;">15th Edition Summary</span>
+                    </div>
+                    <h4 style="font-size:0.94rem; margin-bottom:0.3rem; font-weight:700;">Indian Economy Core Guide</h4>
+                    <span class="pill-badge book-status-tag">📖 Click to Preview Notes</span>
+                    <div class="book-overlay-lock">
+                        <div style="font-size:1.6rem; margin-bottom:0.3rem;">📖</div>
+                        <span style="font-size:0.78rem; font-weight:700;">Click to Read Summary</span>
+                    </div>
+                </div>
+                <div class="book-card" onclick="openBookPreview('history')">
+                    <div class="book-cover history">
+                        <span style="font-size:0.72rem; opacity:0.85;">GS-I MODERN HISTORY</span>
+                        <span style="font-size:1.1rem; margin-top:0.35rem;">SPECTRUM</span>
+                        <span style="font-size:0.7rem; margin-top:0.2rem; opacity:0.9;">Chronological Notes</span>
+                    </div>
+                    <h4 style="font-size:0.94rem; margin-bottom:0.3rem; font-weight:700;">Brief History of Modern India
+                    </h4>
+                    <span class="pill-badge book-status-tag">📖 Click to Preview Notes</span>
+                    <div class="book-overlay-lock">
+                        <div style="font-size:1.6rem; margin-bottom:0.3rem;">📖</div>
+                        <span style="font-size:0.78rem; font-weight:700;">Click to Read Summary</span>
+                    </div>
+                </div>
+                <div class="book-card" onclick="openBookPreview('ethics')">
+                    <div class="book-cover ethics">
+                        <span style="font-size:0.72rem; opacity:0.85;">GS-IV ETHICS</span>
+                        <span style="font-size:1.1rem; margin-top:0.35rem;">LEXICON</span>
+                        <span style="font-size:0.7rem; margin-top:0.2rem; opacity:0.9;">Case Studies &amp;
+                            Probity</span>
+                    </div>
+                    <h4 style="font-size:0.94rem; margin-bottom:0.3rem; font-weight:700;">Ethics, Integrity &amp;
+                        Aptitude</h4>
+                    <span class="pill-badge book-status-tag">📖 Click to Preview Notes</span>
+                    <div class="book-overlay-lock">
+                        <div style="font-size:1.6rem; margin-bottom:0.3rem;">📖</div>
+                        <span style="font-size:0.78rem; font-weight:700;">Click to Read Summary</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. MOCK TEST SECTION -->
+    <section class="section" id="tests" style="background:var(--surface-low); border-bottom:1px solid var(--outline);">
+        <div class="container">
+            <div class="section-header">
+                <div class="sub-badge">📝 ALL-INDIA TEST CRUCIBLE</div>
+                <h2 class="section-title">Interactive UPSC Mock Test Series</h2>
+                <p class="section-subtitle">Practice UPSC-style statement &amp; pair-matching MCQs with live scoring and
+                    detailed solution explanations.</p>
+            </div>
+            <div class="test-grid">
+                <div class="test-card">
+                    <div class="test-badge" style="background:var(--badge-red); color:var(--badge-red-text);">●
+                        INTERACTIVE GS PAPER-I</div>
+                    <h3 style="font-size:1.15rem; margin-bottom:0.35rem; font-weight:800;">Prelims GS-I Statement &amp;
+                        Pair Drill</h3>
+                    <p style="font-size:0.84rem; color:var(--on-surface-variant);">Polity, Economy, and Environment
+                        high-yield MCQs with instant answer key verification.</p>
+                    <div class="test-meta">
+                        <div><strong>5</strong><br />Sample MCQs</div>
+                        <div><strong>+2.0</strong><br />Correct</div>
+                        <div><strong>-0.66</strong><br />Negative</div>
+                    </div>
+                    <button class="btn btn-primary btn-block btn-sm btn-pulse-glow"
+                        onclick="openPracticeQuizModal('gs1')" type="button">Start GS-I Mock Test →</button>
+                </div>
+                <div class="test-card">
+                    <div class="test-badge" style="background:var(--badge-amber); color:var(--badge-amber-text);">⚡ CSAT
+                        QUALIFYING DRILL</div>
+                    <h3 style="font-size:1.15rem; margin-bottom:0.35rem; font-weight:800;">CSAT Logical &amp; Numeracy
+                        Sprint</h3>
+                    <p style="font-size:0.84rem; color:var(--on-surface-variant);">Syllogisms, number system, and
+                        reading comprehension elimination practice.</p>
+                    <div class="test-meta">
+                        <div><strong>3</strong><br />Sample Qs</div>
+                        <div><strong>+2.5</strong><br />Marks/Q</div>
+                        <div><strong>33%</strong><br />Qualifying</div>
+                    </div>
+                    <button class="btn btn-secondary btn-block btn-sm" onclick="openPracticeQuizModal('csat')"
+                        type="button">Start CSAT Sprint →</button>
+                </div>
+                <div class="test-card">
+                    <div class="test-badge" style="background:var(--badge-purple); color:var(--badge-purple-text);">✍️
+                        MAINS ANSWER LAB</div>
+                    <h3 style="font-size:1.15rem; margin-bottom:0.35rem; font-weight:800;">GS-II &amp; GS-III Mains
+                        Answer Practice</h3>
+                    <p style="font-size:0.84rem; color:var(--on-surface-variant);">Write 150-word structured answers and
+                        receive instant rubric feedback on Articles and Case Laws.</p>
+                    <div class="test-meta">
+                        <div><strong>150</strong><br />Words</div>
+                        <div><strong>10</strong><br />Marks</div>
+                        <div><strong>7m</strong><br />Target Time</div>
+                    </div>
+                    <a class="btn btn-secondary btn-block btn-sm" href="#mains-sandbox">Open Mains Editor →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 11. ASPIRANT COMMUNITY & 1V1 BATTLE ARENA WITH LIVE BATTLE TICKER -->
+    <section class="section battle-section" id="battle"
+        style="background:var(--surface); border-bottom:1px solid var(--outline);">
+        <div class="container">
+            <div class="section-header" style="margin-bottom:1.8rem;">
+                <div class="sub-badge">⚔️ PEER CONCEPTUAL DUELS</div>
+                <h2 class="section-title">1v1 Aspirant Battle Arena</h2>
+                <p class="section-subtitle">Try quick Prelims rounds against a simulated challenger.</p>
+            </div>
+
+            <div class="battle-workbench" id="battleWorkbench">
+                <div class="battle-locked-overlay" id="battleLockedOverlay">
+                    <span class="pill-badge" style="margin-bottom:0.8rem;">⚔️ PEER QUIZ SIMULATOR</span>
+                    <h3 style="font-size:1.65rem; font-weight:800; margin-bottom:0.5rem;">Enter the 1v1 Aspirant Battle
+                        Arena</h3>
+                    <p style="font-size:0.9rem; max-width:560px; opacity:0.9; margin-bottom:1.4rem;">
+                        Practice rapid-fire Constitutional &amp; Economic MCQs under a 12-second timer with instant AI
+                        Arbiter explanations.
+                    </p>
+                    <div style="display:flex; gap:0.8rem; flex-wrap:wrap; justify-content:center;">
+                        <button class="btn btn-primary btn-pulse-glow" onclick="activatePremiumBattle()" type="button">⚡
+                            Enter Free Practice Duel Now →</button>
+                        <button class="btn btn-secondary" onclick="openBattlePremiumModal()" type="button">👑 View
+                            Premium Tier Info</button>
+                    </div>
+                </div>
+
+                <div class="battle-arena-stage" id="battleArenaStage">
+                    <div
+                        style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; padding-bottom:0.8rem; border-bottom:1px solid var(--outline); margin-bottom:1.1rem;">
+                        <span style="font-size:0.8rem; font-weight:800; color:var(--primary);"><span
+                                class="live-dot-green"></span> PRACTICE DUEL • UPSC PRELIMS GS-II &amp; GS-III</span>
+                        <button class="btn btn-secondary btn-sm" onclick="findNewChallenger()" type="button">⚔️ Switch
+                            Challenger</button>
+                    </div>
+
+                    <div class="battle-faceoff-grid">
+                        <div class="aspirant-box">
+                            <div class="aspirant-avatar-wrap">
+                                <div class="aspirant-avatar">👨‍💼</div>
+                                <span class="aspirant-ring"></span>
+                            </div>
+                            <div style="flex:1;">
+                                <div style="font-weight:800;">You (Aspirant)</div>
+                                <div style="font-size:0.75rem; color:var(--on-surface-variant);">Target: CSE 2026</div>
+                            </div>
+                            <div style="text-align:right;">
+                                <div style="font-size:0.68rem; color:var(--on-surface-variant); font-weight:700;">SCORE
+                                </div>
+                                <div
+                                    style="font-size:1.45rem; font-weight:800; font-family:'JetBrains Mono', monospace;">
+                                    <span id="p1Score">3</span>/5
+                                </div>
+                                <div class="score-bars">
+                                    <div class="bar-unit won"></div>
+                                    <div class="bar-unit won"></div>
+                                    <div class="bar-unit won"></div>
+                                    <div class="bar-unit" id="p1b4"></div>
+                                    <div class="bar-unit" id="p1b5"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="battle-vs-hub">
+                            <div class="vs-badge-circle">VS</div>
+                            <div style="font-size:0.72rem; font-weight:800; margin-bottom:0.35rem;">ROUND <strong
+                                    id="battleRoundNum">1</strong> OF 3</div>
+                            <div class="battle-timer-box">
+                                <svg class="timer-svg" viewBox="0 0 44 44">
+                                    <circle class="timer-bg" cx="22" cy="22" r="19"></circle>
+                                    <circle class="timer-bar" cx="22" cy="22" id="timerProgressCircle" r="19"></circle>
+                                </svg>
+                                <span style="font-weight:800; font-family:'JetBrains Mono', monospace;"
+                                    id="battleTimerNum">12</span>
+                            </div>
+                        </div>
+
+                        <div class="aspirant-box">
+                            <div class="aspirant-avatar-wrap">
+                                <div class="aspirant-avatar" id="oppAvatar">👩‍💼</div>
+                                <span class="aspirant-ring opponent-ring"></span>
+                            </div>
+                            <div style="flex:1;">
+                                <div style="font-weight:800;" id="oppName">Priya Nair (Peer Bot)</div>
+                                <div style="font-size:0.75rem; color:var(--on-surface-variant);" id="oppCadre">Kerala
+                                    Study Group</div>
+                            </div>
+                            <div style="text-align:right;">
+                                <div style="font-size:0.68rem; color:var(--on-surface-variant); font-weight:700;">SCORE
+                                </div>
+                                <div
+                                    style="font-size:1.45rem; font-weight:800; font-family:'JetBrains Mono', monospace;">
+                                    <span id="p2Score">2</span>/5
+                                </div>
+                                <div class="score-bars">
+                                    <div class="bar-unit won"></div>
+                                    <div class="bar-unit won"></div>
+                                    <div class="bar-unit" id="p2b3"></div>
+                                    <div class="bar-unit" id="p2b4"></div>
+                                    <div class="bar-unit" id="p2b5"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="battle-question-container">
+                        <div
+                            style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.65rem; flex-wrap:wrap; gap:0.5rem;">
+                            <span style="font-size:0.72rem; font-weight:800; color:var(--primary);"
+                                id="questionSubjectTag">GS-II POLITY • ARTICLE 368 CONSTITUTIONAL AMENDMENT</span>
+                            <span style="font-size:0.75rem; color:var(--on-surface-variant);" id="oppActionBadge">⏳
+                                Challenger is thinking...</span>
+                        </div>
+                        <h3 style="font-size:1.02rem; font-weight:700; margin-bottom:0.9rem;" id="battleQuestionText">
+                            Under Article 368 of the Constitution of India, which one of the following Constitutional
+                            Amendment Bills requires ratification by the legislatures of not less than one-half of the
+                            States before Presidential assent?
+                        </h3>
+
+                        <div class="battle-options-grid" id="battleOptionsGrid">
+                            <button class="battle-option" onclick="handleBattleOption(0)" type="button">
+                                <span class="opt-key">A</span>
+                                <span class="opt-label" id="optLabel0">Any amendment altering Fundamental Rights
+                                    guaranteed under Part III</span>
+                            </button>
+                            <button class="battle-option" onclick="handleBattleOption(1)" type="button">
+                                <span class="opt-key">B</span>
+                                <span class="opt-label" id="optLabel1">Any amendment altering representation of States
+                                    in Parliament (Fourth Schedule)</span>
+                            </button>
+                            <button class="battle-option" onclick="handleBattleOption(2)" type="button">
+                                <span class="opt-key">C</span>
+                                <span class="opt-label" id="optLabel2">Any amendment creating a new State or altering
+                                    State boundaries under Article 3</span>
+                            </button>
+                            <button class="battle-option" onclick="handleBattleOption(3)" type="button">
+                                <span class="opt-key">D</span>
+                                <span class="opt-label" id="optLabel3">Any amendment prescribing official languages for
+                                    Union administration purposes</span>
+                            </button>
+                        </div>
+
+                        <div id="battleAiFeedback"
+                            style="display:none; background:var(--surface-container); border-left:4px solid var(--primary); padding:1rem; border-radius:10px; margin-top:0.8rem;">
+                            <div style="font-size:0.78rem; font-weight:800; color:#16a34a; margin-bottom:0.3rem;"
+                                id="feedbackBadge">✓ CORRECT</div>
+                            <p style="font-size:0.84rem; margin-bottom:0.75rem;" id="feedbackReasoning"></p>
+                            <button class="btn btn-primary btn-sm" onclick="loadNextBattleQuestion()" type="button">Next
+                                Duel Question →</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Scrolling Live Aspirant Battles Feed from h1_2.html -->
+            <div class="other-battles-panel" id="otherBattlesPanel">
+                <div class="other-battles-heading">
+                    <div>
+                        <span style="font-size:0.7rem; font-weight:800; color:var(--primary);"><span
+                                class="live-dot-green"></span> ARENA LIVE FEED</span>
+                        <h3 style="font-size:1.05rem; font-weight:800;">Other Aspirant Battles Across India</h3>
+                    </div>
+                    <span class="pill-badge">● LIVE MATCHES</span>
+                </div>
+                <div class="other-battles-viewport" aria-label="Scrolling list of other aspirant battles">
+                    <div class="other-battles-track" id="otherBattlesTrack">
+                        <article class="other-battle-card">
+                            <div class="other-battle-card-top"><span>GS-I · HISTORY</span><span
+                                    style="color:#16a34a; font-weight:800;">● LIVE</span></div>
+                            <div class="other-battle-players"><span>👨‍🎓 Rohan</span><b>VS</b><span>👩‍🎓 Meera</span>
+                            </div>
+                            <div class="other-battle-score"><strong>4</strong><span>—</span><strong>3</strong></div>
+                            <div class="other-battle-progress"><span style="width:72%"></span></div>
+                            <div class="other-battle-foot"><span>Round 4 of 5</span><span>North Zone</span></div>
+                        </article>
+                        <article class="other-battle-card">
+                            <div class="other-battle-card-top"><span>GS-II · POLITY</span><span
+                                    style="color:#16a34a; font-weight:800;">● LIVE</span></div>
+                            <div class="other-battle-players"><span>👨‍💼 Arjun</span><b>VS</b><span>👨‍🎓 Kabir</span>
+                            </div>
+                            <div class="other-battle-score"><strong>2</strong><span>—</span><strong>2</strong></div>
+                            <div class="other-battle-progress"><span style="width:48%"></span></div>
+                            <div class="other-battle-foot"><span>Round 3 of 5</span><span>West Zone</span></div>
+                        </article>
+                        <article class="other-battle-card">
+                            <div class="other-battle-card-top"><span>GS-III · ECONOMY</span><span
+                                    style="color:#16a34a; font-weight:800;">● LIVE</span></div>
+                            <div class="other-battle-players"><span>👩‍🎓 Isha</span><b>VS</b><span>👨‍💻 Dev</span>
+                            </div>
+                            <div class="other-battle-score"><strong>3</strong><span>—</span><strong>1</strong></div>
+                            <div class="other-battle-progress"><span style="width:64%"></span></div>
+                            <div class="other-battle-foot"><span>Round 4 of 5</span><span>South Zone</span></div>
+                        </article>
+                        <article class="other-battle-card">
+                            <div class="other-battle-card-top"><span>CSAT · REASONING</span><span
+                                    style="color:#16a34a; font-weight:800;">● LIVE</span></div>
+                            <div class="other-battle-players"><span>👨‍🎓 Nikhil</span><b>VS</b><span>👩‍💼 Sana</span>
+                            </div>
+                            <div class="other-battle-score"><strong>1</strong><span>—</span><strong>2</strong></div>
+                            <div class="other-battle-progress"><span style="width:38%"></span></div>
+                            <div class="other-battle-foot"><span>Round 2 of 5</span><span>East Zone</span></div>
+                        </article>
+                        <article class="other-battle-card">
+                            <div class="other-battle-card-top"><span>GS-IV · ETHICS</span><span
+                                    style="color:#16a34a; font-weight:800;">● LIVE</span></div>
+                            <div class="other-battle-players"><span>👨‍💼 Aditya</span><b>VS</b><span>👩‍🎓 Tara</span>
+                            </div>
+                            <div class="other-battle-score"><strong>4</strong><span>—</span><strong>4</strong></div>
+                            <div class="other-battle-progress"><span style="width:86%"></span></div>
+                            <div class="other-battle-foot"><span>Round 5 of 5</span><span>Central Zone</span></div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION: 30 YOUTUBE VIDEOS DUAL REVERSE MARQUEE WITH PLAY RIPPLES -->
+    <section class="marquee-section" id="videos">
+        <div class="container" style="margin-bottom:2rem; text-align:center;">
+            <div class="sub-badge">🎬 30 HIGH-IMPACT SESSIONS</div>
+            <h2 class="section-title">Infinite Video Masterclasses</h2>
+            <p class="section-subtitle">Choose a lecture to revise a topic.</p>
+        </div>
+        <div class="marquee-outer-wrap">
+            <div class="marquee-feather-left"></div>
+            <div class="marquee-feather-right"></div>
+            <div class="marquee-track left" id="videoTrack1"></div>
+            <div class="marquee-track right" id="videoTrack2"></div>
+        </div>
+    </section>
+
+    <!-- SECTION: TOPPER CADRE TICKER & PREPARATION STRATEGY PLAYBOOK -->
+    <section class="section success-section" id="success">
+        <div class="container">
+            <div class="section-header">
+                <div class="sub-badge">🎖️ ILLUSTRATIVE TOPPER CADRE &amp; SCORECARD DOSSIERS</div>
+                <h2 class="section-title">Topper Strategy &amp; Marks Breakdown Explorer</h2>
+                <p class="section-subtitle">Explore sample strategies and a four-pillar marks breakdown.</p>
+            </div>
+
+            <div class="topper-ticker-viewport" aria-label="Scrolling topper profiles">
+                <div class="topper-selector-col" id="topperSelectorList"></div>
+            </div>
+
+            <div class="dossier-card" id="topperDossier">
+                <div style="display:flex; gap:1.2rem; align-items:center; flex-wrap:wrap; margin-bottom:1.2rem;">
+                    <div style="width:68px; height:68px; border-radius:18px; background:var(--primary-container); border:3px solid var(--primary); display:flex; align-items:center; justify-content:center; font-size:2rem;"
+                        id="dossierAvatar">👨‍💼</div>
+                    <div>
+                        <div style="display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap;">
+                            <h3 id="dossierName" style="font-size:1.35rem; font-weight:800;">Aditya Srivastava</h3>
+                            <span class="service-badge service-ias" id="dossierService">IAS Cadre</span>
+                        </div>
+                        <div style="display:flex; gap:0.5rem; flex-wrap:wrap; margin-top:0.4rem;">
+                            <span class="pill-badge">🎖️ <strong id="dossierRank">AIR 3</strong></span>
+                            <span class="pill-badge">📚 Optional: <strong id="dossierOptional">Electrical
+                                    Engg</strong></span>
+                            <span class="pill-badge">🎯 <span id="dossierAttempt">2nd Attempt</span></span>
+                            <span class="pill-badge">📍 <span id="dossierOrigin">New Delhi</span></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Interactive Preparation Playbook replaces the map -->
+                <div class="topper-origin-explorer strategy-playbook">
+                    <div class="strategy-visual-panel">
+                        <div class="strategy-panel-topline"><span class="strategy-live-dot"></span> ASPIRORA ·
+                            PREPARATION PLAYBOOK</div>
+                        <div class="strategy-orbit orbit-one"></div>
+                        <div class="strategy-orbit orbit-two"></div>
+                        <div class="strategy-core"><span
+                                class="strategy-core-icon">✦</span><strong>YOUR<br>STRATEGY</strong><small>FOCUS →
+                                IMPROVE</small></div>
+                        <div class="strategy-node node-foundation"><span>01</span><b>Build</b><small>Concepts</small>
+                        </div>
+                        <div class="strategy-node node-practice"><span>02</span><b>Practice</b><small>PYQs +
+                                mocks</small></div>
+                        <div class="strategy-node node-review"><span>03</span><b>Evaluate</b><small>Find gaps</small>
+                        </div>
+                        <div class="strategy-node node-refine"><span>04</span><b>Refine</b><small>Repeat</small></div>
+                        <div class="strategy-panel-foot"><span>THE CONSISTENCY LOOP</span><span
+                                class="strategy-equalizer"><i></i><i></i><i></i><i></i><i></i></span></div>
+                    </div>
+                    <div class="strategy-insight-panel">
+                        <div class="strategy-kicker">SELECTED PROFILE · STRATEGY SNAPSHOT</div>
+                        <h3 id="topperOriginTitle">A focused plan, measured progress</h3>
+                        <p class="strategy-quote" id="topperQuoteBox">Learn. Practise. Review. Repeat.</p>
+                        <div class="strategy-stat-row">
+                            <div class="strategy-stat"><span class="strategy-stat-icon">🏅</span>
+                                <div><strong id="topperOriginRank">AIR 3</strong><small>Profile rank</small></div>
+                            </div>
+                            <div class="strategy-stat"><span class="strategy-stat-icon">📊</span>
+                                <div><strong id="dossierGrandTotal">1081 / 2025</strong><small>Final total marks</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="strategy-checklist">
+                            <div><span class="strategy-check">✓</span><span><b>Study with a target</b><small>Turn the
+                                        syllabus into weekly milestones.</small></span></div>
+                            <div><span class="strategy-check">✓</span><span><b>Practise with purpose</b><small>Use PYQs
+                                        and timed mock tests.</small></span></div>
+                            <div><span class="strategy-check">✓</span><span><b>Review every mistake</b><small>Convert
+                                        weak areas into the next revision plan.</small></span></div>
+                        </div>
+                        <div class="strategy-note">Illustrative study framework · not a verified personal routine</div>
+                    </div>
+                </div>
+
+                <!-- 4-Pillar Animated Progress Bars -->
+                <div class="marks-bars-grid">
+                    <div class="mark-pillar-card">
+                        <div style="font-size:0.7rem; font-weight:700; color:var(--on-surface-variant);">GS I–IV TOTAL
+                        </div>
+                        <div style="font-size:1.3rem; font-weight:800; font-family:'JetBrains Mono', monospace; color:var(--primary);"
+                            id="dossierGS">448</div>
+                        <div style="font-size:0.68rem; color:var(--on-surface-variant);">Max: 1000</div>
+                        <div class="mark-progress-track">
+                            <div class="mark-progress-fill" id="barGS" style="width: 44.8%;"></div>
+                        </div>
+                    </div>
+                    <div class="mark-pillar-card">
+                        <div style="font-size:0.7rem; font-weight:700; color:var(--on-surface-variant);">OPTIONAL
+                            SUBJECT</div>
+                        <div style="font-size:1.3rem; font-weight:800; font-family:'JetBrains Mono', monospace; color:var(--primary);"
+                            id="dossierOpt">296</div>
+                        <div style="font-size:0.68rem; color:var(--on-surface-variant);">Max: 500</div>
+                        <div class="mark-progress-track">
+                            <div class="mark-progress-fill" id="barOpt" style="width: 59.2%;"></div>
+                        </div>
+                    </div>
+                    <div class="mark-pillar-card">
+                        <div style="font-size:0.7rem; font-weight:700; color:var(--on-surface-variant);">ESSAY PAPER
+                        </div>
+                        <div style="font-size:1.3rem; font-weight:800; font-family:'JetBrains Mono', monospace; color:var(--primary);"
+                            id="dossierEssay">142</div>
+                        <div style="font-size:0.68rem; color:var(--on-surface-variant);">Max: 250</div>
+                        <div class="mark-progress-track">
+                            <div class="mark-progress-fill" id="barEssay" style="width: 56.8%;"></div>
+                        </div>
+                    </div>
+                    <div class="mark-pillar-card">
+                        <div style="font-size:0.7rem; font-weight:700; color:var(--on-surface-variant);">PERSONALITY
+                            TEST</div>
+                        <div style="font-size:1.3rem; font-weight:800; font-family:'JetBrains Mono', monospace; color:var(--primary);"
+                            id="dossierPT">195</div>
+                        <div style="font-size:0.68rem; color:var(--on-surface-variant);">Max: 275</div>
+                        <div class="mark-progress-track">
+                            <div class="mark-progress-fill" id="barPT" style="width: 70.9%;"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. PERFORMANCE ANALYTICS (Sample Demo Trajectory Data) -->
+    <section class="section" id="analytics" style="background:var(--surface); border-bottom:1px solid var(--outline);">
+        <div class="container">
+            <div class="section-header">
+                <div class="sub-badge">📈 PERFORMANCE &amp; COHORT ANALYTICS (DEMO DATA)</div>
+                <h2 class="section-title">Preparation Trajectory &amp; Benchmark Analytics</h2>
+                <p class="section-subtitle">View sample progress, GS scores, and mock-test trends.</p>
+            </div>
+
+            <div class="selections-dashboard">
+                <div class="dashboard-header-bar">
+                    <div>
+                        <span class="pill-badge">SAMPLE EDUCATIONAL DEMO DATA</span>
+                        <h3 style="font-weight:800; font-size:1.1rem; margin-top:0.25rem;" id="chartActiveTitle">Sample
+                            Cohort Benchmark Trajectory (2021 – 2026)</h3>
+                    </div>
+                    <div class="chart-filter-group">
+                        <button class="filter-btn active" onclick="switchSelectionFilter('all')" type="button">Overall
+                            Qualifiers (Demo)</button>
+                        <button class="filter-btn" onclick="switchSelectionFilter('ias_ips')" type="button">Top Decile
+                            Rankers</button>
+                        <button class="filter-btn" onclick="switchSelectionFilter('conversion')" type="button">Mock
+                            Accuracy (%)</button>
+                    </div>
+                </div>
+
+                <!-- Fixed Y-Axis: yMark0 (top = max) down to yMark5 (bottom = 0) -->
+                <div class="chart-stage-container" id="chartStageContainer">
+                    <div class="chart-y-axis-layer">
+                        <div class="chart-grid-row"><span class="chart-y-label" id="yMark0">1500</span>
+                            <div class="chart-grid-line"></div>
+                        </div>
+                        <div class="chart-grid-row"><span class="chart-y-label" id="yMark1">1200</span>
+                            <div class="chart-grid-line"></div>
+                        </div>
+                        <div class="chart-grid-row"><span class="chart-y-label" id="yMark2">900</span>
+                            <div class="chart-grid-line"></div>
+                        </div>
+                        <div class="chart-grid-row"><span class="chart-y-label" id="yMark3">600</span>
+                            <div class="chart-grid-line"></div>
+                        </div>
+                        <div class="chart-grid-row"><span class="chart-y-label" id="yMark4">300</span>
+                            <div class="chart-grid-line"></div>
+                        </div>
+                        <div class="chart-grid-row"><span class="chart-y-label" id="yMark5">0</span>
+                            <div class="chart-grid-line"></div>
+                        </div>
+                    </div>
+
+                    <div class="chart-plot-area">
+                        <svg class="chart-svg-overlay" preserveAspectRatio="none" viewBox="0 0 1000 280">
+                            <defs>
+                                <linearGradient id="saffronAreaGrad" x1="0" y1="0" x2="0" y2="1">
+                                    <stop offset="0%" stop-color="#ff6a00" stop-opacity="0.32"></stop>
+                                    <stop offset="65%" stop-color="#ff6a00" stop-opacity="0.08"></stop>
+                                    <stop offset="100%" stop-color="#ff6a00" stop-opacity="0"></stop>
+                                </linearGradient>
+                            </defs>
+                            <path class="chart-area-fill" d="" id="chartAreaPath"></path>
+                            <path class="chart-curve-path" d="" id="chartCurvePath"></path>
+                            <g id="chartNodesGroup"></g>
+                        </svg>
+                        <div class="chart-bars-track" id="chartBarsTrack"></div>
+                    </div>
+
+                    <div class="chart-x-labels-row">
+                        <div class="chart-x-year-btn" onclick="selectSelectionYear(0)">2021</div>
+                        <div class="chart-x-year-btn" onclick="selectSelectionYear(1)">2022</div>
+                        <div class="chart-x-year-btn" onclick="selectSelectionYear(2)">2023</div>
+                        <div class="chart-x-year-btn" onclick="selectSelectionYear(3)">2024</div>
+                        <div class="chart-x-year-btn" onclick="selectSelectionYear(4)">2025</div>
+                        <div class="chart-x-year-btn active" onclick="selectSelectionYear(5)">2026 (Demo)</div>
+                    </div>
+                </div>
+
+                <div class="year-inspector-card" id="yearInspectorCard">
+                    <div>
+                        <span class="pill-badge" id="inspYearBadge">2026 DEMO BENCHMARK</span>
+                        <div style="font-size:1.05rem; font-weight:800; margin:0.25rem 0;" id="inspTitle">2026 Cohort —
+                            Integrated AI Study Workflow</div>
+                        <div style="font-size:0.8rem; color:var(--on-surface-variant);" id="inspSummary">Sample
+                            benchmark illustrating how consistent daily answer writing and PYQ elimination improve Mains
+                            &amp; Prelims scores.</div>
+                    </div>
+                    <div class="inspector-metric-block">
+                        <div class="inspector-metric-num" id="inspMilestone">1,428</div>
+                        <div class="inspector-metric-lbl">Sample Cohort Size</div>
+                    </div>
+                    <div class="inspector-metric-block">
+                        <div class="inspector-metric-num" id="inspFlagship">Top 5%</div>
+                        <div class="inspector-metric-lbl">Target Percentile</div>
+                    </div>
+                    <div class="inspector-metric-block">
+                        <div class="inspector-metric-num" id="inspElevation">+45 Marks</div>
+                        <div class="inspector-metric-lbl">Avg Mock Score Lift</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 12. FAQ SECTION -->
+    <section class="section" id="faq" style="background:var(--surface-low); border-bottom:1px solid var(--outline);">
+        <div class="container">
+            <div class="section-header">
+                <div class="sub-badge">❓ FREQUENTLY ASKED QUESTIONS</div>
+                <h2 class="section-title">Platform Guide &amp; Transparency</h2>
+                <p class="section-subtitle">Quick answers about features, privacy, and saved progress.</p>
+            </div>
+
+            <div class="faq-tabs-row">
+                <button class="faq-tab active" onclick="filterFaq('all', event)" type="button">All Questions</button>
+                <button class="faq-tab" onclick="filterFaq('planner', event)" type="button">🗓️ Planner &amp;
+                    Storage</button>
+                <button class="faq-tab" onclick="filterFaq('ai', event)" type="button">🤖 Mains Evaluator</button>
+                <button class="faq-tab" onclick="filterFaq('books', event)" type="button">📚 ₹99 Library Pass</button>
+            </div>
+
+            <div class="faq-accordion">
+                <div class="faq-item active" data-category="planner">
+                    <div class="faq-question" onclick="toggleFaq(this)" tabindex="0" role="button" aria-expanded="true">
+                        <span>01. How does Aspirora AI save my syllabus progress, daily tasks, and notes?</span>
+                        <div class="faq-toggle-icon">−</div>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Your UPSC syllabus checkboxes, daily study tasks, Mains answer drafts, and Current Affairs
+                            notes are saved automatically in your browser's <code>localStorage</code>. Your progress
+                            persists across page reloads without requiring a login.</p>
+                    </div>
+                </div>
+                <div class="faq-item" data-category="ai">
+                    <div class="faq-question" onclick="toggleFaq(this)" tabindex="0" role="button"
+                        aria-expanded="false">
+                        <span>02. How does the Mains Answer Evaluator score my practice answers?</span>
+                        <div class="faq-toggle-icon">+</div>
+                    </div>
+                    <div class="faq-answer">
+                        <p>The front-end evaluator checks your response for four core UPSC rubric pillars: word count
+                            adherence, Constitutional Articles/Sections, Supreme Court precedents, and
+                            Commission/Committee recommendations (e.g., Sarkaria, Punchhi, 2nd ARC). In a production
+                            deployment, this module connects to a backend LLM API for deeper semantic grading.</p>
+                    </div>
+                </div>
+                <div class="faq-item" data-category="books">
+                    <div class="faq-question" onclick="toggleFaq(this)" tabindex="0" role="button"
+                        aria-expanded="false">
+                        <span>03. Can I read the book revision notes right now?</span>
+                        <div class="faq-toggle-icon">+</div>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Select a Polity, Economy, History, or Ethics card to open its revision sheet.</p>
+                    </div>
+                </div>
+                <div class="faq-item" data-category="planner">
+                    <div class="faq-question" onclick="toggleFaq(this)" tabindex="0" role="button"
+                        aria-expanded="false">
+                        <span>04. Will my saved study progress appear on another device?</span>
+                        <div class="faq-toggle-icon">+</div>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Progress stays in this browser and may not sync across devices. Clearing site data may erase
+                            it.</p>
+                    </div>
+                </div>
+                <div class="faq-item" data-category="planner">
+                    <div class="faq-question" onclick="toggleFaq(this)" tabindex="0" role="button"
+                        aria-expanded="false">
+                        <span>05. Can I make a daily UPSC study plan with the planner?</span>
+                        <div class="faq-toggle-icon">+</div>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes. Use the study planner to organise your targets, break preparation into manageable tasks,
+                            and review your progress regularly. Choose realistic daily goals and adjust them as your
+                            schedule changes.</p>
+                    </div>
+                </div>
+                <div class="faq-item" data-category="ai">
+                    <div class="faq-question" onclick="toggleFaq(this)" tabindex="0" role="button"
+                        aria-expanded="false">
+                        <span>06. Can the Mains Evaluator guarantee my actual UPSC marks?</span>
+                        <div class="faq-toggle-icon">+</div>
+                    </div>
+                    <div class="faq-answer">
+                        <p>No. Practice feedback is intended to help you review structure, relevance, word count, and
+                            supporting examples. Actual marks depend on the examiner and official evaluation process, so
+                            treat any practice score as guidance rather than a prediction.</p>
+                    </div>
+                </div>
+                <div class="faq-item" data-category="ai">
+                    <div class="faq-question" onclick="toggleFaq(this)" tabindex="0" role="button"
+                        aria-expanded="false">
+                        <span>07. How should I use mock tests effectively?</span>
+                        <div class="faq-toggle-icon">+</div>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Attempt a test under timed conditions, review every incorrect or guessed answer, and note the
+                            topics that need revision. Use the results to guide your next study session instead of
+                            focusing only on the score.</p>
+                    </div>
+                </div>
+                <div class="faq-item" data-category="ai">
+                    <div class="faq-question" onclick="toggleFaq(this)" tabindex="0" role="button"
+                        aria-expanded="false">
+                        <span>08. What are the mind maps useful for?</span>
+                        <div class="faq-toggle-icon">+</div>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Mind maps help you connect related concepts and revise a topic at a glance. Use them
+                            alongside standard books, class notes, and previous-year questions; they are a revision aid,
+                            not a replacement for detailed study.</p>
+                    </div>
+                </div>
+                <div class="faq-item" data-category="books">
+                    <div class="faq-question" onclick="toggleFaq(this)" tabindex="0" role="button"
+                        aria-expanded="false">
+                        <span>09. Do the revision sheets replace standard UPSC books?</span>
+                        <div class="faq-toggle-icon">+</div>
+                    </div>
+                    <div class="faq-answer">
+                        <p>No. The revision sheets are designed for quick review of selected themes. Build your
+                            understanding with standard sources and official material, then use concise notes to revise
+                            key points.</p>
+                    </div>
+                </div>
+                <div class="faq-item" data-category="books">
+                    <div class="faq-question" onclick="toggleFaq(this)" tabindex="0" role="button"
+                        aria-expanded="false">
+                        <span>10. Is the ₹99 Library Pass required to use every feature?</span>
+                        <div class="faq-toggle-icon">+</div>
+                    </div>
+                    <div class="faq-answer">
+                        <p>The page labels the Reference Library as a ₹99 Library Pass. Check the current unlock screen
+                            and terms before making any payment. Do not assume that this pass is required for features
+                            outside the library.</p>
+                    </div>
+                </div>
+                <div class="faq-item" data-category="planner">
+                    <div class="faq-question" onclick="toggleFaq(this)" tabindex="0" role="button"
+                        aria-expanded="false">
+                        <span>11. What happens if I clear my browser data?</span>
+                        <div class="faq-toggle-icon">+</div>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Clearing site data or local storage can remove saved tasks, notes, and progress from this
+                            browser. If your information is important, keep a separate backup of your notes before
+                            clearing browser data.</p>
+                    </div>
+                </div>
+                <div class="faq-item" data-category="ai">
+                    <div class="faq-question" onclick="toggleFaq(this)" tabindex="0" role="button"
+                        aria-expanded="false">
+                        <span>12. Are Current Affairs notes enough for the whole exam?</span>
+                        <div class="faq-toggle-icon">+</div>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Current Affairs notes are only one part of preparation. Connect important developments to the
+                            UPSC syllabus, revise static subjects, practise previous-year questions, and verify
+                            time-sensitive facts through reliable sources such as PIB and official publications.</p>
+                    </div>
+                </div>
+                <div class="faq-item" data-category="planner">
+                    <div class="faq-question" onclick="toggleFaq(this)" tabindex="0" role="button"
+                        aria-expanded="false">
+                        <span>13. Can I use Aspirora AI on a mobile phone?</span>
+                        <div class="faq-toggle-icon">+</div>
+                    </div>
+                    <div class="faq-answer">
+                        <p>The page includes responsive styling intended to adapt to smaller screens. For the best
+                            experience, use an updated browser. If a control or section looks crowded on your device,
+                            try rotating the screen or opening the page on a wider display.</p>
+                    </div>
+                </div>
+                <div class="faq-item" data-category="ai">
+                    <div class="faq-question" onclick="toggleFaq(this)" tabindex="0" role="button"
+                        aria-expanded="false">
+                        <span>14. Is Aspirora AI officially connected to UPSC?</span>
+                        <div class="faq-toggle-icon">+</div>
+                    </div>
+                    <div class="faq-answer">
+                        <p>No. Aspirora AI is an independent educational platform and is not affiliated with or endorsed
+                            by the Union Public Service Commission (UPSC). For exam notifications, eligibility, and
+                            official instructions, always consult the UPSC website.</p>
+                    </div>
+                </div>
+                <div class="faq-item" data-category="planner">
+                    <div class="faq-question" onclick="toggleFaq(this)" tabindex="0" role="button"
+                        aria-expanded="false">
+                        <span>15. Where should I check official exam updates?</span>
+                        <div class="faq-toggle-icon">+</div>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Use the official UPSC website for examination notices and instructions. For current affairs,
+                            cross-check important information against reliable primary sources, including PIB releases
+                            and relevant government publications.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer" id="footer">
+        <div class="container">
+            <div class="footer-cta-card">
+                <div class="cta-inner-grid">
+                    <div>
+                        <div class="sub-badge" style="margin-bottom:0.5rem;">⚡ DAILY EDITORIAL &amp; PYQ DIGEST</div>
+                        <h3 style="font-size:1.55rem; font-weight:800; color:#fff; margin-bottom:0.4rem;">Stay
+                            Consistent Until Prelims &amp; Mains</h3>
+                        <p style="font-size:0.88rem; color:#94a3b8;">Subscribe to receive daily GS mind map summaries
+                            and PIB/Editorial pointers.</p>
+                    </div>
+                    <div>
+                        <form class="cta-input-group" onsubmit="handleNewsletterSubmit(event)" novalidate>
+                            <input class="cta-email-input" id="footerEmailInput"
+                                placeholder="Enter your email address..." required type="email"
+                                aria-label="Email address" />
+                            <button class="btn btn-primary btn-pulse-glow" type="submit">Subscribe →</button>
+                        </form>
+                        <div id="footerFormFeedback"
+                            style="display:none; margin-top:0.5rem; font-size:0.82rem; font-weight:700;"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-nav-grid">
+                <div>
+                    <a class="brand-logo" href="#" style="color:#ffffff; margin-bottom:0.6rem;">
+                        <span class="brand-text" style="color:#fff;">ASPIRORA<span
+                                style="color:#ff6a00;">.AI</span></span>
+                    </a>
+                    <p style="font-size:0.84rem; color:#94a3b8; line-height:1.6;">
+                        Aspirora AI — Rise Beyond Your Rank. A comprehensive UPSC Civil Services Examination study
+                        workspace built for disciplined daily preparation.
+                    </p>
+                </div>
+                <div>
+                    <div class="footer-col-title">Study Workspace</div>
+                    <ul class="footer-link-list">
+                        <li><a href="#dashboard">Student Dashboard</a></li>
+                        <li><a href="#study-planner">Syllabus Tracker</a></li>
+                        <li><a href="#mains-sandbox">Mains Answer Lab</a></li>
+                        <li><a href="#current-affairs">Current Affairs</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <div class="footer-col-title">Revision &amp; Tests</div>
+                    <ul class="footer-link-list">
+                        <li><a href="#mindmap">Interactive Mind Maps</a></li>
+                        <li><a href="#books">Reference Library (₹99)</a></li>
+                        <li><a href="#tests">Prelims &amp; CSAT Mocks</a></li>
+                        <li><a href="#battle">1v1 Battle Arena</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <div class="footer-col-title">Official UPSC Links</div>
+                    <ul class="footer-link-list">
+                        <li><a href="https://upsc.gov.in" target="_blank" rel="noopener">UPSC Official Website ↗</a>
+                        </li>
+                        <li><a href="https://pib.gov.in" target="_blank" rel="noopener">PIB Releases ↗</a></li>
+                        <li><a href="https://ncert.nic.in/textbook.php" target="_blank" rel="noopener">NCERT Textbooks
+                                ↗</a></li>
+                        <li><a href="https://prsindia.org" target="_blank" rel="noopener">PRS Legislative Research ↗</a>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <div class="footer-col-title">Support</div>
+                    <ul class="footer-link-list">
+                        <li><a href="#faq">Platform FAQ</a></li>
+                        <li><a href="mailto:mentorship@aspirora.ai"
+                                style="color:var(--primary);">mentorship@aspirora.ai</a></li>
+                        <li style="font-size:0.75rem; color:#94a3b8;">Connaught Place, New Delhi</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-legal-bar">
+                <div style="max-width:720px;">
+                    <strong>Disclaimer:</strong> Aspirora AI is an independent educational platform and is not
+                    affiliated with or endorsed by the Union Public Service Commission (UPSC). Analytics charts use
+                    illustrative demo data.
+                </div>
+                <button class="btn btn-secondary btn-sm" onclick="window.scrollTo({top:0, behavior:'smooth'})"
+                    type="button">Back to Top ↑</button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal 1: Library Unlock Confirmation -->
+    <div class="modal-wrap" id="unlockModal" role="dialog" aria-modal="true" aria-labelledby="unlockModalHeading">
+        <div class="modal-card" style="text-align:center;">
+            <button class="modal-close-btn" onclick="closeUnlockModal()" type="button"
+                aria-label="Close modal">✕</button>
+            <div style="font-size:2.8rem; margin-bottom:0.4rem;">🎉</div>
+            <h3 id="unlockModalHeading"
+                style="color:var(--primary); font-size:1.4rem; margin-bottom:0.4rem; font-weight:800;">Reference Library
+                Unlocked!</h3>
+            <p style="color:var(--on-surface-variant); font-size:0.88rem; margin-bottom:1.3rem;">
+                Demo pass activated! All reference book revision sheets are unlocked. Click any book card to read the
+                structured notes.
+            </p>
+            <button class="btn btn-primary btn-block" onclick="closeUnlockModal()" type="button">Explore Books Now
+                →</button>
+        </div>
+    </div>
+
+    <!-- Modal 2: Premium Tier Info Modal -->
+    <div class="modal-wrap" id="battlePremiumModal" role="dialog" aria-modal="true" aria-labelledby="premModalHeading">
+        <div class="modal-card">
+            <button class="modal-close-btn" onclick="closeBattlePremiumModal()" type="button"
+                aria-label="Close modal">✕</button>
+            <span class="pill-badge">👑 ASPIRORA AI PREMIUM (DEMO)</span>
+            <h3 id="premModalHeading" style="color:var(--primary); font-size:1.4rem; margin:0.4rem 0; font-weight:800;">
+                Unlock Unlimited 1v1 Battles</h3>
+            <p style="color:var(--on-surface-variant); font-size:0.86rem; margin-bottom:1.2rem;">
+                Activate the interactive practice arena to test your Prelims speed recall under a 12-second timer.
+            </p>
+            <button class="btn btn-primary btn-block" onclick="activatePremiumBattle()" type="button">⚡ Activate Free
+                Practice Arena Now →</button>
+        </div>
+    </div>
+
+    <!-- Modal 3: Book Revision Sheet Reader -->
+    <div class="modal-wrap" id="bookReaderModal" role="dialog" aria-modal="true" aria-labelledby="bookModalTitle">
+        <div class="modal-card">
+            <button class="modal-close-btn" onclick="closeBookReaderModal()" type="button"
+                aria-label="Close modal">✕</button>
+            <span class="pill-badge" id="bookModalTag">GS REVISION SHEET</span>
+            <h3 id="bookModalTitle" style="font-size:1.3rem; font-weight:800; margin:0.4rem 0 0.8rem;">Indian Polity —
+                High-Yield Revision</h3>
+            <div id="bookModalContent"
+                style="font-size:0.86rem; line-height:1.65; background:var(--surface-low); padding:1rem; border-radius:12px; border:1px solid var(--outline); margin-bottom:1.2rem;">
+            </div>
+            <div style="display:flex; gap:0.6rem; justify-content:flex-end;">
+                <button class="btn btn-secondary btn-sm" onclick="closeBookReaderModal()" type="button">Close
+                    Reader</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 4: Interactive Mock Test Simulator -->
+    <div class="modal-wrap" id="practiceQuizModal" role="dialog" aria-modal="true" aria-labelledby="quizModalQuestion">
+        <div class="modal-card">
+            <button class="modal-close-btn" onclick="closePracticeQuizModal()" type="button"
+                aria-label="Close modal">✕</button>
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.6rem;">
+                <span class="pill-badge" id="quizModalBadge">UPSC PRELIMS SIMULATOR</span>
+                <span style="font-family:'JetBrains Mono', monospace; font-size:0.8rem; font-weight:700;"
+                    id="quizScoreTracker">Score: 0 / 0</span>
+            </div>
+            <h3 id="quizModalQuestion"
+                style="font-size:1rem; font-weight:700; line-height:1.5; margin-bottom:1rem; white-space:pre-line;">
+            </h3>
+            <div id="quizModalOptions" style="display:flex; flex-direction:column; gap:0.55rem; margin-bottom:1rem;">
+            </div>
+            <div id="quizModalExplanation"
+                style="display:none; font-size:0.84rem; background:var(--surface-low); border-left:3px solid var(--primary); padding:0.8rem; border-radius:8px; margin-bottom:1rem;">
+            </div>
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+                <button class="btn btn-secondary btn-sm" onclick="closePracticeQuizModal()" type="button">Finish &amp;
+                    Save Score</button>
+                <button class="btn btn-primary btn-sm" onclick="nextPracticeQuizQuestion()" type="button">Next Question
+                    →</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+
+</html>
