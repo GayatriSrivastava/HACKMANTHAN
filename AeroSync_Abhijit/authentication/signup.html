@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Crew Sign Up | AeroSync</title>
+
+    <link rel="stylesheet" href="authentication.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="navbar">
+
+        <a href="../landing/landing.html" class="logo">
+            <span class="logo-icon">✈</span> AeroSync
+        </a>
+
+        <nav>
+            <a href="../landing/landing.html">Home</a>
+            <a href="../dashboard/dashboard.html">Dashboard</a>
+            <a href="../bottleneck-radar/bottleneck-radar.html">Bottleneck Radar</a>
+            <a href="../contact/contact.html">Contact</a>
+            <a href="../feedback/feedback.html">Feedback</a>
+        </nav>
+
+        <a href="login.html" class="nav-button">Log In</a>
+
+    </header>
+
+
+    <main class="auth-layout">
+
+        <section class="auth-visual">
+
+            <span class="eyebrow">ONBOARD YOUR GROUND CREW</span>
+
+            <h1>Register Your Station &amp; Sector Role.</h1>
+
+            <p>
+                Join your airport turnaround workspace to update tasks, view cross-team dependencies, and respond to bottlenecks in real time.
+            </p>
+
+            <div class="auth-image-frame">
+                <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1000&q=80"
+                    alt="Commercial jet wing over runway">
+            </div>
+
+        </section>
+
+
+        <section class="auth-card">
+
+            <h2>Create AeroSync Account</h2>
+            <p class="auth-subtitle">Assign your department so AeroSync opens the right coordination view.</p>
+
+            <form id="signup-form">
+
+                <div class="form-group">
+                    <label for="signup-name">Full Name</label>
+                    <input type="text" id="signup-name" placeholder="Rohan Mehta" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="signup-email">Work Email</label>
+                    <input type="email" id="signup-email" placeholder="rohan.mehta@airline.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="signup-role">Assigned Department</label>
+                    <select id="signup-role">
+                        <option value="operations">Operations Manager / Supervisor</option>
+                        <option value="catering">Catering Team</option>
+                        <option value="cleaning">Cabin Cleaning Team</option>
+                        <option value="maintenance">Maintenance Team</option>
+                        <option value="refueling">Refueling Team</option>
+                        <option value="ramp">Baggage &amp; Ramp Team</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="signup-password">Create Password</label>
+                    <input type="password" id="signup-password" placeholder="Minimum 6 characters" required>
+                </div>
+
+                <button type="submit" class="primary-button full-width">
+                    Create Role Account →
+                </button>
+
+            </form>
+
+            <div id="auth-message" class="auth-message"></div>
+
+            <div class="auth-links">
+                <a href="login.html">Already registered? Log in</a>
+                <a href="forgot-password.html">Need password recovery?</a>
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+
+        <a href="../landing/landing.html" class="logo">
+            <span class="logo-icon">✈</span> AeroSync
+        </a>
+
+        <div class="footer-links">
+            <a href="../landing/landing.html">Home</a>
+            <a href="../contact/contact.html">Contact</a>
+            <a href="../feedback/feedback.html">Feedback</a>
+        </div>
+
+        <p class="copyright">© 2026 AeroSync. Station Onboarding.</p>
+
+    </footer>
+
+
+    <script src="authentication.js"></script>
+
+</body>
+
+</html>

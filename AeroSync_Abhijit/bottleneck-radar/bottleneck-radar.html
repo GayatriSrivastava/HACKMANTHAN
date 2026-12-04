@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Bottleneck Radar (MVP) | AeroSync</title>
+
+    <link rel="stylesheet" href="bottleneck-radar.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="app-shell">
+
+        <aside class="sidebar">
+
+            <div class="sidebar-top">
+
+                <a href="../landing/landing.html" class="brand-box">
+                    <span class="brand-icon">✈</span>
+                    <div>
+                        <strong class="brand-title">AeroSync</strong>
+                        <span class="brand-sub">BOTTLENECK RADAR</span>
+                    </div>
+                </a>
+
+                <nav class="side-nav">
+                    <a href="../dashboard/dashboard.html" class="side-link">Overview</a>
+                    <a href="bottleneck-radar.html" class="side-link active-link">Bottleneck Radar</a>
+                    <a href="../aircraft-360/aircraft-360.html" class="side-link">Aircraft 360°</a>
+                    <a href="../team-pulse/team-pulse.html" class="side-link">Team Pulse</a>
+                    <!-- <a href="../timeline/timeline.html" class="side-link">Timeline</a>
+                    <a href="../notifications/notifications.html" class="side-link">Escalations</a>
+                    <a href="../contact/contact.html" class="side-link">Contact Desk</a>
+                    <a href="../feedback/feedback.html" class="side-link">Crew Reviews</a> -->
+                </nav>
+
+            </div>
+
+            <div class="sidebar-footer">
+                <p class="sidebar-tagline">MVP • Impact &amp; Dependency Radar</p>
+                <a href="../authentication/login.html" class="logout-link">← Switch Role / Logout</a>
+            </div>
+
+        </aside>
+
+
+        <div class="workspace">
+
+            <header class="topbar">
+
+                <div class="topbar-left">
+                    <span class="live-pill">● RADAR LIVE</span>
+                    <span id="radar-clock" class="clock-text">Syncing stands...</span>
+                </div>
+
+                <div class="topbar-right">
+                    <button id="simulate-cascade-btn" class="secondary-button">
+                        Simulate Worst-Case Cascade
+                    </button>
+                    <a href="../notifications/notifications.html" class="primary-button">
+                        Escalation Center →
+                    </a>
+                </div>
+
+            </header>
+
+
+            <main class="main-content">
+
+                <section class="kpi-strip">
+
+                    <div class="kpi-card kpi-card-delayed">
+                        <span class="kpi-title">Active Bottlenecks</span>
+                        <strong id="bn-kpi-active" class="kpi-value">3</strong>
+                        <p class="kpi-sub">Holding back aircraft</p>
+                    </div>
+
+                    <div class="kpi-card kpi-card-warning">
+                        <span class="kpi-title">Downstream Tasks Blocked</span>
+                        <strong id="bn-kpi-blocked" class="kpi-value">7</strong>
+                        <p class="kpi-sub">Waiting on upstream teams</p>
+                    </div>
+
+                    <div class="kpi-card">
+                        <span class="kpi-title">Unresponsive Teams</span>
+                        <strong id="bn-kpi-silent" class="kpi-value">2</strong>
+                        <p class="kpi-sub">No update &gt; 10 mins</p>
+                    </div>
+
+                    <div class="kpi-card kpi-card-success">
+                        <span class="kpi-title">Cleared Today</span>
+                        <strong id="bn-kpi-cleared" class="kpi-value">0</strong>
+                        <p class="kpi-sub">Resolved via radar</p>
+                    </div>
+
+                </section>
+
+
+                <section class="board-panel">
+
+                    <div class="panel-header">
+
+                        <div>
+                            <h1>◎ Bottleneck Radar Board</h1>
+                            <p>Identifies which pending or delayed task is holding back downstream teams and quantifies turnaround impact.</p>
+                        </div>
+
+                        <div class="filter-bar">
+                            <button class="primary-button filter-btn" data-filter="all">All</button>
+                            <button class="secondary-button filter-btn" data-filter="Dly">Delayed</button>
+                            <button class="secondary-button filter-btn" data-filter="silent">Unresponsive</button>
+                            <button class="secondary-button filter-btn" data-filter="cleared">Cleared</button>
+                        </div>
+
+                    </div>
+
+                    <div id="radar-board" class="radar-grid"></div>
+
+                </section>
+
+
+                <section class="bottom-grid">
+
+                    <div class="bottom-card">
+
+                        <div class="bottom-header">
+                            <div>
+                                <h3>Cross-Team Dependency Alerts</h3>
+                                <p>Automatic visibility so teams never guess who they are waiting on</p>
+                            </div>
+                        </div>
+
+                        <div id="dependency-alerts" class="alerts-list"></div>
+
+                    </div>
+
+
+                    <div class="bottom-card">
+
+                        <div class="bottom-header">
+                            <div>
+                                <h3>Live Coordination Action Log</h3>
+                                <p>Pings, escalations, and live status changes from Bottleneck Radar</p>
+                            </div>
+                        </div>
+
+                        <ul id="radar-action-log" class="log-list"></ul>
+
+                    </div>
+
+                </section>
+
+            </main>
+
+        </div>
+
+    </div>
+
+
+    <div id="radar-why-modal" class="modal-overlay hidden">
+
+        <div class="modal-card">
+
+            <div class="modal-header">
+                <h3 id="radar-modal-title">Why Is This Bottleneck Critical?</h3>
+                <button id="radar-close-modal" class="secondary-button">Close</button>
+            </div>
+
+            <div id="radar-modal-body" class="modal-body"></div>
+
+        </div>
+
+    </div>
+
+
+    <script src="bottleneck-radar.js"></script>
+
+</body>
+
+</html>

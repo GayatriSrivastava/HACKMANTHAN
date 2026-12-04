@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Team Pulse &amp; Shared Feed | AeroSync</title>
+
+    <link rel="stylesheet" href="team-pulse.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="app-shell">
+
+        <aside class="sidebar">
+
+            <div class="sidebar-top">
+
+                <a href="../landing/landing.html" class="brand-box">
+                    <span class="brand-icon">✈</span>
+                    <div>
+                        <strong class="brand-title">AeroSync</strong>
+                        <span class="brand-sub">TEAM PULSE</span>
+                    </div>
+                </a>
+
+                <nav class="side-nav">
+                    <a href="../dashboard/dashboard.html" class="side-link">Overview</a>
+                    <a href="../bottleneck-radar/bottleneck-radar.html" class="side-link">Bottleneck Radar</a>
+                    <a href="../aircraft-360/aircraft-360.html" class="side-link">Aircraft 360°</a>
+                    <a href="team-pulse.html" class="side-link active-link">Team Pulse</a>
+                    <!-- <a href="../timeline/timeline.html" class="side-link">Timeline</a>
+                    <a href="../notifications/notifications.html" class="side-link">Escalations</a>
+                    <a href="../contact/contact.html" class="side-link">Contact Desk</a>
+                    <a href="../feedback/feedback.html" class="side-link">Crew Reviews</a> -->
+                </nav>
+
+            </div>
+
+            <div class="sidebar-footer">
+                <p class="sidebar-tagline">Shared Visibility • Live Feed</p>
+                <a href="../authentication/login.html" class="logout-link">← Switch Role / Logout</a>
+            </div>
+
+        </aside>
+
+
+        <div class="workspace">
+
+            <header class="topbar">
+
+                <div class="topbar-left">
+                    <span class="live-pill">● FEED LIVE</span>
+                    <span id="pulse-clock" class="clock-text">Syncing activity feed...</span>
+                </div>
+
+                <div class="topbar-right">
+                    <a href="../bottleneck-radar/bottleneck-radar.html" class="secondary-button">Bottleneck Radar</a>
+                    <a href="../dashboard/dashboard.html" class="primary-button">Back to Board →</a>
+                </div>
+
+            </header>
+
+
+            <main class="main-content">
+
+                <section class="kpi-strip">
+
+                    <div class="kpi-card">
+                        <span class="kpi-title">Total Feed Updates</span>
+                        <strong id="pulse-kpi-total" class="kpi-value">4</strong>
+                        <p class="kpi-sub">Visible across all teams</p>
+                    </div>
+
+                    <div class="kpi-card kpi-card-delayed">
+                        <span class="kpi-title">Blockers Reported</span>
+                        <strong id="pulse-kpi-blockers" class="kpi-value">2</strong>
+                        <p class="kpi-sub">Flagged for coordination</p>
+                    </div>
+
+                    <div class="kpi-card kpi-card-success">
+                        <span class="kpi-title">Proof Notes Attached</span>
+                        <strong id="pulse-kpi-proof" class="kpi-value">4</strong>
+                        <p class="kpi-sub">Verified completion records</p>
+                    </div>
+
+                    <div class="kpi-card">
+                        <span class="kpi-title">Active Aircraft</span>
+                        <strong class="kpi-value">6</strong>
+                        <p class="kpi-sub">Connected to shared feed</p>
+                    </div>
+
+                </section>
+
+
+                <section class="pulse-grid">
+
+                    <div class="panel-card">
+
+                        <h2>Post Update / Report Blocker</h2>
+                        <p class="panel-sub">Update task status, add comments, attach completion proof, and notify dependent teams.</p>
+
+                        <form id="pulse-form">
+
+                            <div class="form-group">
+                                <label for="pulse-team">Your Team</label>
+                                <select id="pulse-team">
+                                    <option value="Baggage Team">Baggage Team</option>
+                                    <option value="Catering Team">Catering Team</option>
+                                    <option value="Cleaning Crew">Cleaning Crew</option>
+                                    <option value="Engineering">Engineering / Maintenance</option>
+                                    <option value="Fuel Team">Fuel Team</option>
+                                    <option value="Ground Ops">Ground Ops</option>
+                                    <option value="Safety Officer">Safety Officer</option>
+                                    <option value="Gate Staff">Gate Staff</option>
+                                    <option value="Operations Lead">Operations Lead</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="pulse-flight">Assigned Aircraft</label>
+                                <select id="pulse-flight">
+                                    <option value="AI 203">AI 203 (Stand B12)</option>
+                                    <option value="BA 417">BA 417 (Stand A07)</option>
+                                    <option value="EK 602">EK 602 (Stand C03)</option>
+                                    <option value="6E 512">6E 512 (Stand D04)</option>
+                                    <option value="SQ 421">SQ 421 (Stand B05)</option>
+                                    <option value="QR 509">QR 509 (Stand A11)</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="pulse-status">Task Status</label>
+                                <select id="pulse-status">
+                                    <option value="WIP">In Progress (WIP)</option>
+                                    <option value="Done">Completed (Done)</option>
+                                    <option value="Dly">Blocker / Delayed (Dly)</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="pulse-notify">Notify Dependent Team</label>
+                                <select id="pulse-notify">
+                                    <option value="Operations Lead">Operations Lead</option>
+                                    <option value="Safety Officer">Safety Officer</option>
+                                    <option value="Gate Staff">Gate Staff</option>
+                                    <option value="Catering Team">Catering Team</option>
+                                    <option value="Fuel Team">Fuel Team</option>
+                                    <option value="Baggage Team">Baggage Team</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="pulse-comment">Progress Comment or Blocker Reason</label>
+                                <textarea id="pulse-comment" rows="3" placeholder="Example: Spare belt loader arrived at Stand B12; resuming aft cargo load." required></textarea>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="pulse-proof">Proof / Completion Reference (Optional)</label>
+                                <input type="text" id="pulse-proof" placeholder="Example: Photo_StandB12_Loader.jpg or Ticket #BG-209">
+                            </div>
+
+                            <button type="submit" class="primary-button full-width">
+                                Publish to Shared Activity Feed →
+                            </button>
+
+                        </form>
+
+                    </div>
+
+
+                    <div class="panel-card">
+
+                        <div class="feed-header">
+
+                            <div>
+                                <h2>Shared Operational Activity Feed</h2>
+                                <p class="panel-sub">Real-time cross-team log across every active stand.</p>
+                            </div>
+
+                            <select id="feed-filter">
+                                <option value="ALL">All Flights</option>
+                                <option value="AI 203">AI 203 Only</option>
+                                <option value="BA 417">BA 417 Only</option>
+                                <option value="EK 602">EK 602 Only</option>
+                                <option value="6E 512">6E 512 Only</option>
+                                <option value="SQ 421">SQ 421 Only</option>
+                                <option value="QR 509">QR 509 Only</option>
+                            </select>
+
+                        </div>
+
+                        <div id="shared-feed-list" class="feed-list"></div>
+
+                    </div>
+
+                </section>
+
+            </main>
+
+        </div>
+
+    </div>
+
+
+    <script src="team-pulse.js"></script>
+
+</body>
+
+</html>

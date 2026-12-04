@@ -1,0 +1,255 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #F3F7FB;
+    color: #173B5E;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.navbar {
+    height: 80px;
+    padding: 0 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #FFFFFF;
+    border-bottom: 1px solid #E1E9F0;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: 800;
+    color: #173B5E;
+}
+
+.logo-icon {
+    color: #247DB8;
+    margin-right: 8px;
+}
+
+nav {
+    display: flex;
+    gap: 28px;
+}
+
+nav a {
+    font-size: 14px;
+    font-weight: 600;
+    color: #718096;
+}
+
+nav a:hover {
+    color: #247DB8;
+}
+
+.nav-button,
+.primary-button {
+    background: #247DB8;
+    color: #FFFFFF;
+    padding: 13px 23px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.nav-button:hover,
+.primary-button:hover {
+    background: #173B5E;
+}
+
+.full-width {
+    width: 100%;
+}
+
+.auth-layout {
+    max-width: 1140px;
+    margin: 56px auto;
+    padding: 0 24px;
+    display: grid;
+    grid-template-columns: 1.05fr 1fr;
+    gap: 44px;
+    align-items: center;
+}
+
+.eyebrow {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.4px;
+    color: #247DB8;
+    margin-bottom: 10px;
+}
+
+.auth-visual h1 {
+    font-size: 36px;
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 14px;
+}
+
+.auth-visual p {
+    font-size: 15px;
+    color: #5A7184;
+    margin-bottom: 24px;
+}
+
+.auth-image-frame {
+    height: 250px;
+    border-radius: 14px;
+    overflow: hidden;
+    border: 1px solid #E1E9F0;
+    margin-bottom: 18px;
+    background: #173B5E;
+}
+
+.role-highlights {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.highlight-item {
+    background: #FFFFFF;
+    padding: 12px 16px;
+    border-radius: 10px;
+    border: 1px solid #E1E9F0;
+    border-left: 4px solid #247DB8;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.auth-card {
+    background: #FFFFFF;
+    padding: 36px;
+    border-radius: 16px;
+    border: 1px solid #E1E9F0;
+}
+
+.auth-card h2 {
+    font-size: 24px;
+    font-weight: 800;
+    margin-bottom: 6px;
+}
+
+.auth-subtitle {
+    font-size: 14px;
+    color: #5A7184;
+    margin-bottom: 24px;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 12px 14px;
+    border-radius: 8px;
+    border: 1px solid #CBD8E6;
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    color: #173B5E;
+    background: #F3F7FB;
+}
+
+.auth-message {
+    margin-top: 16px;
+}
+
+.msg-success {
+    background: #E8F6F0;
+    color: #21966B;
+    border: 1px solid #21966B;
+    padding: 12px 14px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.msg-warning {
+    background: #FEF5E3;
+    color: #B47B12;
+    border: 1px solid #E6A52E;
+    padding: 12px 14px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.auth-links {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 22px;
+    padding-top: 18px;
+    border-top: 1px solid #E1E9F0;
+    font-size: 13px;
+    font-weight: 600;
+    color: #247DB8;
+}
+
+.auth-links a:hover {
+    color: #173B5E;
+}
+
+footer {
+    background: #FFFFFF;
+    border-top: 1px solid #E1E9F0;
+    padding: 40px 7%;
+    text-align: center;
+    margin-top: 50px;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    margin: 16px 0;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.copyright {
+    font-size: 13px;
+    color: #718096;
+}
+
+@media (max-width: 900px) {
+    .auth-layout {
+        grid-template-columns: 1fr;
+    }
+
+    nav {
+        display: none;
+    }
+}

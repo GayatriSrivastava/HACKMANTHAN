@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Team Login | AeroSync</title>
+
+    <link rel="stylesheet" href="authentication.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="navbar">
+
+        <a href="../landing/landing.html" class="logo">
+            <span class="logo-icon">✈</span> AeroSync
+        </a>
+
+        <nav>
+            <a href="../landing/landing.html">Home</a>
+            <a href="../dashboard/dashboard.html">Dashboard</a>
+            <a href="../bottleneck-radar/bottleneck-radar.html">Bottleneck Radar</a>
+            <a href="../contact/contact.html">Contact</a>
+            <a href="../feedback/feedback.html">Feedback</a>
+        </nav>
+
+        <a href="signup.html" class="nav-button">Create Account</a>
+
+    </header>
+
+
+    <main class="auth-layout">
+
+        <section class="auth-visual">
+
+            <span class="eyebrow">ROLE-BASED ACCESS • SHARED VISIBILITY</span>
+
+            <h1>Sign In to Your Operational Sector.</h1>
+
+            <p>
+                Every team views live progress across all aircraft while editing permissions stay locked to your assigned department.
+            </p>
+
+            <div class="auth-image-frame">
+                <img src="https://images.unsplash.com/photo-1540962351504-03099e0a754b?auto=format&fit=crop&w=1000&q=80"
+                    alt="Aircraft parked at airport gate during turnaround">
+            </div>
+
+            <div class="role-highlights">
+                <div class="highlight-item">Operations Manager / Supervisor: Full fleet escalation control</div>
+                <div class="highlight-item">Ground Teams: Live priority queue + shared fleet view</div>
+            </div>
+
+        </section>
+
+
+        <section class="auth-card">
+
+            <h2>Log In to AeroSync</h2>
+            <p class="auth-subtitle">Choose your department to open its tailored priority dashboard.</p>
+
+            <form id="login-form">
+
+                <div class="form-group">
+                    <label for="login-role">Select Department / Role</label>
+                    <select id="login-role">
+                        <option value="operations">Operations Manager / Supervisor</option>
+                        <option value="catering">Catering Team</option>
+                        <option value="cleaning">Cabin Cleaning Team</option>
+                        <option value="maintenance">Maintenance Team</option>
+                        <option value="refueling">Refueling Team</option>
+                        <option value="ramp">Baggage &amp; Ramp Team</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="login-email">Work Email</label>
+                    <input type="email" id="login-email" placeholder="ops.lead@airline.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="login-password">Password</label>
+                    <input type="password" id="login-password" placeholder="Enter your password" required>
+                </div>
+
+                <button type="submit" class="primary-button full-width">
+                    Open Role Dashboard →
+                </button>
+
+            </form>
+
+            <div id="auth-message" class="auth-message"></div>
+
+            <div class="auth-links">
+                <a href="forgot-password.html">Forgot password?</a>
+                <a href="signup.html">New crew member? Sign up</a>
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+
+        <a href="../landing/landing.html" class="logo">
+            <span class="logo-icon">✈</span> AeroSync
+        </a>
+
+        <div class="footer-links">
+            <a href="../landing/landing.html">Home</a>
+            <a href="../contact/contact.html">Contact</a>
+            <a href="../feedback/feedback.html">Feedback</a>
+        </div>
+
+        <p class="copyright">© 2026 AeroSync. Role-Based Operations Access.</p>
+
+    </footer>
+
+
+    <script src="authentication.js"></script>
+
+</body>
+
+</html>
