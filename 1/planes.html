@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Turnaround Control — Aircraft Board</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="planes">
+  <div class="app-shell">
+    <aside id="sidebar" class="sidebar" aria-label="Primary Navigation">
+      <div class="sidebar-brand">
+        <div class="brand-logo" aria-hidden="true">✈</div>
+        <div>
+          <span class="brand-title">TURNAROUND CONTROL</span>
+          <span class="brand-sub">AIRPORT OPS • LIVE</span>
+        </div>
+        <button type="button" id="sidebar-close-btn" class="icon-btn mobile-only" aria-label="Close navigation menu">✕</button>
+      </div>
+
+      <nav class="sidebar-nav">
+        <a href="dashboard.html" class="nav-link">
+          <span class="nav-icon" aria-hidden="true">🏠</span>
+          <span>Overview</span>
+        </a>
+        <a href="planes.html" class="nav-link active" aria-current="page">
+          <span class="nav-icon" aria-hidden="true">🛫</span>
+          <span>Aircraft Board</span>
+        </a>
+        <a href="teams.html" class="nav-link">
+          <span class="nav-icon" aria-hidden="true">👥</span>
+          <span>Task Management</span>
+        </a>
+        <a href="reports.html" class="nav-link">
+          <span class="nav-icon" aria-hidden="true">📊</span>
+          <span>Reports</span>
+        </a>
+        <a href="activity.html" class="nav-link">
+          <span class="nav-icon" aria-hidden="true">🕒</span>
+          <span>Activity Log</span>
+        </a>
+        <a href="settings.html" class="nav-link">
+          <span class="nav-icon" aria-hidden="true">⚙️</span>
+          <span>Settings</span>
+        </a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <p class="tagline">On Time. Every Time.</p>
+        <a href="index.html" id="logout-link" class="nav-link logout-link">
+          <span class="nav-icon" aria-hidden="true">↪</span>
+          <span>Switch Role / Logout</span>
+        </a>
+      </div>
+    </aside>
+
+    <div id="sidebar-backdrop" class="sidebar-backdrop" hidden></div>
+
+    <div class="main-column">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button type="button" id="menu-toggle-btn" class="icon-btn mobile-only" aria-label="Open navigation menu" aria-expanded="false">☰</button>
+          <span class="live-pill"><span class="live-dot" aria-hidden="true"></span> LIVE</span>
+          <span id="live-clock" class="clock-readout" aria-live="polite">Loading clock...</span>
+        </div>
+
+        <div class="topbar-right">
+          <div class="notif-wrapper">
+            <button type="button" id="notif-btn" class="icon-btn notif-btn" aria-label="Operational notifications" aria-expanded="false">
+              <span aria-hidden="true">🔔</span>
+              <span id="notif-badge" class="notif-badge">0</span>
+            </button>
+            <div id="notif-dropdown" class="notif-dropdown" hidden>
+              <div class="notif-header">
+                <strong>Operational Alerts</strong>
+                <a href="activity.html">View Log</a>
+              </div>
+              <ul id="notif-list" class="notif-list"></ul>
+            </div>
+          </div>
+
+          <div class="user-chip">
+            <span id="user-avatar" class="user-avatar">OP</span>
+            <div class="user-meta">
+              <span id="user-name" class="user-name">Operator</span>
+              <span id="user-role" class="user-role">Admin</span>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main class="content-area">
+        <section class="panel-card" aria-labelledby="add-plane-heading">
+          <div class="panel-header">
+            <div>
+              <h1 id="add-plane-heading" class="panel-title">🛫 Aircraft Turnaround Fleet</h1>
+              <p class="panel-subtitle">Add new flights, filter by status, sort by departure time, or inspect details</p>
+            </div>
+          </div>
+
+          <form id="add-plane-form" class="plane-form-grid" novalidate>
+            <div class="form-group">
+              <label for="new-flight">Flight Number *</label>
+              <input type="text" id="new-flight" placeholder="e.g., AI 508" required />
+            </div>
+
+            <div class="form-group">
+              <label for="new-aircraft">Aircraft Type *</label>
+              <input type="text" id="new-aircraft" placeholder="e.g., Airbus A320neo" required />
+            </div>
+
+            <div class="form-group">
+              <label for="new-gate">Gate / Stand *</label>
+              <input type="text" id="new-gate" placeholder="e.g., Stand B14" required />
+            </div>
+
+            <div class="form-group">
+              <label for="new-departure">Departure Time *</label>
+              <input type="datetime-local" id="new-departure" required />
+            </div>
+
+            <div class="form-group form-submit-col">
+              <button type="submit" class="btn btn-primary">+ Add Plane</button>
+            </div>
+          </form>
+          <p id="add-plane-error" class="form-error" role="alert"></p>
+        </section>
+
+        <section class="panel-card" aria-labelledby="fleet-table-heading">
+          <div class="toolbar-row">
+            <h2 id="fleet-table-heading" class="panel-title">All Active Planes</h2>
+            <div class="toolbar-controls">
+              <input
+                type="search"
+                id="plane-search"
+                class="search-input"
+                placeholder="Search flight, aircraft, gate..."
+                aria-label="Search planes"
+              />
+              <select id="plane-status-filter" aria-label="Filter planes by status">
+                <option value="ALL">All Statuses</option>
+                <option value="On Track">On Track</option>
+                <option value="At Risk">At Risk</option>
+                <option value="Delayed">Delayed</option>
+                <option value="Ready to Depart">Ready to Depart</option>
+              </select>
+              <select id="plane-sort" aria-label="Sort planes">
+                <option value="departure-asc">Sort: Departure (Soonest)</option>
+                <option value="departure-desc">Sort: Departure (Latest)</option>
+                <option value="progress-desc">Sort: Progress (High → Low)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="table-responsive">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Flight</th>
+                  <th>Aircraft</th>
+                  <th>Gate</th>
+                  <th>Departure / Countdown</th>
+                  <th>Progress</th>
+                  <th>Status</th>
+                  <th>Held Back By</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="planes-table-body"></tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- Edit Plane Modal -->
+  <dialog id="edit-plane-modal" class="modal" aria-labelledby="edit-plane-title">
+    <form id="edit-plane-form" class="modal-box" novalidate>
+      <div class="modal-header">
+        <h2 id="edit-plane-title">Edit Aircraft Details</h2>
+        <button type="button" id="edit-plane-close" class="icon-btn" aria-label="Close modal">✕</button>
+      </div>
+      <input type="hidden" id="edit-plane-id" />
+      <div class="form-group">
+        <label for="edit-flight">Flight Number *</label>
+        <input type="text" id="edit-flight" required />
+      </div>
+      <div class="form-group">
+        <label for="edit-aircraft">Aircraft Type *</label>
+        <input type="text" id="edit-aircraft" required />
+      </div>
+      <div class="form-group">
+        <label for="edit-gate">Gate / Stand *</label>
+        <input type="text" id="edit-gate" required />
+      </div>
+      <div class="form-group">
+        <label for="edit-departure">Departure Time *</label>
+        <input type="datetime-local" id="edit-departure" required />
+      </div>
+      <p id="edit-plane-error" class="form-error" role="alert"></p>
+      <div class="modal-actions">
+        <button type="button" id="edit-plane-cancel" class="btn btn-secondary">Cancel</button>
+        <button type="submit" class="btn btn-primary">Save Changes</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- Delete Confirmation Modal -->
+  <dialog id="delete-plane-modal" class="modal" aria-labelledby="delete-plane-title">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h2 id="delete-plane-title">Remove Aircraft</h2>
+        <button type="button" id="delete-plane-close" class="icon-btn" aria-label="Close modal">✕</button>
+      </div>
+      <p id="delete-plane-msg" class="modal-context"></p>
+      <div class="modal-actions">
+        <button type="button" id="delete-plane-cancel" class="btn btn-secondary">Cancel</button>
+        <button type="button" id="delete-plane-confirm" class="btn btn-danger">Delete Plane</button>
+      </div>
+    </div>
+  </dialog>
+
+  <div id="toast-container" class="toast-container" aria-live="polite" aria-atomic="true"></div>
+  <script src="script.js"></script>
+</body>
+</html>

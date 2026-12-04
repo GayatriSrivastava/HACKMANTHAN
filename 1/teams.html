@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Turnaround Control — Team Task Management</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="teams">
+  <div class="app-shell">
+    <aside id="sidebar" class="sidebar" aria-label="Primary Navigation">
+      <div class="sidebar-brand">
+        <div class="brand-logo" aria-hidden="true">✈</div>
+        <div>
+          <span class="brand-title">TURNAROUND CONTROL</span>
+          <span class="brand-sub">AIRPORT OPS • LIVE</span>
+        </div>
+        <button type="button" id="sidebar-close-btn" class="icon-btn mobile-only" aria-label="Close navigation menu">✕</button>
+      </div>
+
+      <nav class="sidebar-nav">
+        <a href="dashboard.html" class="nav-link">
+          <span class="nav-icon" aria-hidden="true">🏠</span>
+          <span>Overview</span>
+        </a>
+        <a href="planes.html" class="nav-link">
+          <span class="nav-icon" aria-hidden="true">🛫</span>
+          <span>Aircraft Board</span>
+        </a>
+        <a href="teams.html" class="nav-link active" aria-current="page">
+          <span class="nav-icon" aria-hidden="true">👥</span>
+          <span>Task Management</span>
+        </a>
+        <a href="reports.html" class="nav-link">
+          <span class="nav-icon" aria-hidden="true">📊</span>
+          <span>Reports</span>
+        </a>
+        <a href="activity.html" class="nav-link">
+          <span class="nav-icon" aria-hidden="true">🕒</span>
+          <span>Activity Log</span>
+        </a>
+        <a href="settings.html" class="nav-link">
+          <span class="nav-icon" aria-hidden="true">⚙️</span>
+          <span>Settings</span>
+        </a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <p class="tagline">On Time. Every Time.</p>
+        <a href="index.html" id="logout-link" class="nav-link logout-link">
+          <span class="nav-icon" aria-hidden="true">↪</span>
+          <span>Switch Role / Logout</span>
+        </a>
+      </div>
+    </aside>
+
+    <div id="sidebar-backdrop" class="sidebar-backdrop" hidden></div>
+
+    <div class="main-column">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button type="button" id="menu-toggle-btn" class="icon-btn mobile-only" aria-label="Open navigation menu" aria-expanded="false">☰</button>
+          <span class="live-pill"><span class="live-dot" aria-hidden="true"></span> LIVE</span>
+          <span id="live-clock" class="clock-readout" aria-live="polite">Loading clock...</span>
+        </div>
+
+        <div class="topbar-right">
+          <div class="notif-wrapper">
+            <button type="button" id="notif-btn" class="icon-btn notif-btn" aria-label="Operational notifications" aria-expanded="false">
+              <span aria-hidden="true">🔔</span>
+              <span id="notif-badge" class="notif-badge">0</span>
+            </button>
+            <div id="notif-dropdown" class="notif-dropdown" hidden>
+              <div class="notif-header">
+                <strong>Operational Alerts</strong>
+                <a href="activity.html">View Log</a>
+              </div>
+              <ul id="notif-list" class="notif-list"></ul>
+            </div>
+          </div>
+
+          <div class="user-chip">
+            <span id="user-avatar" class="user-avatar">OP</span>
+            <div class="user-meta">
+              <span id="user-name" class="user-name">Operator</span>
+              <span id="user-role" class="user-role">Admin</span>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main class="content-area">
+        <section class="panel-card" aria-labelledby="teams-heading">
+          <div class="panel-header">
+            <div>
+              <h1 id="teams-heading" class="panel-title">👥 Team-Wise Task View</h1>
+              <p id="team-permission-note" class="panel-subtitle"></p>
+            </div>
+          </div>
+
+          <div id="team-tabs" class="tabs-bar" role="tablist" aria-label="Operational Teams"></div>
+          <div id="team-summary-strip" class="team-summary-strip"></div>
+
+          <div class="table-responsive">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Flight</th>
+                  <th>Gate</th>
+                  <th>Task</th>
+                  <th>Owner Team</th>
+                  <th>Departure</th>
+                  <th>Status</th>
+                  <th>Delay Reason / Notes</th>
+                </tr>
+              </thead>
+              <tbody id="team-tasks-body"></tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- Delay Reason Modal -->
+  <dialog id="delay-modal" class="modal" aria-labelledby="delay-modal-title">
+    <form id="delay-form" class="modal-box">
+      <div class="modal-header">
+        <h2 id="delay-modal-title">Reason for Task Delay</h2>
+        <button type="button" id="delay-modal-close" class="icon-btn" aria-label="Close modal">✕</button>
+      </div>
+      <p id="delay-task-info" class="modal-context"></p>
+      <div class="form-group">
+        <label for="delay-reason-input">Enter delay reason</label>
+        <textarea id="delay-reason-input" rows="3" required></textarea>
+      </div>
+      <p id="delay-error" class="form-error" role="alert"></p>
+      <div class="modal-actions">
+        <button type="button" id="delay-cancel-btn" class="btn btn-secondary">Cancel</button>
+        <button type="submit" class="btn btn-danger">Save Delay</button>
+      </div>
+    </form>
+  </dialog>
+
+  <div id="toast-container" class="toast-container" aria-live="polite" aria-atomic="true"></div>
+  <script src="script.js"></script>
+</body>
+</html>

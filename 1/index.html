@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Turnaround Control — Sign In</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="login-page" data-page="login">
+  <div class="login-container">
+    <main class="login-card" aria-labelledby="login-heading">
+      <div class="brand-header">
+        <div class="brand-logo" aria-hidden="true">✈</div>
+        <div>
+          <h1 id="login-heading">TURNAROUND CONTROL</h1>
+          <p class="brand-subtitle">AIRPORT OPERATIONS • SHARED LIVE BOARD</p>
+        </div>
+      </div>
+
+      <p class="login-desc">
+        Select your operational team or role to view shared turnaround progress, spot bottlenecks, and update task statuses.
+      </p>
+
+      <form id="login-form" class="form-stack" novalidate>
+        <div class="form-group">
+          <label for="login-name">Operator Name</label>
+          <input
+            type="text"
+            id="login-name"
+            name="operatorName"
+            placeholder="e.g., Alex Morgan"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="login-role">Operational Role</label>
+          <select id="login-role" name="role" required>
+            <option value="">Choose your role...</option>
+            <option value="Admin">Admin (Full Control)</option>
+            <option value="Ground Ops">Ground Ops</option>
+            <option value="Fuel Team">Fuel Team</option>
+            <option value="Cleaning Crew">Cleaning Crew</option>
+            <option value="Catering">Catering</option>
+            <option value="Baggage Team">Baggage Team</option>
+            <option value="Engineering">Engineering</option>
+            <option value="Safety Officer">Safety Officer</option>
+            <option value="Gate Staff">Gate Staff</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="login-passcode">Demo Shift Passcode</label>
+          <input
+            type="password"
+            id="login-passcode"
+            name="passcode"
+            placeholder="Enter any 4+ characters (e.g., RAMP2026)"
+            required
+          />
+        </div>
+
+        <p id="login-error" class="form-error" role="alert" aria-live="polite"></p>
+
+        <button type="submit" class="btn btn-primary btn-full">
+          Enter Turnaround Dashboard
+        </button>
+      </form>
+
+      <div class="login-footer-note">
+        <span>Offline Demo Mode • Data saved locally in browser</span>
+        <button type="button" id="login-theme-btn" class="btn btn-ghost btn-sm">
+          Switch Theme
+        </button>
+      </div>
+    </main>
+  </div>
+
+  <div id="toast-container" class="toast-container" aria-live="polite" aria-atomic="true"></div>
+  <script src="script.js"></script>
+</body>
+</html>
