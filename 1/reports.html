@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Turnaround Control — Reports &amp; Delays</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="reports">
+  <div class="app-shell">
+    <aside id="sidebar" class="sidebar" aria-label="Primary Navigation">
+      <div class="sidebar-brand">
+        <div class="brand-logo" aria-hidden="true">✈</div>
+        <div>
+          <span class="brand-title">TURNAROUND CONTROL</span>
+          <span class="brand-sub">AIRPORT OPS • LIVE</span>
+        </div>
+        <button type="button" id="sidebar-close-btn" class="icon-btn mobile-only" aria-label="Close navigation menu">✕</button>
+      </div>
+
+      <nav class="sidebar-nav">
+        <a href="dashboard.html" class="nav-link">
+          <span class="nav-icon" aria-hidden="true">🏠</span>
+          <span>Overview</span>
+        </a>
+        <a href="planes.html" class="nav-link">
+          <span class="nav-icon" aria-hidden="true">🛫</span>
+          <span>Aircraft Board</span>
+        </a>
+        <a href="teams.html" class="nav-link">
+          <span class="nav-icon" aria-hidden="true">👥</span>
+          <span>Task Management</span>
+        </a>
+        <a href="reports.html" class="nav-link active" aria-current="page">
+          <span class="nav-icon" aria-hidden="true">📊</span>
+          <span>Reports</span>
+        </a>
+        <a href="activity.html" class="nav-link">
+          <span class="nav-icon" aria-hidden="true">🕒</span>
+          <span>Activity Log</span>
+        </a>
+        <a href="settings.html" class="nav-link">
+          <span class="nav-icon" aria-hidden="true">⚙️</span>
+          <span>Settings</span>
+        </a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <p class="tagline">On Time. Every Time.</p>
+        <a href="index.html" id="logout-link" class="nav-link logout-link">
+          <span class="nav-icon" aria-hidden="true">↪</span>
+          <span>Switch Role / Logout</span>
+        </a>
+      </div>
+    </aside>
+
+    <div id="sidebar-backdrop" class="sidebar-backdrop" hidden></div>
+
+    <div class="main-column">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button type="button" id="menu-toggle-btn" class="icon-btn mobile-only" aria-label="Open navigation menu" aria-expanded="false">☰</button>
+          <span class="live-pill"><span class="live-dot" aria-hidden="true"></span> LIVE</span>
+          <span id="live-clock" class="clock-readout" aria-live="polite">Loading clock...</span>
+        </div>
+
+        <div class="topbar-right">
+          <div class="notif-wrapper">
+            <button type="button" id="notif-btn" class="icon-btn notif-btn" aria-label="Operational notifications" aria-expanded="false">
+              <span aria-hidden="true">🔔</span>
+              <span id="notif-badge" class="notif-badge">0</span>
+            </button>
+            <div id="notif-dropdown" class="notif-dropdown" hidden>
+              <div class="notif-header">
+                <strong>Operational Alerts</strong>
+                <a href="activity.html">View Log</a>
+              </div>
+              <ul id="notif-list" class="notif-list"></ul>
+            </div>
+          </div>
+
+          <div class="user-chip">
+            <span id="user-avatar" class="user-avatar">OP</span>
+            <div class="user-meta">
+              <span id="user-name" class="user-name">Operator</span>
+              <span id="user-role" class="user-role">Admin</span>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main class="content-area">
+        <section class="panel-card" aria-labelledby="reports-heading">
+          <div class="panel-header report-header-actions">
+            <div>
+              <h1 id="reports-heading" class="panel-title">📊 Turnaround Performance &amp; Delay Report</h1>
+              <p class="panel-subtitle">Fleet completion averages, bottleneck team analysis, and exportable records</p>
+            </div>
+            <div class="btn-row no-print">
+              <button type="button" id="export-csv-btn" class="btn btn-primary">Export CSV</button>
+              <button type="button" id="print-report-btn" class="btn btn-secondary">Print Report</button>
+            </div>
+          </div>
+
+          <div class="report-kpis">
+            <div class="report-stat">
+              <span class="stat-label">Average Turnaround Progress</span>
+              <strong id="avg-progress-val" class="stat-big">0%</strong>
+            </div>
+            <div class="report-stat report-stat-alert">
+              <span class="stat-label">Top Bottleneck Team</span>
+              <strong id="top-bottleneck-team" class="stat-big">—</strong>
+            </div>
+            <div class="report-stat">
+              <span class="stat-label">Total Delayed Tasks</span>
+              <strong id="total-delayed-tasks" class="stat-big">0</strong>
+            </div>
+          </div>
+        </section>
+
+        <div class="lower-grid">
+          <section class="panel-card" aria-labelledby="team-delay-heading">
+            <h2 id="team-delay-heading" class="panel-title">Delays &amp; Bottlenecks by Team</h2>
+            <div id="team-delay-bars" class="bar-chart-list"></div>
+          </section>
+
+          <section class="panel-card" aria-labelledby="plane-delay-heading">
+            <h2 id="plane-delay-heading" class="panel-title">Progress &amp; Delays by Plane</h2>
+            <div class="table-responsive">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Flight</th>
+                    <th>Status</th>
+                    <th>Progress</th>
+                    <th>Delayed Tasks</th>
+                    <th>Blocker</th>
+                  </tr>
+                </thead>
+                <tbody id="report-planes-body"></tbody>
+              </table>
+            </div>
+          </section>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <div id="toast-container" class="toast-container" aria-live="polite" aria-atomic="true"></div>
+  <script src="script.js"></script>
+</body>
+</html>
