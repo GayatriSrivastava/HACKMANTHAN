@@ -1,0 +1,1204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>One Campus — Smart Campus Companion</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Toast Container -->
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <!-- =========================================================
+       VIEW 1: PUBLIC LANDING PAGE
+  ========================================================== -->
+  <div id="landing-view" class="app-view">
+    <header class="landing-nav">
+      <div class="container nav-inner">
+        <a href="#hero" class="brand-logo" data-nav-landing="hero">
+          <span class="brand-mark">1C</span>
+          <span class="brand-text">One Campus</span>
+        </a>
+        <nav class="nav-links" id="landing-nav-links">
+          <a href="#hero">Home</a>
+          <a href="#features">Features</a>
+          <a href="#how-it-works">How It Works</a>
+          <a href="#campus-experience">Campus Life</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <div class="nav-actions">
+          <button type="button" class="btn btn-ghost" id="nav-login-btn">Log In</button>
+          <button type="button" class="btn btn-primary" id="nav-get-started-btn">Get Started</button>
+          <button type="button" class="mobile-menu-toggle" id="landing-mobile-toggle" aria-label="Toggle Menu">☰</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section id="hero" class="hero-section">
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <div class="eyebrow-pill">
+              <span class="dot-live"></span>
+              <span>Unified University Operating System</span>
+            </div>
+            <h1 class="hero-title">Your entire campus. One connected experience.</h1>
+            <p class="hero-subtitle">
+              No more scattered WhatsApp threads, missed deadlines, or outdated portals. Track attendance recovery, reserve lab seats, detect event clashes, and manage campus life from one cohesive workspace.
+            </p>
+            <div class="hero-cta-group">
+              <button type="button" class="btn btn-primary btn-lg" id="hero-get-started-btn">Launch Student Portal</button>
+              <a href="#features" class="btn btn-secondary btn-lg">Explore Features</a>
+            </div>
+            <div class="hero-trust-bar">
+              <div class="trust-stat">
+                <strong>14+</strong>
+                <span>Campus Modules</span>
+              </div>
+              <div class="trust-divider"></div>
+              <div class="trust-stat">
+                <strong>Zero</strong>
+                <span>Schedule Clashes</span>
+              </div>
+              <div class="trust-divider"></div>
+              <div class="trust-stat">
+                <strong>Demo Ready</strong>
+                <span>Instant Login</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="hero-image-frame">
+              <img
+                src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1200&q=80"
+                alt="University students collaborating on a modern campus"
+                class="hero-main-img"
+              />
+              <div class="floating-card floating-card-top">
+                <div class="fc-icon fc-success">✓</div>
+                <div>
+                  <div class="fc-label">Attendance Recovery</div>
+                  <div class="fc-value">82.4% • Safe Standing</div>
+                </div>
+              </div>
+              <div class="floating-card floating-card-bottom">
+                <div class="fc-icon fc-warning">⚡</div>
+                <div>
+                  <div class="fc-label">Clash Detector Active</div>
+                  <div class="fc-value">1 Overlap Flagged Today</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Features Grid -->
+      <section id="features" class="section-block bg-white">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-kicker">Core Capabilities</span>
+            <h2>Everything your semester demands, engineered into one hub</h2>
+            <p>Designed for students, faculty, and campus administration with automated verification workflows.</p>
+          </div>
+          <div class="features-grid">
+            <article class="feature-card">
+              <div class="feature-icon">📅</div>
+              <h3>Smart Timetable & Clash Guard</h3>
+              <p>Daily and weekly schedules with real-time overlap detection between lectures and campus events.</p>
+            </article>
+            <article class="feature-card">
+              <div class="feature-icon">📊</div>
+              <h3>Attendance Recovery Calculator</h3>
+              <p>Exact mathematical calculation of consecutive classes needed to hit the 75% policy threshold plus medical/hackathon exemptions.</p>
+            </article>
+            <article class="feature-card">
+              <div class="feature-icon">🔍</div>
+              <h3>Anti-Fraud Lost & Found</h3>
+              <p>Multi-claim verification holds, lost-vs-found date validation, ownership proof checks, and CCTV review workflows.</p>
+            </article>
+            <article class="feature-card">
+              <div class="feature-icon">🎟️</div>
+              <h3>Campus Events & Hackathons</h3>
+              <p>Discover technical fests, workshops, and seminars with one-click registration and deadline tracking.</p>
+            </article>
+            <article class="feature-card">
+              <div class="feature-icon">💻</div>
+              <h3>Lab Seat Reservations</h3>
+              <p>Inspect workstation availability across campus labs and reserve specific PCs without double-booking conflicts.</p>
+            </article>
+            <article class="feature-card">
+              <div class="feature-icon">👩‍🏫</div>
+              <h3>Faculty Availability & Slots</h3>
+              <p>Check live office status and book structured doubt-clearing appointments with professors.</p>
+            </article>
+            <article class="feature-card">
+              <div class="feature-icon">💳</div>
+              <h3>Fees, Receipts & Extensions</h3>
+              <p>View semester balances, download instant fee receipts, and submit formal deadline extension requests.</p>
+            </article>
+            <article class="feature-card">
+              <div class="feature-icon">🔔</div>
+              <h3>Unified Notification Center</h3>
+              <p>Centralized alerts for timetable clashes, fee deadlines, claim updates, and urgent department notices.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- How It Works -->
+      <section id="how-it-works" class="section-block">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-kicker">Workflow</span>
+            <h2>From scattered portals to complete clarity in three steps</h2>
+          </div>
+          <div class="steps-grid">
+            <div class="step-card">
+              <span class="step-num">01</span>
+              <h3>Sign in with your Student ID</h3>
+              <p>Access your personalized workspace using your university credentials or launch the pre-loaded demo account in one click.</p>
+            </div>
+            <div class="step-card">
+              <span class="step-num">02</span>
+              <h3>Monitor Academic & Campus Pulse</h3>
+              <p>Review today's lectures, check canteen crowd density, spot timetable clashes, and track assignment deadlines.</p>
+            </div>
+            <div class="step-card">
+              <span class="step-num">03</span>
+              <h3>Submit Verified Requests</h3>
+              <p>Reserve lab computers, claim lost belongings with proof, or request attendance/fee considerations with transparent status tracking.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Campus Experience Gallery -->
+      <section id="campus-experience" class="section-block bg-white">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-kicker">Campus Experience</span>
+            <h2>Built for modern university life</h2>
+            <p>Connecting classrooms, innovation labs, libraries, and student communities.</p>
+          </div>
+          <div class="campus-gallery">
+            <div class="gallery-card gallery-large">
+              <img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=1000&q=80" alt="University campus quad and academic buildings" />
+              <div class="gallery-overlay">
+                <span class="badge badge-info">Smart Infrastructure</span>
+                <h3>Central Academic & Innovation Hub</h3>
+                <p>Synchronized room schedules, faculty hours, and department notices.</p>
+              </div>
+            </div>
+            <div class="gallery-card">
+              <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=80" alt="Students working in computer laboratory" />
+              <div class="gallery-overlay">
+                <span class="badge badge-success">Live Occupancy</span>
+                <h3>High-Performance Computing Labs</h3>
+              </div>
+            </div>
+            <div class="gallery-card">
+              <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=800&q=80" alt="University library study space" />
+              <div class="gallery-overlay">
+                <span class="badge badge-warning">Resource Access</span>
+                <h3>Digital Library & Collaborative Zones</h3>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Benefits / CTA Banner -->
+      <section id="contact" class="section-block">
+        <div class="container">
+          <div class="cta-banner">
+            <div class="cta-banner-text">
+              <span class="section-kicker light">Ready to Experience One Campus?</span>
+              <h2>Step inside the unified student command center</h2>
+              <p>Explore the complete interactive prototype with realistic academic records, simulated admin approvals, and persistent local storage.</p>
+            </div>
+            <div class="cta-banner-actions">
+              <button type="button" class="btn btn-primary btn-lg" id="banner-demo-btn">Instant Demo Login</button>
+              <button type="button" class="btn btn-outline-light btn-lg" id="banner-signup-btn">Create Student Account</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="landing-footer">
+      <div class="container footer-grid">
+        <div>
+          <div class="brand-logo">
+            <span class="brand-mark">1C</span>
+            <span class="brand-text">One Campus</span>
+          </div>
+          <p class="footer-desc">One campus. Everything connected. Built for university students, faculty, and administrative transparency.</p>
+        </div>
+        <div>
+          <h4>Platform</h4>
+          <ul class="footer-links">
+            <li><a href="#features">Smart Timetable</a></li>
+            <li><a href="#features">Attendance Recovery</a></li>
+            <li><a href="#features">Lost & Found Protocol</a></li>
+            <li><a href="#features">Lab Reservations</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Campus Helpdesk</h4>
+          <ul class="footer-links">
+            <li>support@onecampus.edu</li>
+            <li>Admin Block, Room 104</li>
+            <li>Mon – Sat • 8:30 AM – 6:00 PM</li>
+          </ul>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <span>© 2026 One Campus Companion • Frontend Hackathon Prototype</span>
+        <span>Demo Data Stored Locally in Browser</span>
+      </div>
+    </footer>
+  </div>
+
+  <!-- =========================================================
+       VIEW 2: AUTHENTICATION PAGES (LOGIN / SIGNUP / FORGOT)
+  ========================================================== -->
+  <div id="auth-view" class="app-view hidden">
+    <div class="auth-shell">
+      <div class="auth-brand-panel">
+        <button type="button" class="btn btn-outline-light btn-sm back-home-btn" id="auth-back-home">← Back to Website</button>
+        <div class="auth-brand-body">
+          <div class="brand-logo light">
+            <span class="brand-mark">1C</span>
+            <span class="brand-text">One Campus</span>
+          </div>
+          <h2>Everything your university life needs, in one calm workspace.</h2>
+          <p>Manage lectures, calculate exact attendance targets, verify lost belongings, and reserve campus labs effortlessly.</p>
+          <div class="auth-demo-callout">
+            <div class="demo-callout-header">
+              <span class="badge badge-info">Hackathon Demo Access</span>
+            </div>
+            <p><strong>Email:</strong> aarav.sharma@onecampus.edu</p>
+            <p><strong>Password:</strong> Campus@2026</p>
+            <button type="button" class="btn btn-primary btn-sm full-width" id="quick-demo-login-btn">Fill & Sign In with Demo Account</button>
+          </div>
+        </div>
+        <div class="auth-panel-note">
+          Frontend prototype notice: Credentials and records are stored locally in your browser's LocalStorage for demonstration.
+        </div>
+      </div>
+
+      <div class="auth-form-panel">
+        <!-- LOGIN FORM -->
+        <div id="login-card" class="auth-card">
+          <div class="auth-card-header">
+            <h1>Welcome back</h1>
+            <p>Sign in to access your Smart Campus Companion.</p>
+          </div>
+          <div id="login-alert" class="form-alert hidden"></div>
+          <form id="login-form" novalidate>
+            <div class="form-group">
+              <label for="login-email">University Email</label>
+              <input type="email" id="login-email" placeholder="aarav.sharma@onecampus.edu" required />
+            </div>
+            <div class="form-group">
+              <div class="label-row">
+                <label for="login-password">Password</label>
+                <button type="button" class="link-btn" id="goto-forgot-btn">Forgot password?</button>
+              </div>
+              <div class="password-input-wrap">
+                <input type="password" id="login-password" placeholder="Enter your password" required />
+                <button type="button" class="toggle-pass-btn" data-target="login-password">Show</button>
+              </div>
+            </div>
+            <div class="form-row-between">
+              <label class="checkbox-label">
+                <input type="checkbox" id="login-remember" checked />
+                <span>Remember session on this device</span>
+              </label>
+            </div>
+            <button type="submit" class="btn btn-primary full-width btn-lg">Sign In to Dashboard</button>
+          </form>
+          <div class="auth-switch-footer">
+            New to One Campus? <button type="button" class="link-btn" id="goto-signup-btn">Create student account</button>
+          </div>
+        </div>
+
+        <!-- SIGNUP FORM -->
+        <div id="signup-card" class="auth-card hidden">
+          <div class="auth-card-header">
+            <h1>Create student account</h1>
+            <p>Register with your university details to initialize your dashboard.</p>
+          </div>
+          <div id="signup-alert" class="form-alert hidden"></div>
+          <form id="signup-form" novalidate>
+            <div class="form-grid-2">
+              <div class="form-group">
+                <label for="signup-name">Full Name</label>
+                <input type="text" id="signup-name" placeholder="e.g., Riya Verma" required />
+              </div>
+              <div class="form-group">
+                <label for="signup-id">Student ID</label>
+                <input type="text" id="signup-id" placeholder="e.g., OC2026108" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="signup-email">University Email</label>
+              <input type="email" id="signup-email" placeholder="riya.verma@onecampus.edu" required />
+            </div>
+            <div class="form-grid-2">
+              <div class="form-group">
+                <label for="signup-dept">Department</label>
+                <select id="signup-dept" required>
+                  <option value="">Select department</option>
+                  <option value="Computer Science & Engineering">Computer Science & Engineering</option>
+                  <option value="Electronics & Communication">Electronics & Communication</option>
+                  <option value="Mechanical Engineering">Mechanical Engineering</option>
+                  <option value="Business & Management">Business & Management</option>
+                  <option value="Design & Architecture">Design & Architecture</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="signup-semester">Semester</label>
+                <select id="signup-semester" required>
+                  <option value="">Select semester</option>
+                  <option value="Semester 1">Semester 1</option>
+                  <option value="Semester 2">Semester 2</option>
+                  <option value="Semester 3">Semester 3</option>
+                  <option value="Semester 4">Semester 4</option>
+                  <option value="Semester 5">Semester 5</option>
+                  <option value="Semester 6">Semester 6</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-grid-2">
+              <div class="form-group">
+                <label for="signup-password">Password</label>
+                <div class="password-input-wrap">
+                  <input type="password" id="signup-password" placeholder="Min. 6 characters" required />
+                  <button type="button" class="toggle-pass-btn" data-target="signup-password">Show</button>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="signup-confirm">Confirm Password</label>
+                <input type="password" id="signup-confirm" placeholder="Repeat password" required />
+              </div>
+            </div>
+            <button type="submit" class="btn btn-primary full-width btn-lg">Create Account & Enter</button>
+          </form>
+          <div class="auth-switch-footer">
+            Already registered? <button type="button" class="link-btn" id="goto-login-from-signup">Sign in instead</button>
+          </div>
+        </div>
+
+        <!-- FORGOT PASSWORD FORM -->
+        <div id="forgot-card" class="auth-card hidden">
+          <div class="auth-card-header">
+            <h1>Reset password</h1>
+            <p>Enter your registered university email to simulate a password recovery link.</p>
+          </div>
+          <div id="forgot-alert" class="form-alert hidden"></div>
+          <form id="forgot-form" novalidate>
+            <div class="form-group">
+              <label for="forgot-email">Registered University Email</label>
+              <input type="email" id="forgot-email" placeholder="aarav.sharma@onecampus.edu" required />
+            </div>
+            <button type="submit" class="btn btn-primary full-width btn-lg">Send Simulated Reset Link</button>
+          </form>
+          <div class="auth-switch-footer">
+            Remembered your password? <button type="button" class="link-btn" id="goto-login-from-forgot">Back to sign in</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       VIEW 3: AUTHENTICATED STUDENT DASHBOARD
+  ========================================================== -->
+  <div id="dashboard-view" class="app-view hidden">
+    <div class="dashboard-layout" id="dashboard-layout">
+      <!-- Sidebar Overlay for Mobile -->
+      <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+
+      <!-- Sidebar -->
+      <aside class="sidebar" id="dashboard-sidebar">
+        <div class="sidebar-header">
+          <div class="brand-logo">
+            <span class="brand-mark">1C</span>
+            <span class="brand-text sidebar-label">One Campus</span>
+          </div>
+          <button type="button" class="icon-btn sidebar-collapse-btn" id="sidebar-collapse-btn" title="Collapse Sidebar">☰</button>
+        </div>
+
+        <nav class="sidebar-nav" id="sidebar-nav" aria-label="Dashboard Sections">
+          <button type="button" class="sidebar-item active" data-section="overview">
+            <span class="nav-ico">🏠</span><span class="sidebar-label">Overview</span>
+          </button>
+          <button type="button" class="sidebar-item" data-section="timetable">
+            <span class="nav-ico">📅</span><span class="sidebar-label">My Timetable</span>
+          </button>
+          <button type="button" class="sidebar-item" data-section="attendance">
+            <span class="nav-ico">📊</span><span class="sidebar-label">Attendance</span>
+          </button>
+          <button type="button" class="sidebar-item" data-section="assignments">
+            <span class="nav-ico">📝</span><span class="sidebar-label">Assignments</span>
+          </button>
+          <button type="button" class="sidebar-item" data-section="events">
+            <span class="nav-ico">🎟️</span><span class="sidebar-label">Campus Events</span>
+          </button>
+          <button type="button" class="sidebar-item" data-section="lost-found">
+            <span class="nav-ico">🔍</span><span class="sidebar-label">Lost & Found</span>
+          </button>
+          <button type="button" class="sidebar-item" data-section="facilities">
+            <span class="nav-ico">🏛️</span><span class="sidebar-label">Campus Facilities</span>
+          </button>
+          <button type="button" class="sidebar-item" data-section="reservations">
+            <span class="nav-ico">💻</span><span class="sidebar-label">Reservations</span>
+          </button>
+          <button type="button" class="sidebar-item" data-section="faculty">
+            <span class="nav-ico">👩‍🏫</span><span class="sidebar-label">Faculty</span>
+          </button>
+          <button type="button" class="sidebar-item" data-section="fees">
+            <span class="nav-ico">💳</span><span class="sidebar-label">Fees & Records</span>
+          </button>
+          <button type="button" class="sidebar-item" data-section="announcements">
+            <span class="nav-ico">📢</span><span class="sidebar-label">Announcements</span>
+          </button>
+          <button type="button" class="sidebar-item" data-section="whatsapp">
+            <span class="nav-ico">💬</span><span class="sidebar-label">WhatsApp Groups</span>
+          </button>
+          <button type="button" class="sidebar-item" data-section="support">
+            <span class="nav-ico">🛟</span><span class="sidebar-label">Support</span>
+          </button>
+          <button type="button" class="sidebar-item" data-section="settings">
+            <span class="nav-ico">⚙️</span><span class="sidebar-label">Settings</span>
+          </button>
+        </nav>
+
+        <div class="sidebar-footer">
+          <button type="button" class="sidebar-item logout-item" id="sidebar-logout-btn">
+            <span class="nav-ico">🚪</span><span class="sidebar-label">Log Out</span>
+          </button>
+        </div>
+      </aside>
+
+      <!-- Main Content Shell -->
+      <div class="dashboard-main">
+        <!-- Top Bar -->
+        <header class="topbar">
+          <div class="topbar-left">
+            <button type="button" class="icon-btn mobile-drawer-btn" id="mobile-drawer-btn" aria-label="Open Navigation">☰</button>
+            <div>
+              <h2 id="topbar-section-title" class="topbar-title">Overview</h2>
+              <p id="topbar-date-display" class="topbar-subtitle">Thursday, December 3, 2026</p>
+            </div>
+          </div>
+
+          <div class="topbar-right">
+            <!-- Admin Simulation Mode Toggle -->
+            <label class="admin-sim-toggle" title="Reveal simulated university admin review controls inside Attendance, Fees, and Lost & Found">
+              <input type="checkbox" id="admin-sim-checkbox" />
+              <span class="sim-pill">Admin Review Mode</span>
+            </label>
+
+            <!-- Notification Bell -->
+            <div class="notif-wrapper">
+              <button type="button" class="icon-btn notif-bell-btn" id="notif-bell-btn" aria-label="Notifications">
+                🔔
+                <span class="notif-badge" id="topbar-notif-badge">0</span>
+              </button>
+              <div class="notif-dropdown hidden" id="notif-dropdown">
+                <div class="notif-dropdown-header">
+                  <strong>Notifications</strong>
+                  <button type="button" class="link-btn text-xs" id="dropdown-mark-all-read">Mark all read</button>
+                </div>
+                <div id="notif-dropdown-list" class="notif-dropdown-list"></div>
+                <div class="notif-dropdown-footer">
+                  <button type="button" class="btn btn-ghost btn-sm full-width" id="view-all-notifs-btn">Open Full Notification Center</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- User Chip -->
+            <button type="button" class="user-profile-chip" id="topbar-profile-chip">
+              <span class="avatar-circle" id="topbar-avatar">AS</span>
+              <div class="user-chip-info">
+                <span class="user-chip-name" id="topbar-user-name">Aarav Sharma</span>
+                <span class="user-chip-id" id="topbar-user-id">OC2026042</span>
+              </div>
+            </button>
+          </div>
+        </header>
+
+        <!-- Dynamic Content Container -->
+        <main class="dashboard-content">
+          <!-- SECTION 1: OVERVIEW -->
+          <section id="section-overview" class="dash-section">
+            <div class="welcome-banner">
+              <div>
+                <span class="badge badge-info" id="overview-dept-badge">Computer Science & Engineering • Semester 3</span>
+                <h1 id="overview-welcome-heading">Welcome back, Aarav!</h1>
+                <p>Here is your live academic standing, schedule clash status, and campus pulse for today.</p>
+              </div>
+              <div class="welcome-banner-actions">
+                <button type="button" class="btn btn-primary" data-jump="timetable">View Full Timetable</button>
+                <button type="button" class="btn btn-secondary" data-jump="attendance">Attendance Calculator</button>
+              </div>
+            </div>
+
+            <!-- Clash Detector Alert Box -->
+            <div id="overview-clash-container" class="clash-container"></div>
+
+            <!-- KPI Summary Row -->
+            <div class="kpi-grid">
+              <div class="kpi-card">
+                <div class="kpi-top">
+                  <span class="kpi-label">Overall Attendance</span>
+                  <span class="kpi-icon bg-blue-soft">📊</span>
+                </div>
+                <div class="kpi-value" id="kpi-attendance-val">78.5%</div>
+                <div class="kpi-meta" id="kpi-attendance-meta">Policy Target: 75% (Demo)</div>
+              </div>
+              <div class="kpi-card">
+                <div class="kpi-top">
+                  <span class="kpi-label">Today's Classes</span>
+                  <span class="kpi-icon bg-green-soft">📚</span>
+                </div>
+                <div class="kpi-value" id="kpi-classes-val">4</div>
+                <div class="kpi-meta" id="kpi-classes-meta">2 Completed • 1 Upcoming • 1 Missed</div>
+              </div>
+              <div class="kpi-card">
+                <div class="kpi-top">
+                  <span class="kpi-label">Pending Assignments</span>
+                  <span class="kpi-icon bg-yellow-soft">📝</span>
+                </div>
+                <div class="kpi-value" id="kpi-assignments-val">3</div>
+                <div class="kpi-meta" id="kpi-assignments-meta">1 Overdue requires attention</div>
+              </div>
+              <div class="kpi-card">
+                <div class="kpi-top">
+                  <span class="kpi-label">Fee Balance Due</span>
+                  <span class="kpi-icon bg-red-soft">💳</span>
+                </div>
+                <div class="kpi-value" id="kpi-fee-val">₹18,500</div>
+                <div class="kpi-meta" id="kpi-fee-meta">Due in 7 days</div>
+              </div>
+            </div>
+
+            <!-- Two Column Main Overview -->
+            <div class="overview-grid">
+              <div class="card">
+                <div class="card-header">
+                  <h3>Today's Schedule & Status</h3>
+                  <button type="button" class="link-btn" data-jump="timetable">Weekly View →</button>
+                </div>
+                <div id="overview-today-classes" class="stack-list"></div>
+              </div>
+
+              <div class="card">
+                <div class="card-header">
+                  <h3>Campus Occupancy Pulse</h3>
+                  <button type="button" class="link-btn" data-jump="facilities">All Facilities →</button>
+                </div>
+                <div id="overview-occupancy-widget"></div>
+              </div>
+
+              <div class="card">
+                <div class="card-header">
+                  <h3>Priority Assignments</h3>
+                  <button type="button" class="link-btn" data-jump="assignments">Manage All →</button>
+                </div>
+                <div id="overview-assignments-list" class="stack-list"></div>
+              </div>
+
+              <div class="card">
+                <div class="card-header">
+                  <h3>Upcoming Events & Notices</h3>
+                  <button type="button" class="link-btn" data-jump="events">Explore Events →</button>
+                </div>
+                <div id="overview-events-announcements" class="stack-list"></div>
+              </div>
+            </div>
+          </section>
+
+          <!-- SECTION 2: MY TIMETABLE -->
+          <section id="section-timetable" class="dash-section hidden">
+            <div class="section-toolbar">
+              <div>
+                <h2>My Academic Timetable</h2>
+                <p class="text-muted">Switch between Today's status tracker and the full Weekly grid. Event clashes are flagged automatically.</p>
+              </div>
+              <div class="segmented-control">
+                <button type="button" class="seg-btn active" data-tt-view="daily">Today's Classes</button>
+                <button type="button" class="seg-btn" data-tt-view="weekly">Weekly Grid</button>
+              </div>
+            </div>
+
+            <div id="timetable-clash-banner"></div>
+
+            <div id="timetable-daily-panel">
+              <div id="daily-timetable-list" class="timetable-cards-grid"></div>
+            </div>
+
+            <div id="timetable-weekly-panel" class="hidden">
+              <div class="table-responsive card">
+                <table class="data-table weekly-table" id="weekly-timetable-table">
+                  <thead>
+                    <tr>
+                      <th>Time Slot</th>
+                      <th>Monday</th>
+                      <th>Tuesday</th>
+                      <th>Wednesday</th>
+                      <th>Thursday (Today)</th>
+                      <th>Friday</th>
+                    </tr>
+                  </thead>
+                  <tbody id="weekly-timetable-tbody"></tbody>
+                </table>
+              </div>
+            </div>
+          </section>
+
+          <!-- SECTION 3: ATTENDANCE MANAGEMENT -->
+          <section id="section-attendance" class="dash-section hidden">
+            <div class="section-toolbar">
+              <div>
+                <h2>Attendance & Recovery Intelligence</h2>
+                <p class="text-muted">Illustrative configurable demo policy: <strong>75% minimum attendance</strong> required for semester eligibility.</p>
+              </div>
+              <button type="button" class="btn btn-primary" id="open-exemption-modal-btn">+ Request Attendance Consideration</button>
+            </div>
+
+            <!-- Interactive Attendance Recovery Calculator -->
+            <div class="card calculator-card">
+              <div class="card-header">
+                <div>
+                  <span class="badge badge-info">Interactive Mathematical Tool</span>
+                  <h3>Attendance Recovery Calculator</h3>
+                </div>
+                <button type="button" class="btn btn-secondary btn-sm" id="load-sample-recovery-btn">Test 28/40 Scenario</button>
+              </div>
+              <div class="calc-grid">
+                <div class="calc-inputs">
+                  <div class="form-group">
+                    <label for="calc-subject-select">Quick-fill from Subject (or enter custom numbers)</label>
+                    <select id="calc-subject-select">
+                      <option value="custom">-- Custom Manual Input --</option>
+                    </select>
+                  </div>
+                  <div class="form-grid-3">
+                    <div class="form-group">
+                      <label for="calc-total">Total Conducted</label>
+                      <input type="number" id="calc-total" min="0" value="40" />
+                    </div>
+                    <div class="form-group">
+                      <label for="calc-attended">Lectures Attended</label>
+                      <input type="number" id="calc-attended" min="0" value="28" />
+                    </div>
+                    <div class="form-group">
+                      <label for="calc-target">Required % (Demo Policy)</label>
+                      <input type="number" id="calc-target" min="1" max="100" value="75" />
+                    </div>
+                  </div>
+                </div>
+                <div class="calc-output-box" id="calc-output-box">
+                  <!-- Populated dynamically by JS -->
+                </div>
+              </div>
+            </div>
+
+            <!-- Subject-wise Attendance Cards -->
+            <h3 class="subsection-title">Subject-wise Attendance Breakdown</h3>
+            <div id="subject-attendance-grid" class="attendance-grid"></div>
+
+            <!-- Attendance Consideration / Exemption Requests -->
+            <div class="card mt-24">
+              <div class="card-header">
+                <div>
+                  <h3>My Attendance Consideration Requests</h3>
+                  <p class="text-muted text-sm">Simulated administrative workflow — submitting proof logs a pending review without altering attendance automatically.</p>
+                </div>
+              </div>
+              <div id="exemption-requests-list" class="stack-list"></div>
+            </div>
+          </section>
+
+          <!-- SECTION 4: ASSIGNMENTS -->
+          <section id="section-assignments" class="dash-section hidden">
+            <div class="section-toolbar">
+              <div>
+                <h2>Assignments & Submissions</h2>
+                <p class="text-muted">Track pending coursework, overdue tasks, and completed submissions.</p>
+              </div>
+              <button type="button" class="btn btn-primary" id="open-assignment-modal-btn">+ Add Assignment</button>
+            </div>
+
+            <div class="filter-bar">
+              <div class="segmented-control">
+                <button type="button" class="seg-btn active" data-assign-filter="all">All</button>
+                <button type="button" class="seg-btn" data-assign-filter="pending">Pending</button>
+                <button type="button" class="seg-btn" data-assign-filter="overdue">Overdue</button>
+                <button type="button" class="seg-btn" data-assign-filter="completed">Completed</button>
+              </div>
+              <input type="search" id="assignment-search-input" class="search-input" placeholder="Search by title or subject..." />
+            </div>
+
+            <div id="overdue-assignments-alert" class="hidden"></div>
+            <div id="assignments-list-container" class="assignments-grid"></div>
+          </section>
+
+          <!-- SECTION 5: CAMPUS EVENTS -->
+          <section id="section-events" class="dash-section hidden">
+            <div class="section-toolbar">
+              <div>
+                <h2>Campus Events & Hackathons</h2>
+                <p class="text-muted">Discover fests, technical competitions, and workshops. Automatic clash warnings check against your timetable.</p>
+              </div>
+              <div class="segmented-control">
+                <button type="button" class="seg-btn active" data-event-tab="discover">Discover Events</button>
+                <button type="button" class="seg-btn" data-event-tab="registered">My Registrations</button>
+              </div>
+            </div>
+
+            <div class="filter-bar">
+              <input type="search" id="event-search-input" class="search-input" placeholder="Search events, organizers, or venues..." />
+              <select id="event-category-filter" class="filter-select">
+                <option value="All">All Categories</option>
+                <option value="Hackathons">Hackathons</option>
+                <option value="Technical competitions">Technical competitions</option>
+                <option value="Cultural events">Cultural events</option>
+                <option value="Workshops">Workshops</option>
+                <option value="Seminars">Seminars</option>
+                <option value="Sports">Sports</option>
+              </select>
+            </div>
+
+            <div id="events-grid-container" class="events-grid"></div>
+          </section>
+
+          <!-- SECTION 6: LOST & FOUND (MAJOR FEATURE) -->
+          <section id="section-lost-found" class="dash-section hidden">
+            <div class="section-toolbar">
+              <div>
+                <h2>Smart Lost & Found Verification Portal</h2>
+                <p class="text-muted">Protected by anti-fraud holding windows (2–5 days demo policy), date validation, proof checks, and CCTV review requests.</p>
+              </div>
+              <div class="btn-group">
+                <button type="button" class="btn btn-secondary" id="open-report-lost-btn">Report Lost Item</button>
+                <button type="button" class="btn btn-primary" id="open-report-found-btn">+ Log Found Item</button>
+                <button type="button" class="btn btn-outline-danger" id="open-cctv-modal-btn">Request CCTV Review</button>
+              </div>
+            </div>
+
+            <!-- Lost & Found Metrics -->
+            <div class="kpi-grid kpi-grid-6" id="lf-stats-grid"></div>
+
+            <!-- Sub-navigation Tabs -->
+            <div class="filter-bar">
+              <div class="segmented-control">
+                <button type="button" class="seg-btn active" data-lf-tab="found">Found Items Board</button>
+                <button type="button" class="seg-btn" data-lf-tab="lost">Reported Lost Items</button>
+                <button type="button" class="seg-btn" data-lf-tab="claims">Verification & Claims</button>
+                <button type="button" class="seg-btn" data-lf-tab="cctv">CCTV Review Requests</button>
+              </div>
+              <div class="filter-controls" id="lf-search-controls">
+                <input type="search" id="lf-search-input" class="search-input" placeholder="Search items or locations..." />
+                <select id="lf-category-filter" class="filter-select">
+                  <option value="All">All Categories</option>
+                  <option value="Electronics">Electronics</option>
+                  <option value="Jewellery">Jewellery</option>
+                  <option value="Books">Books</option>
+                  <option value="Bags">Bags</option>
+                  <option value="Accessories">Accessories</option>
+                  <option value="Documents">Documents</option>
+                  <option value="Other">Other</option>
+                </select>
+              </div>
+            </div>
+
+            <div id="lf-tab-content"></div>
+          </section>
+
+          <!-- SECTION 7: CAMPUS FACILITIES -->
+          <section id="section-facilities" class="dash-section hidden">
+            <div class="section-toolbar">
+              <div>
+                <h2>Campus Facilities & Live Pulse</h2>
+                <p class="text-muted">Simulated campus occupancy indicators for demonstration purposes (not connected to live hardware sensors).</p>
+              </div>
+              <button type="button" class="btn btn-secondary" id="simulate-crowd-btn">Simulate Canteen Refresh</button>
+            </div>
+
+            <!-- Canteen Crowd Monitor -->
+            <div class="card mb-24" id="canteen-monitor-card"></div>
+
+            <!-- Laboratory Computer Availability -->
+            <div class="card">
+              <div class="card-header">
+                <div>
+                  <h3>Laboratory Computer Availability</h3>
+                  <p class="text-muted text-sm">Inspect workstation status across campus labs or reserve an open PC.</p>
+                </div>
+                <div class="filter-controls">
+                  <select id="facility-lab-select" class="filter-select"></select>
+                  <label class="checkbox-label">
+                    <input type="checkbox" id="facility-only-available" />
+                    <span>Available PCs only</span>
+                  </label>
+                </div>
+              </div>
+              <div id="facility-lab-summary" class="lab-summary-strip"></div>
+              <div id="facility-pc-grid" class="pc-grid"></div>
+            </div>
+          </section>
+
+          <!-- SECTION 8: RESERVATIONS -->
+          <section id="section-reservations" class="dash-section hidden">
+            <div class="section-toolbar">
+              <div>
+                <h2>Campus Reservations</h2>
+                <p class="text-muted">Book laboratory computers or schedule faculty doubt-clearing appointments with clash prevention.</p>
+              </div>
+            </div>
+
+            <div class="two-col-forms">
+              <!-- Lab Computer Reservation Form -->
+              <div class="card">
+                <h3>Reserve a Laboratory Workstation</h3>
+                <form id="lab-reservation-form" class="mt-16" novalidate>
+                  <div class="form-group">
+                    <label for="res-lab-select">Select Laboratory</label>
+                    <select id="res-lab-select" required></select>
+                  </div>
+                  <div class="form-grid-2">
+                    <div class="form-group">
+                      <label for="res-lab-date">Date</label>
+                      <input type="date" id="res-lab-date" required />
+                    </div>
+                    <div class="form-group">
+                      <label for="res-lab-slot">Time Slot</label>
+                      <select id="res-lab-slot" required>
+                        <option value="09:00 - 11:00">09:00 AM - 11:00 AM</option>
+                        <option value="11:00 - 13:00">11:00 AM - 01:00 PM</option>
+                        <option value="14:00 - 16:00">02:00 PM - 04:00 PM</option>
+                        <option value="16:00 - 18:00">04:00 PM - 06:00 PM</option>
+                      </select>
+                    </div>
+                  </div>
+                  <div class="form-group">
+                    <label for="res-pc-select">Available Workstation</label>
+                    <select id="res-pc-select" required></select>
+                  </div>
+                  <button type="submit" class="btn btn-primary full-width">Confirm Lab Reservation</button>
+                </form>
+              </div>
+
+              <!-- Faculty Appointment Form -->
+              <div class="card">
+                <h3>Book Faculty Appointment</h3>
+                <form id="faculty-appointment-form" class="mt-16" novalidate>
+                  <div class="form-group">
+                    <label for="res-faculty-select">Select Faculty Member</label>
+                    <select id="res-faculty-select" required></select>
+                  </div>
+                  <div class="form-grid-2">
+                    <div class="form-group">
+                      <label for="res-fac-date">Appointment Date</label>
+                      <input type="date" id="res-fac-date" required />
+                    </div>
+                    <div class="form-group">
+                      <label for="res-fac-slot">Available Slot</label>
+                      <select id="res-fac-slot" required></select>
+                    </div>
+                  </div>
+                  <div class="form-group">
+                    <label for="res-fac-reason">Reason for Meeting</label>
+                    <input type="text" id="res-fac-reason" placeholder="e.g., Data Structures project architecture review" required />
+                  </div>
+                  <button type="submit" class="btn btn-primary full-width">Request Appointment</button>
+                </form>
+              </div>
+            </div>
+
+            <!-- Active Reservations List -->
+            <div class="two-col-forms mt-24">
+              <div class="card">
+                <h3>My Lab Reservations</h3>
+                <div id="my-lab-reservations-list" class="stack-list mt-16"></div>
+              </div>
+              <div class="card">
+                <h3>My Faculty Appointments</h3>
+                <div id="my-faculty-appointments-list" class="stack-list mt-16"></div>
+              </div>
+            </div>
+          </section>
+
+          <!-- SECTION 9: FACULTY DIRECTORY -->
+          <section id="section-faculty" class="dash-section hidden">
+            <div class="section-toolbar">
+              <div>
+                <h2>Faculty Directory & Availability</h2>
+                <p class="text-muted">Simulated departmental schedules for academic consultation.</p>
+              </div>
+              <div class="filter-controls">
+                <input type="search" id="faculty-search-input" class="search-input" placeholder="Search by name, subject, or department..." />
+                <select id="faculty-status-filter" class="filter-select">
+                  <option value="All">All Statuses</option>
+                  <option value="Available for Doubts">Available for Doubts</option>
+                  <option value="Taking Lecture">Taking Lecture</option>
+                  <option value="In Another Class">In Another Class</option>
+                  <option value="Busy">Busy</option>
+                  <option value="On Break">On Break</option>
+                </select>
+              </div>
+            </div>
+
+            <div id="faculty-directory-grid" class="faculty-grid"></div>
+          </section>
+
+          <!-- SECTION 10: FEES & RECORDS -->
+          <section id="section-fees" class="dash-section hidden">
+            <div class="section-toolbar">
+              <div>
+                <h2>Fees & Academic Financial Records</h2>
+                <p class="text-muted">Monitor tuition installments, download payment receipts, or apply for a deadline extension.</p>
+              </div>
+              <button type="button" class="btn btn-primary" id="open-fee-extension-btn">Request Fee Extension</button>
+            </div>
+
+            <div id="fee-summary-cards" class="kpi-grid"></div>
+
+            <div class="overview-grid mt-24">
+              <div class="card">
+                <div class="card-header">
+                  <h3>Transaction History & Receipts</h3>
+                </div>
+                <div id="fee-transactions-list" class="stack-list"></div>
+              </div>
+
+              <div class="card">
+                <div class="card-header">
+                  <h3>Fee Extension Requests</h3>
+                </div>
+                <div id="fee-extensions-list" class="stack-list"></div>
+              </div>
+            </div>
+          </section>
+
+          <!-- SECTION 11: ANNOUNCEMENTS -->
+          <section id="section-announcements" class="dash-section hidden">
+            <div class="section-toolbar">
+              <div>
+                <h2>Official Notice Board</h2>
+                <p class="text-muted">Verified circulars from examinations, administration, and academic departments.</p>
+              </div>
+              <div class="filter-controls">
+                <input type="search" id="announcement-search-input" class="search-input" placeholder="Search circulars..." />
+                <select id="announcement-category-filter" class="filter-select">
+                  <option value="All">All Categories</option>
+                  <option value="Academic">Academic</option>
+                  <option value="Examination">Examination</option>
+                  <option value="Fees">Fees</option>
+                  <option value="Events">Events</option>
+                  <option value="General">General</option>
+                </select>
+              </div>
+            </div>
+            <div id="announcements-list-container" class="stack-list"></div>
+          </section>
+
+          <!-- SECTION 12: WHATSAPP GROUPS -->
+          <section id="section-whatsapp" class="dash-section hidden">
+            <div class="section-toolbar">
+              <div>
+                <h2>Verified Campus WhatsApp Communities</h2>
+                <p class="text-muted">Curated student cohorts, coding clubs, and placement channels (simulated demo invite links).</p>
+              </div>
+              <select id="whatsapp-category-filter" class="filter-select">
+                <option value="All">All Communities</option>
+                <option value="Class group">Class group</option>
+                <option value="Department group">Department group</option>
+                <option value="Coding community">Coding community</option>
+                <option value="Hackathon group">Hackathon group</option>
+                <option value="Placement updates">Placement updates</option>
+                <option value="Event announcements">Event announcements</option>
+              </select>
+            </div>
+            <div id="whatsapp-groups-grid" class="features-grid"></div>
+          </section>
+
+          <!-- SECTION 13: SUPPORT -->
+          <section id="section-support" class="dash-section hidden">
+            <div class="section-toolbar">
+              <div>
+                <h2>Student Helpdesk & Support Tickets</h2>
+                <p class="text-muted">Raise technical, attendance, fee, or reservation queries and track responses.</p>
+              </div>
+            </div>
+
+            <div class="two-col-forms">
+              <div class="card">
+                <h3>Submit a New Support Ticket</h3>
+                <form id="support-ticket-form" class="mt-16" novalidate>
+                  <div class="form-group">
+                    <label for="support-category">Issue Category</label>
+                    <select id="support-category" required>
+                      <option value="Technical issue">Technical issue</option>
+                      <option value="Attendance">Attendance</option>
+                      <option value="Fees">Fees</option>
+                      <option value="Lost and Found">Lost and Found</option>
+                      <option value="Reservations">Reservations</option>
+                      <option value="Other">Other</option>
+                    </select>
+                  </div>
+                  <div class="form-group">
+                    <label for="support-subject">Subject</label>
+                    <input type="text" id="support-subject" placeholder="Brief summary of your issue" required />
+                  </div>
+                  <div class="form-group">
+                    <label for="support-description">Detailed Description</label>
+                    <textarea id="support-description" rows="4" placeholder="Include dates, IDs, or steps to reproduce..." required></textarea>
+                  </div>
+                  <button type="submit" class="btn btn-primary full-width">Submit Support Ticket</button>
+                </form>
+              </div>
+
+              <div class="card">
+                <h3>My Support Tickets</h3>
+                <div id="support-tickets-list" class="stack-list mt-16"></div>
+              </div>
+            </div>
+          </section>
+
+          <!-- SECTION 14: NOTIFICATIONS PAGE -->
+          <section id="section-notifications" class="dash-section hidden">
+            <div class="section-toolbar">
+              <div>
+                <h2>Notification Center</h2>
+                <p class="text-muted">Complete feed of academic alerts, schedule clash warnings, and request updates.</p>
+              </div>
+              <div class="btn-group">
+                <div class="segmented-control">
+                  <button type="button" class="seg-btn active" data-notif-filter="all">All</button>
+                  <button type="button" class="seg-btn" data-notif-filter="unread">Unread</button>
+                </div>
+                <button type="button" class="btn btn-secondary" id="page-mark-all-read">Mark All Read</button>
+              </div>
+            </div>
+            <div id="notifications-page-list" class="stack-list"></div>
+          </section>
+
+          <!-- SECTION 15: PROFILE & SETTINGS -->
+          <section id="section-settings" class="dash-section hidden">
+            <div class="section-toolbar">
+              <div>
+                <h2>Profile & Workspace Settings</h2>
+                <p class="text-muted">Manage your student profile, alert preferences, or reset demo data.</p>
+              </div>
+            </div>
+
+            <div class="two-col-forms">
+              <div class="card">
+                <h3>Student Profile</h3>
+                <form id="profile-settings-form" class="mt-16" novalidate>
+                  <div class="form-grid-2">
+                    <div class="form-group">
+                      <label for="settings-name">Full Name</label>
+                      <input type="text" id="settings-name" required />
+                    </div>
+                    <div class="form-group">
+                      <label for="settings-id">Student ID</label>
+                      <input type="text" id="settings-id" required />
+                    </div>
+                  </div>
+                  <div class="form-group">
+                    <label for="settings-email">Email Address</label>
+                    <input type="email" id="settings-email" disabled />
+                  </div>
+                  <div class="form-grid-2">
+                    <div class="form-group">
+                      <label for="settings-dept">Department</label>
+                      <select id="settings-dept">
+                        <option value="Computer Science & Engineering">Computer Science & Engineering</option>
+                        <option value="Electronics & Communication">Electronics & Communication</option>
+                        <option value="Mechanical Engineering">Mechanical Engineering</option>
+                        <option value="Business & Management">Business & Management</option>
+                        <option value="Design & Architecture">Design & Architecture</option>
+                      </select>
+                    </div>
+                    <div class="form-group">
+                      <label for="settings-semester">Semester</label>
+                      <select id="settings-semester">
+                        <option value="Semester 1">Semester 1</option>
+                        <option value="Semester 2">Semester 2</option>
+                        <option value="Semester 3">Semester 3</option>
+                        <option value="Semester 4">Semester 4</option>
+                        <option value="Semester 5">Semester 5</option>
+                        <option value="Semester 6">Semester 6</option>
+                      </select>
+                    </div>
+                  </div>
+                  <button type="submit" class="btn btn-primary">Save Profile Changes</button>
+                </form>
+              </div>
+
+              <div class="card">
+                <h3>Preferences & Demo Controls</h3>
+                <div class="settings-toggles mt-16">
+                  <label class="switch-row">
+                    <div>
+                      <strong>Timetable & Event Clash Alerts</strong>
+                      <p class="text-muted text-sm">Warn automatically when registered events overlap with classes.</p>
+                    </div>
+                    <input type="checkbox" id="pref-clash-alerts" checked />
+                  </label>
+                  <label class="switch-row">
+                    <div>
+                      <strong>Attendance Threshold Warnings</strong>
+                      <p class="text-muted text-sm">Notify when any subject drops near the 75% demo policy.</p>
+                    </div>
+                    <input type="checkbox" id="pref-attendance-alerts" checked />
+                  </label>
+                </div>
+
+                <hr class="divider" />
+
+                <div class="danger-zone">
+                  <h4>Reset Prototype Data</h4>
+                  <p class="text-muted text-sm">Restore original demo timetable, lost & found items, fees, and notifications in LocalStorage.</p>
+                  <div class="btn-group mt-12">
+                    <button type="button" class="btn btn-outline-danger" id="reset-demo-data-btn">Reset All Demo Data</button>
+                    <button type="button" class="btn btn-secondary" id="settings-logout-btn">Log Out</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+        </main>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       MODALS (REUSABLE DIALOG OVERLAYS)
+  ========================================================== -->
+  <div id="modal-backdrop" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+    <div class="modal-dialog" id="modal-dialog">
+      <div class="modal-header">
+        <h3 id="modal-title">Modal Title</h3>
+        <button type="button" class="icon-btn" id="modal-close-btn" aria-label="Close modal">✕</button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

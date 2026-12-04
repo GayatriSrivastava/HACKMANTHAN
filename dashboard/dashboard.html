@@ -1,0 +1,248 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Operations Dashboard | AeroSync</title>
+
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+
+<body>
+
+    <aside class="sidebar">
+
+        <a href="../landing/landing.html" class="brand">
+            ✈ AeroSync
+            <small>TURNAROUND CONTROL</small>
+        </a>
+
+        <nav>
+
+            <a href="dashboard.html" class="active">▦ Overview</a>
+
+            <a href="../aircraft/aircraft.html">✈ Aircraft</a>
+
+            <a href="../bottleneck-radar/bottleneck.html">◈ Bottleneck Radar</a>
+
+            <a href="../team-dashboard/team-dashboard.html">♧ Team Tasks</a>
+
+            <a href="../team-pulse/team-pulse.html">◷ Team Pulse</a>
+
+            <a href="../timeline/timeline.html">◷ Timeline</a>
+
+            <a href="../notifications/notifications.html">♧ Notifications</a>
+
+            <a href="../reports/reports.html">▥ Reports</a>
+
+            <a href="../settings/settings.html">⚙ Settings</a>
+
+        </nav>
+
+        <div class="sidebar-footer">
+            <p>On Time. Every Time.</p>
+        </div>
+
+    </aside>
+
+
+    <main class="main-content">
+
+        <header class="topbar">
+
+            <div>
+                <h1>Flight Turnaround Overview</h1>
+                <p>Monitor aircraft operations across all departments.</p>
+            </div>
+
+            <div class="topbar-right">
+
+                <span class="date">December 4, 2026</span>
+
+                <input type="text" id="searchAircraft" placeholder="Search flight or gate...">
+
+                <a href="../notifications/notifications.html" class="notification">
+                    ♧ <span>3</span>
+                </a>
+
+                <div class="profile">
+                    <div class="avatar">OM</div>
+                    <div>
+                        <strong>Operations Manager</strong>
+                        <small>Administrator</small>
+                    </div>
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <section class="summary-grid">
+
+            <div class="summary-card">
+
+                <div class="summary-icon blue">✈</div>
+
+                <div>
+                    <p>Aircraft in Progress</p>
+                    <h2 id="aircraftCount">3 / 8</h2>
+                    <small class="green-text">Currently active</small>
+                </div>
+
+            </div>
+
+
+            <div class="summary-card">
+
+                <div class="summary-icon green">✓</div>
+
+                <div>
+                    <p>On-Time Readiness</p>
+                    <h2>87%</h2>
+                    <small class="green-text">Operational overview</small>
+                </div>
+
+            </div>
+
+
+            <div class="summary-card">
+
+                <div class="summary-icon orange">!</div>
+
+                <div>
+                    <p>Delayed Tasks</p>
+                    <h2 id="delayedCount">2</h2>
+                    <small class="orange-text">Needs attention</small>
+                </div>
+
+            </div>
+
+
+            <div class="summary-card">
+
+                <div class="summary-icon purple">♧</div>
+
+                <div>
+                    <p>Teams Active</p>
+                    <h2>6 / 6</h2>
+                    <small class="green-text">All departments</small>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section class="dashboard-grid">
+
+            <div class="panel aircraft-panel">
+
+                <div class="panel-heading">
+
+                    <div>
+                        <h2>✈ Live Aircraft Status</h2>
+                        <p>Current turnaround progress</p>
+                    </div>
+
+                    <a href="../aircraft/aircraft.html">View All →</a>
+
+                </div>
+
+
+                <div class="aircraft-list" id="aircraftList"></div>
+
+            </div>
+
+
+            <div class="panel alert-panel">
+
+                <div class="panel-heading">
+
+                    <h2>⚠ Bottlenecks & Alerts</h2>
+
+                    <a href="../bottleneck-radar/bottleneck.html">View All →</a>
+
+                </div>
+
+                <div id="alertList"></div>
+
+            </div>
+
+        </section>
+
+
+        <section class="lower-grid">
+
+            <div class="panel team-panel">
+
+                <div class="panel-heading">
+
+                    <h2>♧ Team Activity</h2>
+
+                    <a href="../team-dashboard/team-dashboard.html">View Details →</a>
+
+                </div>
+
+                <div class="team-grid" id="teamGrid"></div>
+
+            </div>
+
+
+            <div class="panel timeline-panel">
+
+                <div class="panel-heading">
+                    <h2>◷ Turnaround Timeline</h2>
+                </div>
+
+                <div class="timeline">
+
+                    <div class="timeline-step completed">
+                        <span>✈</span>
+                        <strong>Arrived</strong>
+                        <small>11:50 AM</small>
+                    </div>
+
+                    <div class="timeline-step current">
+                        <span>✓</span>
+                        <strong>Turnaround</strong>
+                        <small>In Progress</small>
+                    </div>
+
+                    <div class="timeline-step">
+                        <span>✈</span>
+                        <strong>Boarding</strong>
+                        <small>12:50 PM</small>
+                    </div>
+
+                    <div class="timeline-step">
+                        <span>✓</span>
+                        <strong>Departure</strong>
+                        <small>Pending</small>
+                    </div>
+
+                </div>
+
+                <a href="../timeline/timeline.html" class="timeline-link">
+                    View Complete Timeline →
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <footer class="dashboard-footer">
+            AeroSync Operations Control · Demonstration Data
+        </footer>
+
+    </main>
+
+
+    <script src="team-dashboard/team-dashboard.js"></script>
+
+</body>
+</html>
