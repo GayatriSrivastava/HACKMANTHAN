@@ -8,8 +8,10 @@
     <title>AeroSync | Aircraft Turnaround Coordination</title>
 
     <link rel="stylesheet" href="landing.css">
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 
@@ -21,7 +23,11 @@
             <span class="logo-icon">✈</span> AeroSync
         </a>
 
-        <nav>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+            ☰
+        </button>
+
+        <nav id="main-nav">
             <a href="#features">Features</a>
             <a href="../bottleneck-radar/bottleneck-radar.html">Bottleneck Radar</a>
             <a href="../dashboard/dashboard.html">Dashboard</a>
@@ -43,7 +49,7 @@
 
             <div class="hero-content">
 
-                <span class="eyebrow">MVP TURNAROUND COORDINATION PLATFORM</span>
+                <span class="eyebrow">AIRCRAFT TURNAROUND COORDINATION PLATFORM</span>
 
                 <h1>One Aircraft. Multiple Teams. Zero Blind Spots.</h1>
 
@@ -54,10 +60,11 @@
 
                 <div class="hero-buttons">
                     <a href="../bottleneck-radar/bottleneck-radar.html" class="primary-button">
-                        Open Bottleneck Radar (MVP) →
+                        Open Bottleneck Radar →
                     </a>
+
                     <a href="../dashboard/dashboard.html" class="secondary-button">
-                        View Live Dashboard
+                        View Dashboard
                     </a>
                 </div>
 
@@ -70,29 +77,37 @@
 
                     <div class="stat-box">
                         <strong id="stat-teams">5</strong>
-                        <span>Synced Ground Teams</span>
+                        <span>Ground Teams</span>
                     </div>
 
                     <div class="stat-box">
                         <strong id="stat-blockers">3</strong>
-                        <span>Active Bottlenecks Tracked</span>
+                        <span>Active Bottlenecks</span>
                     </div>
 
                 </div>
 
             </div>
 
+
             <div class="hero-visual">
 
                 <div class="image-frame hero-image-card">
-                    <img src="https://images.unsplash.com/photo-1569154941061-e231b4725ef1?auto=format&fit=crop&w=1200&q=80"
+
+                    <img
+                        src="https://images.unsplash.com/photo-1569154941061-e231b4725ef1?auto=format&fit=crop&w=1200&q=80"
                         alt="Commercial aircraft parked at airport gate during turnaround">
+
+                    <div class="image-overlay">
+                        <span>LIVE OPERATIONS OVERVIEW</span>
+                    </div>
+
                 </div>
 
                 <div class="floating-status-card">
 
                     <div class="floating-header">
-                        <strong>Flight AI-204 • Gate B12</strong>
+                        <strong>Flight AI-204 · Gate B12</strong>
                         <span class="badge-warning">Blocker Active</span>
                     </div>
 
@@ -109,39 +124,63 @@
         </section>
 
 
-        <section class="showcase-gallery">
+        <section class="showcase-section">
 
-            <div class="gallery-card">
-                <div class="image-frame">
-                    <img src="https://images.unsplash.com/photo-1556388158-158ea5ccacbd?auto=format&fit=crop&w=900&q=80"
-                        alt="Airport terminal gate operations">
-                </div>
-                <div class="gallery-caption">
-                    <h3>Shared Visibility, Separate Roles</h3>
-                    <p>Every team sees live fleet progress while edit permissions remain strictly role-based.</p>
-                </div>
+            <div class="section-heading">
+                <span class="eyebrow">BUILT FOR GROUND OPERATIONS</span>
+                <h2>One Shared Picture. Better Coordination.</h2>
+                <p>Connect disconnected teams through a single operational workspace.</p>
             </div>
 
-            <div class="gallery-card">
-                <div class="image-frame">
-                    <img src="https://images.unsplash.com/photo-1540962351504-03099e0a754b?auto=format&fit=crop&w=900&q=80"
-                        alt="Aircraft serviced on airport tarmac">
-                </div>
-                <div class="gallery-caption">
-                    <h3>Coordination First, Safety Respected</h3>
-                    <p>AeroSync prioritizes operational dependencies and never overrides authorized flight safety sign-offs.</p>
-                </div>
-            </div>
+            <div class="showcase-gallery">
 
-            <div class="gallery-card">
-                <div class="image-frame">
-                    <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=900&q=80"
-                        alt="Commercial aircraft flying above clouds after on-time departure">
+                <div class="gallery-card">
+
+                    <div class="image-frame">
+                        <img
+                            src="https://images.unsplash.com/photo-1556388158-158ea5ccacbd?auto=format&fit=crop&w=900&q=80"
+                            alt="Airport terminal gate operations">
+                    </div>
+
+                    <div class="gallery-caption">
+                        <h3>Shared Visibility</h3>
+                        <p>Every team sees live fleet progress while edit permissions remain role-based.</p>
+                    </div>
+
                 </div>
-                <div class="gallery-caption">
-                    <h3>Zero Silent Delays</h3>
-                    <p>Automatic escalation alerts supervisors before minor stalls cascade into missed departure slots.</p>
+
+
+                <div class="gallery-card">
+
+                    <div class="image-frame">
+                        <img
+                            src="https://images.unsplash.com/photo-1540962351504-03099e0a754b?auto=format&fit=crop&w=900&q=80"
+                            alt="Aircraft serviced on airport tarmac">
+                    </div>
+
+                    <div class="gallery-caption">
+                        <h3>Dependency Awareness</h3>
+                        <p>Identify operational dependencies without overriding authorized safety sign-offs.</p>
+                    </div>
+
                 </div>
+
+
+                <div class="gallery-card">
+
+                    <div class="image-frame">
+                        <img
+                            src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=900&q=80"
+                            alt="Commercial aircraft flying above clouds">
+                    </div>
+
+                    <div class="gallery-caption">
+                        <h3>Zero Silent Delays</h3>
+                        <p>Surface unresolved blockers before they cascade into departure delays.</p>
+                    </div>
+
+                </div>
+
             </div>
 
         </section>
@@ -149,55 +188,102 @@
 
         <section class="features-section" id="features">
 
-            <span class="eyebrow">CORE OPERATIONAL MODULES</span>
-
-            <h2>Everything Teams Need to Turn Planes On Time.</h2>
+            <div class="section-heading">
+                <span class="eyebrow">CORE OPERATIONAL MODULES</span>
+                <h2>Everything Teams Need to Turn Planes On Time.</h2>
+                <p>From identifying bottlenecks to coordinating every aircraft turnaround.</p>
+            </div>
 
             <div class="feature-grid">
 
                 <a href="../bottleneck-radar/bottleneck-radar.html" class="feature-card mvp-card">
+
                     <div class="feature-top">
                         <div class="feature-icon">◎</div>
                         <span class="badge-warning">Core MVP</span>
                     </div>
+
                     <h3>Bottleneck Radar</h3>
+
                     <p>Identify pending tasks blocking downstream teams, spot silent departments, and trace delay impact chains.</p>
+
                     <span class="feature-link">Explore Bottleneck Radar →</span>
+
                 </a>
+
 
                 <a href="../dashboard/dashboard.html" class="feature-card">
-                    <div class="feature-icon">⊞</div>
+
+                    <div class="feature-top">
+                        <div class="feature-icon">⊞</div>
+                    </div>
+
                     <h3>Smart Priority Engine</h3>
+
                     <p>Rank coordination tasks across multiple aircraft by urgency, dependency, impact, and delay duration.</p>
+
                     <span class="feature-link">Explore Dashboard →</span>
+
                 </a>
+
 
                 <a href="../aircraft-360/aircraft-360.html" class="feature-card">
-                    <div class="feature-icon">✈</div>
+
+                    <div class="feature-top">
+                        <div class="feature-icon">✈</div>
+                    </div>
+
                     <h3>Aircraft 360° Workspace</h3>
+
                     <p>Dedicated live workspace per aircraft displaying readiness status, all five teams, tasks, and ETA.</p>
+
                     <span class="feature-link">Explore Aircraft 360° →</span>
+
                 </a>
+
 
                 <a href="../team-pulse/team-pulse.html" class="feature-card">
-                    <div class="feature-icon">⚡</div>
+
+                    <div class="feature-top">
+                        <div class="feature-icon">⚡</div>
+                    </div>
+
                     <h3>Team Pulse & Feed</h3>
+
                     <p>Update task statuses, post proof notes, report blockers, and notify dependent teams in one shared feed.</p>
+
                     <span class="feature-link">Explore Team Pulse →</span>
+
                 </a>
+
 
                 <a href="../timeline/timeline.html" class="feature-card">
-                    <div class="feature-icon">⏱</div>
+
+                    <div class="feature-top">
+                        <div class="feature-icon">⏱</div>
+                    </div>
+
                     <h3>Turnaround Timeline</h3>
+
                     <p>Compare planned versus actual start and completion times with a timestamped accountability audit trail.</p>
+
                     <span class="feature-link">Explore Timeline →</span>
+
                 </a>
 
+
                 <a href="../notifications/notifications.html" class="feature-card">
-                    <div class="feature-icon">♧</div>
+
+                    <div class="feature-top">
+                        <div class="feature-icon">♧</div>
+                    </div>
+
                     <h3>Smart Escalation</h3>
+
                     <p>Highlight unresolved blockers, notify coordinators, and track supervisor acknowledgment in real time.</p>
+
                     <span class="feature-link">Explore Escalations →</span>
+
                 </a>
 
             </div>
@@ -205,11 +291,12 @@
         </section>
 
 
-        <section class="how-section" id="how-it-works">
+        <section class="how-section">
 
-            <span class="eyebrow">HOW AEROSYNC WORKS</span>
-
-            <h2>From Arrival to Departure.</h2>
+            <div class="section-heading">
+                <span class="eyebrow">HOW AEROSYNC WORKS</span>
+                <h2>From Arrival to Departure.</h2>
+            </div>
 
             <div class="steps">
 
@@ -244,17 +331,19 @@
 
         <section class="cta-section">
 
+            <span class="eyebrow">READY FOR BETTER TURNAROUNDS?</span>
+
             <h2>Make Every Turnaround Count.</h2>
 
             <p>
-                Bring your aircraft operations,
-                ground teams, and priorities together.
+                Bring your aircraft operations, ground teams, and priorities together in one shared workspace.
             </p>
 
             <div class="cta-actions">
                 <a href="../authentication/login.html" class="primary-button">
                     Get Started →
                 </a>
+
                 <a href="../feedback/feedback.html" class="secondary-button">
                     Read Crew Reviews
                 </a>

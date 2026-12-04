@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Turnaround Timeline | AeroSync</title>
+
+    <link rel="stylesheet" href="timeline.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="app-shell">
+
+        <aside class="sidebar">
+
+            <div class="sidebar-top">
+
+                <a href="../landing/landing.html" class="brand-box">
+                    <span class="brand-icon">✈</span>
+                    <div>
+                        <strong class="brand-title">AeroSync</strong>
+                        <span class="brand-sub">TIMELINE CONTROL</span>
+                    </div>
+                </a>
+
+                <nav class="side-nav">
+                    <a href="../dashboard/dashboard.html" class="side-link">Overview</a>
+                    <a href="../bottleneck-radar/bottleneck-radar.html" class="side-link">Bottleneck Radar</a>
+                    <a href="../aircraft-360/aircraft-360.html" class="side-link">Aircraft 360°</a>
+                    <a href="../team-pulse/team-pulse.html" class="side-link">Team Pulse</a>
+                    <a href="timeline.html" class="side-link active-link">Timeline</a>
+                    <a href="../notifications/notifications.html" class="side-link">Escalations</a>
+                    <a href="../contact/contact.html" class="side-link">Contact Desk</a>
+                    <a href="../feedback/feedback.html" class="side-link">Crew Reviews</a>
+                </nav>
+
+            </div>
+
+            <div class="sidebar-footer">
+                <p class="sidebar-tagline">Planned vs Actual Tracking</p>
+                <a href="../authentication/login.html" class="logout-link">← Switch Role / Logout</a>
+            </div>
+
+        </aside>
+
+
+        <div class="workspace">
+
+            <header class="topbar">
+
+                <div class="topbar-left">
+                    <span class="live-pill">● TIMELINE LIVE</span>
+                    <span id="timeline-clock" class="clock-text">Loading schedule...</span>
+                </div>
+
+                <div class="topbar-right">
+
+                    <div class="control-group">
+                        <label for="timeline-flight">Select Aircraft</label>
+                        <select id="timeline-flight">
+                            <option value="AI 203">AI 203 (Stand B12 • Delayed)</option>
+                            <option value="SQ 421">SQ 421 (Stand B05 • Delayed)</option>
+                            <option value="BA 417">BA 417 (Stand A07 • At Risk)</option>
+                            <option value="EK 602">EK 602 (Stand C03 • Ready)</option>
+                        </select>
+                    </div>
+
+                    <a href="../aircraft-360/aircraft-360.html" class="primary-button">Aircraft 360° →</a>
+
+                </div>
+
+            </header>
+
+
+            <main class="main-content">
+
+                <section class="kpi-strip">
+
+                    <div class="kpi-card">
+                        <span class="kpi-title">Scheduled Departure</span>
+                        <strong id="tl-kpi-dep" class="kpi-value">12:26 PM</strong>
+                        <p class="kpi-sub">Original stand target</p>
+                    </div>
+
+                    <div class="kpi-card kpi-card-warning">
+                        <span class="kpi-title">Schedule Variance</span>
+                        <strong id="tl-kpi-var" class="kpi-value">+12 min</strong>
+                        <p class="kpi-sub">Projected turnaround slip</p>
+                    </div>
+
+                    <div class="kpi-card kpi-card-delayed">
+                        <span class="kpi-title">Delayed Activities</span>
+                        <strong id="tl-kpi-delayed" class="kpi-value">1</strong>
+                        <p class="kpi-sub">Requires active recovery</p>
+                    </div>
+
+                    <div class="kpi-card kpi-card-success">
+                        <span class="kpi-title">On-Time Milestones</span>
+                        <strong id="tl-kpi-ontime" class="kpi-value">3</strong>
+                        <p class="kpi-sub">Completed within window</p>
+                    </div>
+
+                </section>
+
+
+                <section class="board-panel">
+
+                    <div class="panel-header">
+
+                        <div>
+                            <h1 id="timeline-heading">AI 203 — Expected vs Actual Turnaround Timeline</h1>
+                            <p>Compare planned task start and completion windows against live actual timestamps.</p>
+                        </div>
+
+                        <div class="legend">
+                            <span><i class="dot dot-planned"></i> Planned</span>
+                            <span><i class="dot dot-actual"></i> On Schedule</span>
+                            <span><i class="dot dot-delayed"></i> Delayed</span>
+                            <span><i class="dot dot-upcoming"></i> Upcoming</span>
+                        </div>
+
+                    </div>
+
+                    <div id="timeline-rows" class="timeline-rows"></div>
+
+                </section>
+
+
+                <section class="board-panel">
+
+                    <div class="panel-header">
+                        <div>
+                            <h2>Timestamped Accountability &amp; Handoff Trail</h2>
+                            <p>Every team update, dependency delay alert, and acknowledgment is logged chronologically.</p>
+                        </div>
+                    </div>
+
+                    <ul id="audit-list" class="audit-list"></ul>
+
+                </section>
+
+            </main>
+
+        </div>
+
+    </div>
+
+
+    <script src="timeline.js"></script>
+
+</body>
+
+</html>

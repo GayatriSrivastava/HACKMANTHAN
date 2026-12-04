@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 
@@ -6,243 +5,247 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Operations Dashboard | AeroSync</title>
+    <title>Turnaround Control — Dashboard | AeroSync</title>
 
     <link rel="stylesheet" href="dashboard.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 
 <body>
 
-    <aside class="sidebar">
+    <div class="app-shell">
 
-        <a href="../landing/landing.html" class="brand">
-            ✈ AeroSync
-            <small>TURNAROUND CONTROL</small>
-        </a>
+        <aside id="sidebar" class="sidebar">
 
-        <nav>
+            <div class="sidebar-top">
 
-            <a href="dashboard.html" class="active">▦ Overview</a>
+                <div class="sidebar-header-row">
 
-            <a href="../aircraft/aircraft.html">✈ Aircraft</a>
+                    <a href="../landing/landing.html" class="brand-box">
+                        <span class="brand-icon">✈</span>
+                        <div>
+                            <strong class="brand-title">AeroSync</strong>
+                            <span class="brand-sub">TURNAROUND CONTROL</span>
+                        </div>
+                    </a>
 
-            <a href="../bottleneck-radar/bottleneck.html">◈ Bottleneck Radar</a>
+                    <button type="button" id="sidebar-close-btn" class="sidebar-close-btn" aria-label="Close navigation">
+                        ✕
+                    </button>
 
-            <a href="../team-dashboard/team-dashboard.html">♧ Team Tasks</a>
+                </div>
 
-            <a href="../team-pulse/team-pulse.html">◷ Team Pulse</a>
+                <nav class="side-nav">
+                    <a href="dashboard.html" class="side-link active-link">Overview</a>
+                    <a href="../bottleneck-radar/bottleneck-radar.html" class="side-link">Bottleneck Radar</a>
+                    <a href="../aircraft-360/aircraft-360.html" class="side-link">Aircraft 360°</a>
+                    <a href="../team-pulse/team-pulse.html" class="side-link">Team Pulse</a>
 
-            <a href="../timeline/timeline.html">◷ Timeline</a>
+                    <!-- Hidden for now
+                    <a href="../timeline/timeline.html" class="side-link">Timeline</a>
+                    <a href="../notifications/notifications.html" class="side-link">Escalations</a>
+                    <a href="../contact/contact.html" class="side-link">Contact Desk</a>
+                    <a href="../feedback/feedback.html" class="side-link">Crew Reviews</a>
+                    -->
+                </nav>
 
-            <a href="../notifications/notifications.html">♧ Notifications</a>
+            </div>
 
-            <a href="../reports/reports.html">▥ Reports</a>
+            <div class="sidebar-footer">
+                <p class="sidebar-tagline">On Time. Every Time.</p>
+                <a href="../authentication/login.html" class="logout-link">← Switch Role / Logout</a>
+            </div>
 
-            <a href="../settings/settings.html">⚙ Settings</a>
+        </aside>
 
-        </nav>
+        <div id="sidebar-backdrop" class="sidebar-backdrop"></div>
 
-        <div class="sidebar-footer">
-            <p>On Time. Every Time.</p>
+
+        <div class="workspace">
+
+            <header class="topbar">
+
+                <div class="topbar-left">
+                    <button type="button" id="menu-toggle-btn" class="hamburger-btn" aria-label="Open navigation">
+                        ☰
+                    </button>
+                    <span class="live-pill">● LIVE</span>
+                    <span id="live-clock" class="clock-text">Loading live time...</span>
+                </div>
+
+                <div class="topbar-right">
+
+                    <div class="role-control">
+                        <label for="role-select">Active Role</label>
+                        <select id="role-select">
+                            <option value="operations">Operations Lead (All Teams)</option>
+                            <option value="ground">Ground Ops</option>
+                            <option value="fuel">Fuel Team</option>
+                            <option value="cleaning">Cleaning Crew</option>
+                            <option value="catering">Catering Team</option>
+                            <option value="baggage">Baggage Team</option>
+                            <option value="engineering">Engineering / Maintenance</option>
+                            <option value="safety">Safety Officer</option>
+                            <option value="gate">Gate Staff</option>
+                        </select>
+                    </div>
+
+                    <div class="user-chip">
+                        <span id="role-initials" class="avatar-badge">OL</span>
+                        <div>
+                            <strong id="role-display-name">Operations Lead</strong>
+                            <span id="role-access-label">Full Coordination Edit</span>
+                        </div>
+                    </div>
+
+                </div>
+
+            </header>
+
+
+            <main class="main-content">
+
+                <div id="permission-toast" class="permission-toast hidden"></div>
+
+
+                <section class="kpi-strip">
+
+                    <div class="kpi-card">
+                        <span class="kpi-title">Total Planes</span>
+                        <strong id="kpi-total" class="kpi-value">6</strong>
+                        <p class="kpi-sub">Active turnaround flights</p>
+                    </div>
+
+                    <div class="kpi-card kpi-card-success">
+                        <span class="kpi-title">Ready to Depart</span>
+                        <strong id="kpi-ready" class="kpi-value">1</strong>
+                        <p class="kpi-sub">All 9 tasks completed</p>
+                    </div>
+
+                    <div class="kpi-card kpi-card-warning">
+                        <span class="kpi-title">At Risk</span>
+                        <strong id="kpi-risk" class="kpi-value">1</strong>
+                        <p class="kpi-sub">&lt; 30 mins with open tasks</p>
+                    </div>
+
+                    <div class="kpi-card kpi-card-delayed">
+                        <span class="kpi-title">Delayed</span>
+                        <strong id="kpi-delayed" class="kpi-value">2</strong>
+                        <p class="kpi-sub">Has delayed task(s)</p>
+                    </div>
+
+                    <div class="kpi-card">
+                        <span class="kpi-title">Tasks Pending</span>
+                        <strong id="kpi-pending" class="kpi-value">16</strong>
+                        <p class="kpi-sub">Awaiting completion</p>
+                    </div>
+
+                </section>
+
+
+                <section class="board-panel">
+
+                    <div class="panel-header">
+
+                        <div>
+                            <h1>✈ Aircraft Turnaround Board</h1>
+                            <p>Shared live task checklist, countdowns, and "Held back by" bottleneck indicators across all teams.</p>
+                        </div>
+
+                        <div class="panel-actions">
+                            <a href="../bottleneck-radar/bottleneck-radar.html" class="primary-button">
+                                Open Bottleneck Radar →
+                            </a>
+                            <a href="../aircraft-360/aircraft-360.html" class="secondary-button">
+                                Manage All Planes →
+                            </a>
+                        </div>
+
+                    </div>
+
+                    <div id="turnaround-board" class="turnaround-grid"></div>
+
+                </section>
+
+
+                <section class="priority-panel">
+
+                    <div class="panel-header">
+
+                        <div>
+                            <h2>Smart Priority Engine — Attention Order</h2>
+                            <p>Ranks coordination bottlenecks by Urgency, Dependency, Impact, Delay, and Responsibility (coordination only, not flight-safety sign-off).</p>
+                        </div>
+
+                    </div>
+
+                    <div id="priority-strip" class="priority-list"></div>
+
+                </section>
+
+
+                <section class="bottom-grid">
+
+                    <div class="bottom-card">
+
+                        <div class="bottom-header">
+                            <div>
+                                <h3>Task Status Distribution</h3>
+                                <p>Live breakdown across all aircraft tasks</p>
+                            </div>
+                        </div>
+
+                        <div id="distribution-bars" class="distribution-list"></div>
+
+                    </div>
+
+
+                    <div class="bottom-card">
+
+                        <div class="bottom-header">
+                            <div>
+                                <h3>⚠ Operational Alerts</h3>
+                                <p>Delayed tasks &amp; flights departing soon</p>
+                            </div>
+
+                            <!-- Hidden for now
+                            <a href="../notifications/notifications.html" class="text-link">Escalation Log →</a>
+                            -->
+                        </div>
+
+                        <div id="operational-alerts" class="alerts-list"></div>
+
+                    </div>
+
+                </section>
+
+            </main>
+
         </div>
 
-    </aside>
+    </div>
 
 
-    <main class="main-content">
+    <div id="why-modal" class="modal-overlay hidden">
 
-        <header class="topbar">
+        <div class="modal-card">
 
-            <div>
-                <h1>Flight Turnaround Overview</h1>
-                <p>Monitor aircraft operations across all departments.</p>
+            <div class="modal-header">
+                <h3 id="modal-title">Why Is This Priority?</h3>
+                <button type="button" id="close-modal-btn" class="secondary-button">Close</button>
             </div>
 
-            <div class="topbar-right">
+            <div id="modal-body" class="modal-body"></div>
 
-                <span class="date">December 4, 2026</span>
+        </div>
 
-                <input type="text" id="searchAircraft" placeholder="Search flight or gate...">
+    </div>
 
-                <a href="../notifications/notifications.html" class="notification">
-                    ♧ <span>3</span>
-                </a>
 
-                <div class="profile">
-                    <div class="avatar">OM</div>
-                    <div>
-                        <strong>Operations Manager</strong>
-                        <small>Administrator</small>
-                    </div>
-                </div>
-
-            </div>
-
-        </header>
-
-
-        <section class="summary-grid">
-
-            <div class="summary-card">
-
-                <div class="summary-icon blue">✈</div>
-
-                <div>
-                    <p>Aircraft in Progress</p>
-                    <h2 id="aircraftCount">3 / 8</h2>
-                    <small class="green-text">Currently active</small>
-                </div>
-
-            </div>
-
-
-            <div class="summary-card">
-
-                <div class="summary-icon green">✓</div>
-
-                <div>
-                    <p>On-Time Readiness</p>
-                    <h2>87%</h2>
-                    <small class="green-text">Operational overview</small>
-                </div>
-
-            </div>
-
-
-            <div class="summary-card">
-
-                <div class="summary-icon orange">!</div>
-
-                <div>
-                    <p>Delayed Tasks</p>
-                    <h2 id="delayedCount">2</h2>
-                    <small class="orange-text">Needs attention</small>
-                </div>
-
-            </div>
-
-
-            <div class="summary-card">
-
-                <div class="summary-icon purple">♧</div>
-
-                <div>
-                    <p>Teams Active</p>
-                    <h2>6 / 6</h2>
-                    <small class="green-text">All departments</small>
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <section class="dashboard-grid">
-
-            <div class="panel aircraft-panel">
-
-                <div class="panel-heading">
-
-                    <div>
-                        <h2>✈ Live Aircraft Status</h2>
-                        <p>Current turnaround progress</p>
-                    </div>
-
-                    <a href="../aircraft/aircraft.html">View All →</a>
-
-                </div>
-
-
-                <div class="aircraft-list" id="aircraftList"></div>
-
-            </div>
-
-
-            <div class="panel alert-panel">
-
-                <div class="panel-heading">
-
-                    <h2>⚠ Bottlenecks & Alerts</h2>
-
-                    <a href="../bottleneck-radar/bottleneck.html">View All →</a>
-
-                </div>
-
-                <div id="alertList"></div>
-
-            </div>
-
-        </section>
-
-
-        <section class="lower-grid">
-
-            <div class="panel team-panel">
-
-                <div class="panel-heading">
-
-                    <h2>♧ Team Activity</h2>
-
-                    <a href="../team-dashboard/team-dashboard.html">View Details →</a>
-
-                </div>
-
-                <div class="team-grid" id="teamGrid"></div>
-
-            </div>
-
-
-            <div class="panel timeline-panel">
-
-                <div class="panel-heading">
-                    <h2>◷ Turnaround Timeline</h2>
-                </div>
-
-                <div class="timeline">
-
-                    <div class="timeline-step completed">
-                        <span>✈</span>
-                        <strong>Arrived</strong>
-                        <small>11:50 AM</small>
-                    </div>
-
-                    <div class="timeline-step current">
-                        <span>✓</span>
-                        <strong>Turnaround</strong>
-                        <small>In Progress</small>
-                    </div>
-
-                    <div class="timeline-step">
-                        <span>✈</span>
-                        <strong>Boarding</strong>
-                        <small>12:50 PM</small>
-                    </div>
-
-                    <div class="timeline-step">
-                        <span>✓</span>
-                        <strong>Departure</strong>
-                        <small>Pending</small>
-                    </div>
-
-                </div>
-
-                <a href="../timeline/timeline.html" class="timeline-link">
-                    View Complete Timeline →
-                </a>
-
-            </div>
-
-        </section>
-
-
-        <footer class="dashboard-footer">
-            AeroSync Operations Control · Demonstration Data
-        </footer>
-
-    </main>
-
-
-    <script src="team-dashboard/team-dashboard.js"></script>
+    <script src="dashboard.js"></script>
 
 </body>
+
 </html>

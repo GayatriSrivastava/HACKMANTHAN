@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Notifications | AeroSync</title>
+
+    <link rel="stylesheet" href="notifications.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="app-layout">
+
+        <aside class="sidebar">
+
+            <div class="brand">
+                <div class="brand-icon">✈</div>
+                <div>
+                    <h2>AeroSync</h2>
+                    <span>SMART OPERATIONS</span>
+                </div>
+            </div>
+
+          <nav class="navigation">
+                    <a href="../dashboard/dashboard.html" class="side-link">Overview</a>
+                    <a href="../bottleneck-radar/bottleneck-radar.html" class="side-link">Bottleneck Radar</a>
+                    <a href="../aircraft-360/aircraft-360.html" class="side-link">Aircraft 360°</a>
+                    <a href="team-pulse.html" class="side-link active-link">Team Pulse</a>
+                    <a href="../timeline/timeline.html" class="side-link">Timeline</a>
+                    <a href="../notifications/notifications.html" class="side-link">Notification</a>
+                    <a href="../contact/contact.html" class="side-link">Contact Desk</a>
+                    <a href="../feedback/feedback.html" class="side-link">Crew Reviews</a>
+                </nav>
+
+            <div class="sidebar-bottom">
+                <p>Zero Unnoticed Blockers.</p>
+                <a href="#">← Switch Role / Logout</a>
+            </div>
+
+        </aside>
+
+        <main class="main-content">
+
+            <header class="topbar">
+
+                <div class="system-status">
+                    <span class="live-indicator"></span>
+                    <strong>SYSTEM ACTIVE</strong>
+                    <span>Monitoring operational updates...</span>
+                </div>
+
+                <div class="topbar-actions">
+                    <button class="btn-outline" id="markAllReadBtn">
+                        ✓ Mark All as Read
+                    </button>
+
+                    <button class="btn-primary" id="simulateBtn">
+                        + Simulate Notification
+                    </button>
+                </div>
+
+            </header>
+
+            <section class="page-content">
+
+                <div class="page-heading">
+                    <div>
+                        <span class="eyebrow">OPERATIONS CONTROL / ALERT CENTER</span>
+                        <h1>Notifications</h1>
+                        <p>Stay informed about aircraft activities, operational blockers and team updates.</p>
+                    </div>
+
+                    <span class="date-label" id="currentDate"></span>
+                </div>
+
+                <section class="stats-grid">
+
+                    <article class="stat-card blue">
+                        <span>TOTAL NOTIFICATIONS</span>
+                        <h2 id="totalCount">0</h2>
+                        <p>All operational updates</p>
+                    </article>
+
+                    <article class="stat-card red">
+                        <span>UNREAD</span>
+                        <h2 id="unreadCount">0</h2>
+                        <p>Requires your attention</p>
+                    </article>
+
+                    <article class="stat-card green">
+                        <span>READ</span>
+                        <h2 id="readCount">0</h2>
+                        <p>Previously reviewed</p>
+                    </article>
+
+                    <article class="stat-card yellow">
+                        <span>CRITICAL ALERTS</span>
+                        <h2 id="criticalCount">0</h2>
+                        <p>High-impact operational alerts</p>
+                    </article>
+
+                </section>
+
+                <!-- Notification Center -->
+
+                <section class="notification-section">
+
+                    <div class="section-heading">
+                        <div>
+                            <h2>Notification Center</h2>
+                            <p>All your operational alerts and important updates in one place.</p>
+                        </div>
+
+                        <span class="record-count" id="recordCount">0 ALERTS</span>
+                    </div>
+
+                    <!-- Filters -->
+
+                    <div class="filter-bar">
+
+                        <div class="search-box">
+                            <span>⌕</span>
+                            <input type="text" id="searchInput"
+                                placeholder="Search notifications...">
+                        </div>
+
+                        <select id="statusFilter">
+                            <option value="all">All Notifications</option>
+                            <option value="unread">Unread</option>
+                            <option value="read">Read</option>
+                        </select>
+
+                        <select id="priorityFilter">
+                            <option value="all">All Priorities</option>
+                            <option value="critical">Critical</option>
+                            <option value="high">High</option>
+                            <option value="medium">Medium</option>
+                        </select>
+
+                    </div>
+
+                    <!-- Category Filters -->
+
+                    <div class="category-filters">
+                        <button class="category-btn active" data-category="all">All</button>
+                        <button class="category-btn" data-category="aircraft">Aircraft</button>
+                        <button class="category-btn" data-category="ground">Ground Operations</button>
+                        <button class="category-btn" data-category="baggage">Baggage</button>
+                        <button class="category-btn" data-category="engineering">Engineering</button>
+                    </div>
+
+                    <!-- Notification List -->
+
+                    <div class="notification-list" id="notificationList"></div>
+
+                    <div class="empty-state" id="emptyState" hidden>
+                        <div>✓</div>
+                        <h3>No notifications found</h3>
+                        <p>You're all caught up or no alerts match your filters.</p>
+                    </div>
+
+                </section>
+
+                <!-- Bottom Information -->
+
+                <section class="bottom-grid">
+
+                    <div class="panel">
+                        <h2>Notification Activity</h2>
+                        <p>Recent system-generated updates.</p>
+
+                        <div class="activity-list" id="activityList"></div>
+                    </div>
+
+                    <div class="panel">
+                        <h2>Notification Guidelines</h2>
+                        <p>Understand the importance of each alert.</p>
+
+                        <div class="guideline">
+                            <span class="pill priority-critical">CRITICAL</span>
+                            <p>Immediate operational attention required.</p>
+                        </div>
+
+                        <div class="guideline">
+                            <span class="pill priority-high">HIGH</span>
+                            <p>Needs urgent review by the responsible team.</p>
+                        </div>
+
+                        <div class="guideline">
+                            <span class="pill priority-medium">MEDIUM</span>
+                            <p>Monitor and address during normal operations.</p>
+                        </div>
+                    </div>
+
+                </section>
+
+                <footer>
+                    <span>AeroSync Operations Intelligence</span>
+                    <span>NOTIFICATION CENTER · DEMO</span>
+                </footer>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="notifications.js"></script>
+
+</body>
+</html>

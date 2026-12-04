@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Crew Reviews &amp; Feedback | AeroSync</title>
+
+    <link rel="stylesheet" href="feedback.css">
+    <link rel="preconnect" href="[https://fonts.googleapis.com](https://fonts.googleapis.com)">
+    <link rel="preconnect" href="[https://fonts.gstatic.com](https://fonts.gstatic.com)" crossorigin>
+    <link href="[https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap](https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap)" rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="navbar">
+
+        <a href="../landing/landing.html" class="logo">
+            <span class="logo-icon">✈</span> AeroSync
+        </a>
+
+        <nav>
+            <a href="../landing/landing.html">Home</a>
+            <a href="../dashboard/dashboard.html">Dashboard</a>
+            <a href="../bottleneck-radar/bottleneck-radar.html">Bottleneck Radar</a>
+            <a href="../contact/contact.html">Contact</a>
+            <a href="feedback.html" class="active-nav">Feedback</a>
+        </nav>
+
+        <a href="../authentication/login.html" class="nav-button">Log In</a>
+
+    </header>
+
+
+    <main class="container">
+
+        <section class="page-head">
+            <span class="eyebrow">OPERATIONAL REVIEWS &amp; FEEDBACK</span>
+            <h1>Trusted by Airport Turnaround Teams.</h1>
+            <p>See how ground departments and supervisors coordinate faster with AeroSync, or share your own operational review.</p>
+        </section>
+
+
+        <section class="feedback-layout">
+
+            <div class="review-form-card">
+
+                <h2>Submit Crew Review</h2>
+
+                <form id="review-form">
+
+                    <div class="form-group">
+                        <label for="rev-name">Name</label>
+                        <input type="text" id="rev-name" placeholder="Vikram Desai" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="rev-role">Department / Role</label>
+                        <select id="rev-role">
+                            <option value="Operations Supervisor">Operations Supervisor</option>
+                            <option value="Catering Lead">Catering Lead</option>
+                            <option value="Cabin Cleaning Coordinator">Cabin Cleaning Coordinator</option>
+                            <option value="Maintenance Engineer">Maintenance Engineer</option>
+                            <option value="Refueling Supervisor">Refueling Supervisor</option>
+                            <option value="Ramp Coordinator">Ramp Coordinator</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="rev-rating">Rating</label>
+                        <select id="rev-rating">
+                            <option value="★★★★★ (5/5)">★★★★★ (5/5)</option>
+                            <option value="★★★★☆ (4/5)">★★★★☆ (4/5)</option>
+                            <option value="★★★☆☆ (3/5)">★★★☆☆ (3/5)</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="rev-comment">Your Feedback</label>
+                        <textarea id="rev-comment" rows="4" placeholder="How has Bottleneck Radar or Aircraft 360° helped your shift?" required></textarea>
+                    </div>
+
+                    <button type="submit" class="primary-button full-width">
+                        Post Review →
+                    </button>
+
+                </form>
+
+            </div>
+
+
+            <div id="reviews-list" class="reviews-list"></div>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+
+        <a href="../landing/landing.html" class="logo">
+            <span class="logo-icon">✈</span> AeroSync
+        </a>
+
+        <div class="footer-links">
+            <a href="../landing/landing.html">Home</a>
+            <a href="../dashboard/dashboard.html">Dashboard</a>
+            <a href="../contact/contact.html">Contact</a>
+        </div>
+
+        <p class="copyright">© 2026 AeroSync. Ground Crew Feedback.</p>
+
+    </footer>
+
+
+    <script src="feedback.js"></script>
+
+</body>
+
+</html>
